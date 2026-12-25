@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — Mercure Alger Palais des Congrès</title>
+<meta name="description" content="Contactez le Mercure Alger Palais des Congrès à Aïn Benian. Adresse, carte interactive Google Maps et formulaire de contact.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Jost:wght@300;400;500;600&family=Noto+Kufi+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<style>
+:root{
+  --ink:#0d1b24;--ink-soft:#1d3242;--deep:#08202e;--gold:#c8a45d;--gold-soft:#e0c88f;
+  --sand:#f6f2ea;--sand-2:#efe8db;--white:#fff;--muted:#6f7c86;--line:rgba(13,27,36,.12);
+  --shadow:0 18px 45px -22px rgba(8,32,46,.45);--shadow-sm:0 8px 24px -14px rgba(8,32,46,.35);
+  --radius:18px;--maxw:1200px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--sand);color:var(--ink);font-family:'Jost',system-ui,sans-serif;font-weight:300;line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body[dir="rtl"]{font-family:'Noto Kufi Arabic','Jost',sans-serif}
+body[dir="rtl"] h1,body[dir="rtl"] h2,body[dir="rtl"] h3,body[dir="rtl"] h4{font-family:'Noto Kufi Arabic',serif}
+h1,h2,h3,h4{font-family:'Cormorant Garamond',serif;font-weight:500;line-height:1.15;color:var(--ink)}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.container{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 24px}
+.eyebrow{font-family:'Jost',sans-serif;font-size:.72rem;letter-spacing:.32em;text-transform:uppercase;color:var(--gold);font-weight:500}
+body[dir="rtl"] .eyebrow{letter-spacing:0;font-family:'Noto Kufi Arabic',sans-serif}
+.fade-up{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.fade-up.in{opacity:1;transform:none}
+
+.topbar{background:var(--deep);color:#d7e0e6;font-size:.78rem;letter-spacing:.08em;border-bottom:1px solid rgba(200,164,93,.25)}
+.topbar .container{display:flex;justify-content:space-between;align-items:center;min-height:38px;gap:16px}
+.topbar span{opacity:.85}
+.topbar i{color:var(--gold);margin-inline-end:8px}
+header.site-header{position:sticky;top:0;z-index:60;background:rgba(246,242,234,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line);transition:box-shadow .3s,background .3s}
+header.site-header.scrolled{box-shadow:0 10px 30px -22px rgba(8,32,46,.6);background:rgba(246,242,234,.96)}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;min-height:80px}
+.brand{display:flex;align-items:center;gap:14px}
+.brand-mark{width:46px;height:46px;flex:0 0 auto}
+.brand-text{display:flex;flex-direction:column;line-height:1.05}
+.brand-text b{font-family:'Cormorant Garamond',serif;font-size:1.16rem;font-weight:600;letter-spacing:.02em}
+.brand-text small{font-size:.6rem;letter-spacing:.3em;text-transform:uppercase;color:var(--muted)}
+body[dir="rtl"] .brand-text small{letter-spacing:0}
+nav.main-nav{display:flex;align-items:center;gap:6px}
+nav.main-nav a{position:relative;padding:10px 16px;font-size:.86rem;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft);font-weight:400;border-radius:999px;transition:color .25s}
+body[dir="rtl"] nav.main-nav a{letter-spacing:0;text-transform:none;font-size:.9rem}
+nav.main-nav a::after{content:"";position:absolute;left:50%;bottom:4px;width:0;height:1px;background:var(--gold);transform:translateX(-50%);transition:width .3s}
+nav.main-nav a:hover::after,nav.main-nav a.active::after{width:26px}
+nav.main-nav a:hover,nav.main-nav a.active{color:var(--ink)}
+.nav-actions{display:flex;align-items:center;gap:12px}
+.lang-switch{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;background:#fff}
+.lang-switch button{border:0;background:transparent;cursor:pointer;padding:7px 14px;font-family:inherit;font-size:.76rem;letter-spacing:.14em;color:var(--muted);transition:all .25s;font-weight:500}
+.lang-switch button[aria-pressed="true"]{background:var(--deep);color:var(--gold-soft)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 28px;border-radius:999px;font-size:.82rem;letter-spacing:.16em;text-transform:uppercase;font-weight:500;cursor:pointer;border:1px solid transparent;transition:transform .3s cubic-bezier(.2,.7,.2,1),box-shadow .3s,background .3s,color .3s}
+body[dir="rtl"] .btn{letter-spacing:0;text-transform:none;font-size:.9rem}
+.btn-gold{background:var(--gold);color:#0b1a24;box-shadow:0 12px 26px -14px rgba(200,164,93,.9)}
+.btn-gold:hover{transform:translateY(-2px);background:var(--gold-soft)}
+.btn-dark{background:var(--deep);color:#f2ebdc}
+.btn-dark:hover{transform:translateY(-2px);background:var(--ink-soft)}
+.btn-outline{border-color:rgba(13,27,36,.28);color:var(--ink)}
+.btn-outline:hover{border-color:var(--gold);background:rgba(200,164,93,.1);transform:translateY(-2px)}
+.btn-ghost-light{border-color:rgba(255,255,255,.45);color:#fff}
+.btn-ghost-light:hover{background:#fff;color:var(--deep);transform:translateY(-2px)}
+.nav-cta{padding:12px 22px}
+.burger{display:none;width:46px;height:46px;border:1px solid var(--line);border-radius:12px;background:#fff;cursor:pointer;position:relative}
+.burger span{position:absolute;left:13px;right:13px;height:1.5px;background:var(--ink);transition:.3s}
+.burger span:nth-child(1){top:16px}.burger span:nth-child(2){top:22px}.burger span:nth-child(3){top:28px}
+.burger.open span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.burger.open span:nth-child(2){opacity:0}
+.burger.open span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+.mobile-menu{position:fixed;inset:0;z-index:80;background:var(--deep);color:#eef3f6;display:flex;flex-direction:column;justify-content:center;padding:32px;transform:translateX(100%);transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.mobile-menu.open{transform:none}
+body[dir="rtl"] .mobile-menu{transform:translateX(-100%)}
+body[dir="rtl"] .mobile-menu.open{transform:none}
+.mobile-menu nav{display:flex;flex-direction:column;gap:6px;max-width:420px;width:100%;margin:0 auto}
+.mobile-menu nav a{font-family:'Cormorant Garamond',serif;font-size:2rem;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.12);transition:color .25s,padding-inline-start .3s}
+.mobile-menu nav a:hover{color:var(--gold-soft);padding-inline-start:10px}
+.mobile-close{position:absolute;top:26px;inset-inline-end:26px;background:none;border:1px solid rgba(255,255,255,.3);color:#fff;width:46px;height:46px;border-radius:50%;cursor:pointer;font-size:1.1rem}
+.mobile-menu .m-contact{margin:32px auto 0;max-width:420px;width:100%;color:#b9c7d1;font-size:.85rem;letter-spacing:.08em}
+.mobile-menu .m-contact div{margin-bottom:8px}
+.mobile-menu .m-contact i{color:var(--gold);width:20px}
+
+.page-hero{position:relative;overflow:hidden;background:var(--deep);color:#fff;padding:110px 0 96px}
+.page-hero .pbg{position:absolute;inset:0;z-index:0}
+.page-hero .pbg svg{width:100%;height:100%}
+.page-hero::after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(105deg,rgba(8,32,46,.94) 0%,rgba(8,32,46,.7) 55%,rgba(8,32,46,.35) 100%)}
+.page-hero .container{position:relative;z-index:2}
+.page-hero .eyebrow{color:var(--gold-soft);display:inline-flex;align-items:center;gap:12px;margin-bottom:20px}
+.page-hero .eyebrow::before{content:"";width:40px;height:1px;background:var(--gold)}
+.page-hero h1{font-size:clamp(2.4rem,5.4vw,4rem);color:#fff;font-weight:400;margin-bottom:20px;text-wrap:balance}
+.page-hero p{color:#c2d0da;max-width:64ch;font-size:1.04rem}
+.crumbs{margin-top:30px;display:flex;gap:10px;align-items:center;font-size:.76rem;letter-spacing:.16em;text-transform:uppercase;color:#8ea6b4}
+body[dir="rtl"] .crumbs{letter-spacing:0;text-transform:none}
+.crumbs a{color:#d6e2ea}
+.crumbs a:hover{color:var(--gold-soft)}
+
+section{padding:104px 0;position:relative}
+.sec-head{max-width:720px;margin-bottom:52px}
+.sec-head .eyebrow{display:block;margin-bottom:16px}
+.sec-head h2{font-size:clamp(2rem,4vw,2.9rem);font-weight:400;margin-bottom:16px}
+.sec-head p{color:var(--muted)}
+.divider-gold{width:64px;height:2px;background:var(--gold);margin-top:20px;border-radius:2px}
+
+/* contact cards */
+.contact-section{background:#fff}
+.info-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-bottom:64px}
+.info-card{border:1px solid var(--line);border-radius:var(--radius);padding:34px 28px;background:linear-gradient(180deg,#fff,var(--sand));transition:transform .4s,box-shadow .4s,border-color .4s;text-align:center}
+.info-card:hover{transform:translateY(-7px);box-shadow:var(--shadow-sm);border-color:rgba(200,164,93,.55)}
+.info-ico{width:58px;height:58px;border-radius:50%;margin:0 auto 20px;border:1px solid rgba(200,164,93,.55);background:#fff;display:flex;align-items:center;justify-content:center}
+.info-ico svg{width:26px;height:26px}
+.info-card h3{font-size:1.18rem;font-weight:600;margin-bottom:8px}
+.info-card p{color:var(--muted);font-size:.93rem;margin-bottom:14px;word-break:break-word}
+.info-card a.link{font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink);border-bottom:1px solid var(--gold);padding-bottom:3px;transition:color .25s}
+body[dir="rtl"] .info-card a.link{letter-spacing:0;text-transform:none;font-size:.9rem}
+.info-card a.link:hover{color:var(--gold)}
+
+/* map */
+.map-section{background:var(--sand)}
+.map-shell{position:relative;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow);background:#dfe6ea;aspect-ratio:16/9}
+.map-shell iframe{width:100%;height:100%;border:0;display:block}
+.map-actions{margin-top:26px;display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
+
+/* form */
+.form-section{background:#fff}
+.form-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:56px;align-items:start}
+.form-aside h2{font-size:clamp(1.9rem,3.4vw,2.6rem);font-weight:400;margin:12px 0 18px}
+.form-aside p{color:var(--muted);margin-bottom:22px}
+.aside-list{display:grid;gap:14px}
+.aside-list li{display:flex;gap:14px;align-items:flex-start;font-size:.93rem;color:#41525e}
+.aside-list i{color:var(--gold);margin-top:5px}
+.contact-form{background:var(--sand);border:1px solid var(--line);border-radius:var(--radius);padding:38px}
+.field{margin-bottom:20px}
+.field label{display:block;font-size:.76rem;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:8px;font-weight:500}
+body[dir="rtl"] .field label{letter-spacing:0;text-transform:none;font-size:.86rem}
+.field input,.field textarea,.field select{
+  width:100%;padding:14px 16px;border:1px solid var(--line);border-radius:12px;background:#fff;
+  font-family:inherit;font-size:.95rem;color:var(--ink);transition:border-color .25s,box-shadow .25s;
+}
+.field textarea{min-height:132px;resize:vertical}
+.field input:focus,.field textarea:focus,.field select:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px rgba(200,164,93,.18)}
+.field .err{display:none;color:#b23a3a;font-size:.8rem;margin-top:6px}
+.field.invalid input,.field.invalid textarea,.field.invalid select{border-color:#b23a3a}
+.field.invalid .err{display:block}
+.form-note{font-size:.78rem;color:var(--muted);margin-top:16px;line-height:1.7}
+.success{
+  display:none;margin-top:22px;padding:18px 22px;border-radius:14px;
+  background:rgba(46,125,90,.1);border:1px solid rgba(46,125,90,.35);color:#1e5d44;
+  font-size:.92rem;align-items:center;gap:12px;
+}
+.success.show{display:flex}
+.success i{color:#2e7d5a}
+
+/* CTA */
+.cta-band{position:relative;overflow:hidden;background:var(--deep);color:#fff;padding:90px 0;text-align:center}
+.cta-band .bgart{position:absolute;inset:0;z-index:0;opacity:.55}
+.cta-band .container{position:relative;z-index:2;max-width:760px}
+.cta-band h2{color:#fff;font-size:clamp(1.9rem,3.6vw,2.8rem);font-weight:400;margin-bottom:16px}
+.cta-band p{color:#b6c6d2;margin-bottom:32px}
+.cta-actions{display:flex;justify-content:center;gap:14px;flex-wrap:wrap}
+
+footer.site-footer{background:#061a25;color:#9fb2bf;padding:74px 0 0}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:44px;padding-bottom:54px}
+.foot-brand{display:flex;align-items:center;gap:14px;margin-bottom:20px}
+.foot-brand b{font-family:'Cormorant Garamond',serif;font-size:1.2rem;color:#fff;font-weight:600}
+.foot-brand small{display:block;font-size:.6rem;letter-spacing:.28em;text-transform:uppercase;color:var(--gold)}
+.foot-col h4{color:#fff;font-size:.78rem;letter-spacing:.24em;text-transform:uppercase;font-family:'Jost',sans-serif;font-weight:500;margin-bottom:20px}
+body[dir="rtl"] .foot-col h4{letter-spacing:0;text-transform:none;font-family:'Noto Kufi Arabic',sans-serif}
+.foot-col ul{display:grid;gap:11px}
+.foot-col a{font-size:.9rem;color:#9fb2bf;transition:color .25s,padding-inline-start .25s}
+.foot-col a:hover{color:var(--gold-soft);padding-inline-start:6px}
+.foot-col p{font-size:.9rem;line-height:1.8}
+.foot-contact li{display:flex;gap:12px;font-size:.9rem;align-items:flex-start}
+.foot-contact i{color:var(--gold);margin-top:5px}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.1);padding:24px 0;display:flex;justify-content:space-between;align-items:center;gap:16px;font-size:.78rem;letter-spacing:.08em;color:#7d93a1;flex-wrap:wrap}
+
+@media(max-width:1024px){
+  .info-grid{grid-template-columns:1fr}
+  .form-grid{grid-template-columns:1fr;gap:40px}
+  .foot-grid{grid-template-columns:1fr 1fr;gap:36px}
+}
+@media(max-width:900px){nav.main-nav{display:none}.nav-cta{display:none}.burger{display:block}.topbar{display:none}}
+@media(max-width:640px){
+  section{padding:74px 0}
+  .page-hero{padding:84px 0 70px}
+  .contact-form{padding:26px 20px}
+  .foot-grid{grid-template-columns:1fr}
+  .container{padding:0 18px}
+  .cta-actions .btn{width:100%}
+  .map-actions .btn{width:100%}
+}
+</style>
+</head>
+<body dir="ltr">
+
+<div class="topbar">
+  <div class="container">
+    <span><i class="fa-solid fa-location-dot"></i><span data-i18n="top.address">RW28+7W Aïn Benian, Alger</span></span>
+    <span data-i18n="top.tagline">Hôtel &amp; Palais des Congrès — Alger</span>
+  </div>
+</div>
+
+<header class="site-header" id="siteHeader">
+  <div class="container nav-wrap">
+    <a href="index.html" class="brand" aria-label="Mercure Alger Palais des Congrès">
+      <svg class="brand-mark" viewBox="0 0 64 64" role="img" aria-label="Logo">
+        <defs><linearGradient id="lgB4" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c8a45d"/><stop offset="1" stop-color="#8a6c34"/></linearGradient></defs>
+        <rect x="2" y="2" width="60" height="60" rx="16" fill="#08202e"/>
+        <rect x="2" y="2" width="60" height="60" rx="16" fill="none" stroke="url(#lgB4)" stroke-width="1.4"/>
+        <path d="M18 44V22l14 12 14-12v22" fill="none" stroke="#e0c88f" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M18 50h28" stroke="#c8a45d" stroke-width="1.6" stroke-linecap="round"/>
+        <circle cx="32" cy="16" r="2.2" fill="#c8a45d"/>
+      </svg>
+      <span class="brand-text"><b>Mercure Alger</b><small>Palais des Congrès</small></span>
+    </a>
+    <nav class="main-nav" aria-label="Navigation principale">
+      <a href="index.html" data-i18n="nav.home">Accueil</a>
+      <a href="about.html" data-i18n="nav.about">À propos</a>
+      <a href="services.html" data-i18n="nav.services">Services</a>
+      <a href="contact.html" class="active" data-i18n="nav.contact">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <div class="lang-switch" role="group" aria-label="Langue / اللغة">
+        <button type="button" data-lang="fr" aria-pressed="true">FR</button>
+        <button type="button" data-lang="ar" aria-pressed="false">AR</button>
+      </div>
+      <a href="contact.html" class="btn btn-gold nav-cta" data-i18n="nav.cta">Nous contacter</a>
+      <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+  <button class="mobile-close" id="mobileClose" aria-label="Fermer le menu"><i class="fa-solid fa-xmark"></i></button>
+  <nav aria-label="Menu mobile">
+    <a href="index.html" data-i18n="nav.home">Accueil</a>
+    <a href="about.html" data-i18n="nav.about">À propos</a>
+    <a href="services.html" data-i18n="nav.services">Services</a>
+    <a href="contact.html" data-i18n="nav.contact">Contact</a>
+  </nav>
+  <div class="m-contact">
+    <div><i class="fa-solid fa-location-dot"></i><span data-i18n="top.address">RW28+7W Aïn Benian, Alger</span></div>
+    <div><i class="fa-solid fa-globe"></i><span data-i18n="mobile.region">Aïn Benian — Alger, Algérie</span></div>
+  </div>
+</div>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <div class="pbg" aria-hidden="true">
+    <svg viewBox="0 0 1440 600" preserveAspectRatio="xMidYMid slice">
+      <defs>
+        <linearGradient id="ch1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b2b3d"/><stop offset="1" stop-color="#061a25"/></linearGradient>
+        <linearGradient id="ch2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c8a45d" stop-opacity=".4"/><stop offset="1" stop-color="#c8a45d" stop-opacity="0"/></linearGradient>
+      </defs>
+      <rect width="1440" height="600" fill="url(#ch1)"/>
+      <circle cx="1160" cy="110" r="270" fill="url(#ch2)"/>
+      <g stroke="#8fb4c6" stroke-opacity=".2" fill="none">
+        <path d="M0 400 H1440"/><path d="M0 450 H1440"/><path d="M0 500 H1440"/>
+      </g>
+      <!-- pin motif -->
+      <g transform="translate(1120,300)" opacity=".5">
+        <path d="M0 130 C-60 60 -80 20 -80 -10 A80 80 0 0 1 80 -10 C80 20 60 60 0 130 Z" fill="none" stroke="#c8a45d" stroke-width="1.6"/>
+        <circle cx="0" cy="-10" r="30" fill="none" stroke="#c8a45d" stroke-width="1.4"/>
+      </g>
+      <g fill="#0e3245">
+        <rect x="120" y="340" width="140" height="140"/>
+        <rect x="280" y="310" width="110" height="170"/>
+      </g>
+    </svg>
+  </div>
+  <div class="container">
+    <span class="eyebrow" data-i18n="phero.eyebrow">Contact</span>
+    <h1 data-i18n="phero.title">Nous sommes à votre écoute</h1>
+    <p data-i18n="phero.lead">Une question sur un séjour, une réunion ou un événement ? Retrouvez notre adresse, notre carte et le formulaire de contact ci-dessous.</p>
+    <div class="crumbs">
+      <a href="index.html" data-i18n="nav.home">Accueil</a>
+      <span>/</span>
+      <span data-i18n="nav.contact">Contact</span>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT INFO -->
+<section class="contact-section">
+  <div class="container">
+    <div class="sec-head fade-up">
+      <span class="eyebrow" data-i18n="info.eyebrow">Coordonnées</span>
+      <h2 data-i18n="info.title">Trouver notre établissement</h2>
+      <p data-i18n="info.lead">Voici les informations dont nous disposons pour vous permettre de nous joindre ou de nous situer.</p>
+      <div class="divider-gold"></div>
+    </div>
+
+    <div class="info-grid">
+      <article class="info-card fade-up">
+        <div class="info-ico">
+          <svg viewBox="0 0 28 28" fill="none" stroke="#c8a45d" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M14 25c-5.5-2-9-6.5-9-12a9 9 0 0 1 18 0c0 5.5-3.5 10-9 12z"/>
+            <circle cx="14" cy="13" r="3.2"/>
+          </svg>
+        </div>
+        <h3 data-i18n="info1.t">Adresse</h3>
+        <p>RW28+7W Aïn Benian</p>
+        <a class="link" href="https://www.google.com/maps/dir/?api=1&destination=36.8045,2.8895" target="_blank" rel="noopener noreferrer" data-i18n="info1.link">Ouvrir l'itinéraire</a>
+      </article>
+
+      <article class="info-card fade-up">
+        <div class="info-ico">
+          <svg viewBox="0 0 28 28" fill="none" stroke="#c8a45d" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="14" cy="14" r="10"/>
+            <path d="M2 14h24"/><path d="M14 4c3.2 3.4 3.2 16.6 0 20"/><path d="M14 4c-3.2 3.4-3.2 16.6 0 20"/>
+          </svg>
+        </div>
+        <h3 data-i18n="info2.t">Localisation</h3>
+        <p data-i18n="info2.p">Aïn Benian — côte ouest d'Alger, Algérie</p>
+        <a class="link" href="#map" data-i18n="info2.link">Voir la carte</a>
+      </article>
+
+      <article class="info-card fade-up">
+        <div class="info-ico">
+          <svg viewBox="0 0 28 28" fill="none" stroke="#c8a45d" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M14 3l2.8 6 6.2.8-4.6 4.3 1.2 6.2L14 17.2 8.4 20.3l1.2-6.2L5 9.8 11.2 9z"/>
+          </svg>
+        </div>
+        <h3 data-i18n="info3.t">Référence</h3>
+        <p data-i18n="info3.p">Note Google affichée : 1299</p>
+        <a class="link" href="https://www.google.com/maps/search/?api=1&query=36.8045,2.8895" target="_blank" rel="noopener noreferrer" data-i18n="info3.link">Consulter sur Maps</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- MAP -->
+<section class="map-section" id="map">
+  <div class="container">
+    <div class="sec-head fade-up" style="margin-inline:auto;text-align:center">
+      <span class="eyebrow" data-i18n="map.eyebrow">Localisation</span>
+      <h2 data-i18n="map.title">Retrouvez-nous sur la carte</h2>
+      <p data-i18n="map.lead">La carte interactive ci-dessous indique l'emplacement exact de l'établissement.</p>
+      <div class="divider-gold" style="margin-inline:auto"></div>
+    </div>
+
+    <div class="map-shell fade-up">
+      <iframe
+        src="https://maps.google.com/maps?q=36.8045,2.8895&z=16&output=embed"
+        width="100%" height="100%" loading="lazy" allowfullscreen
+        referrerpolicy="no-referrer-when-downgrade"
+        title="Google Maps - Business Location"></iframe>
+    </div>
+
+    <div class="map-actions fade-up">
+      <a class="btn btn-dark" href="https://www.google.com/maps/dir/?api=1&destination=36.8045,2.8895" target="_blank" rel="noopener noreferrer">
+        <i class="fa-solid fa-diamond-turn-right"></i><span data-i18n="map.cta">Itinéraire</span>
+      </a>
+      <a class="btn btn-outline" href="https://www.google.com/maps/search/?api=1&query=36.8045,2.8895" target="_blank" rel="noopener noreferrer">
+        <i class="fa-solid fa-map"></i><span data-i18n="map.cta2">Ouvrir dans Google Maps</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- FORM -->
+<section class="form-section">
+  <div class="container">
+    <div class="form-grid">
+      <div class="form-aside fade-up">
+        <span class="eyebrow" data-i18n="form.eyebrow">Formulaire</span>
+        <h2 data-i18n="form.title">Écrivez-nous votre demande</h2>
+        <p data-i18n="form.lead">Renseignez les champs ci-contre pour préparer votre message. Cette démonstration vérifie les informations localement et affiche une confirmation, sans envoi réel.</p>
+        <ul class="aside-list">
+          <li><i class="fa-solid fa-check"></i><span data-i18n="form.b1">Demande d'information sur l'hébergement</span></li>
+          <li><i class="fa-solid fa-check"></i><span data-i18n="form.b2">Organisation de réunion ou de congrès</span></li>
+          <li><i class="fa-solid fa-check"></i><span data-i18n="form.b3">Événement privé ou réception</span></li>
+          <li><i class="fa-solid fa-check"></i><span data-i18n="form.b4">Question pratique sur notre localisation</span></li>
+        </ul>
+      </div>
+
+      <form class="contact-form fade-up" id="contactForm" novalidate>
+        <div class="field" id="fName">
+          <label for="name" data-i18n="form.name">Nom complet</label>
+          <input type="text" id="name" name="name" autocomplete="name" data-i18n-ph="form.namePh" placeholder="Votre nom et prénom" required>
+          <span class="err" data-i18n="form.errName">Merci d'indiquer votre nom.</span>
+        </div>
+
+        <div class="field" id="fEmail">
+          <label for="email" data-i18n="form.email">Adresse e-mail</label>
+          <input type="email" id="email" name="email" autocomplete="email" data-i18n-ph="form.emailPh" placeholder="vous@exemple.com" required>
+          <span class="err" data-i18n="form.errEmail">Merci d'indiquer une adresse e-mail valide.</span>
+        </div>
+
+        <div class="field" id="fSubject">
+          <label for="subject" data-i18n="form.subject">Objet</label>
+          <select id="subject" name="subject" required>
+            <option value="" data-i18n="form.subj0">Choisir un objet</option>
+            <option value="stay" data-i18n="form.subj1">Séjour / hébergement</option>
+            <option value="event" data-i18n="form.subj2">Congrès / séminaire</option>
+            <option value="private" data-i18n="form.subj3">Événement privé</option>
+            <option value="info" data-i18n="form.subj4">Autre information</option>
+          </select>
+          <span class="err" data-i18n="form.errSubject">Merci de sélectionner un objet.</span>
+        </div>
+
+        <div class="field" id="fMsg">
+          <label for="message" data-i18n="form.message">Message</label>
+          <textarea id="message" name="message" data-i18n-ph="form.msgPh" placeholder="Décrivez votre demande…" required></textarea>
+          <span class="err" data-i18n="form.errMsg">Merci d'écrire un message d'au moins 10 caractères.</span>
+        </div>
+
+        <button type="submit" class="btn btn-gold" style="width:100%">
+          <i class="fa-solid fa-paper-plane"></i><span data-i18n="form.send">Vérifier le formulaire</span>
+        </button>
+
+        <p class="form-note" data-i18n="form.note">Démonstration : aucune donnée n'est envoyée, stockée ou transmise. La validation se fait uniquement dans votre navigateur.</p>
+
+        <div class="success" id="successBox" role="status" aria-live="polite">
+          <i class="fa-solid fa-circle-check"></i>
+          <span data-i18n="form.success">Merci, votre demande a bien été vérifiée. Ce formulaire de démonstration n'envoie aucun message.</span>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-band">
+  <div class="bgart" aria-hidden="true">
+    <svg viewBox="0 0 1440 420" preserveAspectRatio="xMidYMid slice" style="width:100%;height:100%">
+      <defs><linearGradient id="cg4" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c8a45d" stop-opacity=".35"/><stop offset="1" stop-color="#c8a45d" stop-opacity="0"/></linearGradient></defs>
+      <circle cx="1180" cy="70" r="250" fill="url(#cg4)"/>
+      <circle cx="200" cy="380" r="190" fill="url(#cg4)"/>
+      <g stroke="#c8a45d" stroke-opacity=".18" fill="none">
+        <path d="M0 210 Q 360 130 720 210 T 1440 210"/>
+        <path d="M0 260 Q 360 180 720 260 T 1440 260"/>
+      </g>
+    </svg>
+  </div>
+  <div class="container">
+    <h2 data-i18n="cta.title">Nous avons hâte de vous accueillir</h2>
+    <p data-i18n="cta.lead">Découvrez nos espaces ou préparez votre prochain déplacement sur la côte algéroise.</p>
+    <div class="cta-actions">
+      <a href="index.html" class="btn btn-gold"><i class="fa-solid fa-house"></i><span data-i18n="cta.btn1">Retour à l'accueil</span></a>
+      <a href="services.html" class="btn btn-ghost-light"><span data-i18n="cta.btn2">Voir les services</span></a>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">
+          <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
+            <rect x="2" y="2" width="60" height="60" rx="16" fill="#0d2b3a"/>
+            <rect x="2" y="2" width="60" height="60" rx="16" fill="none" stroke="#c8a45d" stroke-width="1.4"/>
+            <path d="M18 44V22l14 12 14-12v22" fill="none" stroke="#e0c88f" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M18 50h28" stroke="#c8a45d" stroke-width="1.6" stroke-linecap="round"/>
+            <circle cx="32" cy="16" r="2.2" fill="#c8a45d"/>
+          </svg>
+          <span><b>Mercure Alger</b><small>Palais des Congrès</small></span>
+        </div>
+        <p data-i18n="foot.about">Hôtel et palais des congrès à Aïn Benian, Alger. Un lieu pensé pour les séjours, les réunions professionnelles et les grands rendez-vous.</p>
+      </div>
+      <div class="foot-col">
+        <h4 data-i18n="foot.nav">Navigation</h4>
+        <ul>
+          <li><a href="index.html" data-i18n="nav.home">Accueil</a></li>
+          <li><a href="about.html" data-i18n="nav.about">À propos</a></li>
+          <li><a href="services.html" data-i18n="nav.services">Services</a></li>
+          <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4 data-i18n="foot.spaces">Espaces</h4>
+        <ul>
+          <li><a href="services.html" data-i18n="svc1.t">Hébergement</a></li>
+          <li><a href="services.html" data-i18n="svc2.t">Congrès &amp; séminaires</a></li>
+          <li><a href="services.html" data-i18n="svc3.t">Événements privés</a></li>
+          <li><a href="services.html" data-i18n="svc4.t">Restauration</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4 data-i18n="foot.contact">Contact</h4>
+        <ul class="foot-contact">
+          <li><i class="fa-solid fa-location-dot"></i><span>RW28+7W Aïn Benian</span></li>
+          <li><i class="fa-solid fa-globe"></i><span data-i18n="foot.region">Algérie</span></li>
+          <li><i class="fa-solid fa-star"></i><span>1299</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Mercure Alger Palais des Congrès</span>
+      <span data-i18n="foot.rights">Tous droits réservés</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+const I18N = {
+  fr: {
+    "top.address":"RW28+7W Aïn Benian, Alger",
+    "top.tagline":"Hôtel & Palais des Congrès — Alger",
+    "nav.home":"Accueil","nav.about":"À propos","nav.services":"Services","nav.contact":"Contact","nav.cta":"Nous contacter",
+    "mobile.region":"Aïn Benian — Alger, Algérie",
+    "phero.eyebrow":"Contact",
+    "phero.title":"Nous sommes à votre écoute",
+    "phero.lead":"Une question sur un séjour, une réunion ou un événement ? Retrouvez notre adresse, notre carte et le formulaire de contact ci-dessous.",
+    "info.eyebrow":"Coordonnées",
+    "info.title":"Trouver notre établissement",
+    "info.lead":"Voici les informations dont nous disposons pour vous permettre de nous joindre ou de nous situer.",
+    "info1.t":"Adresse","info1.link":"Ouvrir l'itinéraire",
+    "info2.t":"Localisation","info2.p":"Aïn Benian — côte ouest d'Alger, Algérie","info2.link":"Voir la carte",
+    "info3.t":"Référence","info3.p":"Note Google affichée : 1299","info3.link":"Consulter sur Maps",
+    "map.eyebrow":"Localisation",
+    "map.title":"Retrouvez-nous sur la carte",
+    "map.lead":"La carte interactive ci-dessous indique l'emplacement exact de l'établissement.",
+    "map.cta":"Itinéraire","map.cta2":"Ouvrir dans Google Maps",
+    "form.eyebrow":"Formulaire",
+    "form.title":"Écrivez-nous votre demande",
+    "form.lead":"Renseignez les champs ci-contre pour préparer votre message. Cette démonstration vérifie les informations localement et affiche une confirmation, sans envoi réel.",
+    "form.b1":"Demande d'information sur l'hébergement",
+    "form.b2":"Organisation de réunion ou de congrès",
+    "form.b3":"Événement privé ou réception",
+    "form.b4":"Question pratique sur notre localisation",
+    "form.name":"Nom complet","form.namePh":"Votre nom et prénom",
+    "form.email":"Adresse e-mail","form.emailPh":"vous@exemple.com",
+    "form.subject":"Objet","form.subj0":"Choisir un objet",
+    "form.subj1":"Séjour / hébergement","form.subj2":"Congrès / séminaire","form.subj3":"Événement privé","form.subj4":"Autre information",
+    "form.message":"Message","form.msgPh":"Décrivez votre demande…",
+    "form.errName":"Merci d'indiquer votre nom.",
+    "form.errEmail":"Merci d'indiquer une adresse e-mail valide.",
+    "form.errSubject":"Merci de sélectionner un objet.",
+    "form.errMsg":"Merci d'écrire un message d'au moins 10 caractères.",
+    "form.send":"Vérifier le formulaire",
+    "form.note":"Démonstration : aucune donnée n'est envoyée, stockée ou transmise. La validation se fait uniquement dans votre navigateur.",
+    "form.success":"Merci, votre demande a bien été vérifiée. Ce formulaire de démonstration n'envoie aucun message.",
+    "cta.title":"Nous avons hâte de vous accueillir",
+    "cta.lead":"Découvrez nos espaces ou préparez votre prochain déplacement sur la côte algéroise.",
+    "cta.btn1":"Retour à l'accueil","cta.btn2":"Voir les services",
+    "svc1.t":"Hébergement","svc2.t":"Congrès & séminaires","svc3.t":"Événements privés","svc4.t":"Restauration",
+    "foot.about":"Hôtel et palais des congrès à Aïn Benian, Alger. Un lieu pensé pour les séjours, les réunions professionnelles et les grands rendez-vous.",
+    "foot.nav":"Navigation","foot.spaces":"Espaces","foot.contact":"Contact","foot.region":"Algérie","foot.rights":"Tous droits réservés"
+  },
+  ar: {
+    "top.address":"RW28+7W عين بنيان، الجزائر",
+    "top.tagline":"فندق وقصر المؤتمرات — الجزائر",
+    "nav.home":"الرئيسية","nav.about":"من نحن","nav.services":"الخدمات","nav.contact":"اتصل بنا","nav.cta":"تواصل معنا",
+    "mobile.region":"عين بنيان — الجزائر",
+    "phero.eyebrow":"تواصل",
+    "phero.title":"نحن في خدمتكم",
+    "phero.lead":"سؤال عن إقامة أو اجتماع أو فعالية؟ تجدون أدناه عنواننا وخريطتنا واستمارة التواصل.",
+    "info.eyebrow":"المعلومات",
+    "info.title":"تجدون مؤسستنا",
+    "info.lead":"هذه هي المعلومات المتوفرة للتواصل معنا أو لتحديد موقعنا.",
+    "info1.t":"العنوان","info1.link":"افتح الاتجاهات",
+    "info2.t":"الموقع","info2.p":"عين بنيان — الساحل الغربي للجزائر، الجزائر","info2.link":"عرض الخريطة",
+    "info3.t":"المرجع","info3.p":"تقييم Google المعروض: 1299","info3.link":"الاطلاع على الخرائط",
+    "map.eyebrow":"الموقع",
+    "map.title":"تجدوننا على الخريطة",
+    "map.lead":"الخريطة التفاعلية أدناه توضح الموقع الدقيق للمؤسسة.",
+    "map.cta":"الاتجاهات","map.cta2":"فتح في خرائط Google",
+    "form.eyebrow":"الاستمارة",
+    "form.title":"اكتبوا لنا طلبكم",
+    "form.lead":"املأوا الحقول لتحضير رسالتكم. هذه النسخة التجريبية تتحقق محلياً وتظهر رسالة تأكيد، دون إرسال فعلي.",
+    "form.b1":"طلب معلومات حول الإقامة",
+    "form.b2":"تنظيم اجتماع أو مؤتمر",
+    "form.b3":"فعالية خاصة أو استقبال",
+    "form.b4":"سؤال عملي حول موقعنا",
+    "form.name":"الاسم الكامل","form.namePh":"الاسم واللقب",
+    "form.email":"البريد الإلكتروني","form.emailPh":"you@example.com",
+    "form.subject":"الموضوع","form.subj0":"اختر موضوعاً",
+    "form.subj1":"إقامة / فندق","form.subj2":"مؤتمر / ندوة","form.subj3":"فعالية خاصة","form.subj4":"معلومة أخرى",
+    "form.message":"الرسالة","form.msgPh":"صف طلبكم…",
+    "form.errName":"يرجى إدخال الاسم.",
+    "form.errEmail":"يرجى إدخال بريد إلكتروني صحيح.",
+    "form.errSubject":"يرجى اختيار موضوع.",
+    "form.errMsg":"يرجى كتابة رسالة من 10 أحرف على الأقل.",
+    "form.send":"تحقق من الاستمارة",
+    "form.note":"نسخة تجريبية: لا يتم إرسال أو تخزين أو نقل أي بيانات. يتم التحقق فقط في متصفحكم.",
+    "form.success":"شكراً، تم التحقق من طلبكم. هذه الاستمارة التجريبية لا ترسل أي رسالة.",
+    "cta.title":"نتطلع لاستقبالكم",
+    "cta.lead":"اكتشفوا فضاءاتنا أو حضّروا تنقلاتكم القادمة على الساحل الجزائري.",
+    "cta.btn1":"العودة إلى الرئيسية","cta.btn2":"عرض الخدمات",
+    "svc1.t":"الإقامة","svc2.t":"المؤتمرات والندوات","svc3.t":"الفعاليات الخاصة","svc4.t":"المطاعم",
+    "foot.about":"فندق وقصر مؤتمرات في عين بنيان، الجزائر. مكان مصمم للإقامة والاجتماعات المهنية والمواعيد الكبرى.",
+    "foot.nav":"التنقل","foot.spaces":"الفضاءات","foot.contact":"التواصل","foot.region":"الجزائر","foot.rights":"جميع الحقوق محفوظة"
+  }
+};
+function applyLang(lang){
+  const d = I18N[lang];
+  document.documentElement.lang = lang;
+  document.documentElement.dir = (lang==='ar')?'rtl':'ltr';
+  document.body.dir = (lang==='ar')?'rtl':'ltr';
+  document.querySelectorAll('[data-i18n]').forEach(el=>{ const k=el.getAttribute('data-i18n'); if(d[k]!==undefined) el.textContent=d[k]; });
+  document.querySelectorAll('[data-i18n-html]').forEach(el=>{ const k=el.getAttribute('data-i18n-html'); if(d[k]!==undefined) el.innerHTML=d[k]; });
+  document.querySelectorAll('[data-i18n-ph]').forEach(el=>{ const k=el.getAttribute('data-i18n-ph'); if(d[k]!==undefined) el.placeholder=d[k]; });
+  document.querySelectorAll('.lang-switch button').forEach(b=>b.setAttribute('aria-pressed', b.dataset.lang===lang?'true':'false'));
+  try{ localStorage.setItem('mp_lang',lang); }catch(e){}
+}
+document.querySelectorAll('.lang-switch button').forEach(b=>b.addEventListener('click',()=>applyLang(b.dataset.lang)));
+let stored='fr'; try{ stored=localStorage.getItem('mp_lang')||'fr'; }catch(e){} if(!I18N[stored]) stored='fr'; applyLang(stored);
+
+const header=document.getElementById('siteHeader');
+window.addEventListener('scroll',()=>header.classList.toggle('scrolled',window.scrollY>20),{passive:true});
+
+const burger=document.getElementById('burger'), mobileMenu=document.getElementById('mobileMenu'), mobileClose=document.getElementById('mobileClose');
+function openMenu(){mobileMenu.classList.add('open');mobileMenu.setAttribute('aria-hidden','false');burger.setAttribute('aria-expanded','true');burger.classList.add('open');document.body.style.overflow='hidden';}
+function closeMenu(){mobileMenu.classList.remove('open');mobileMenu.setAttribute('aria-hidden','true');burger.setAttribute('aria-expanded','false');burger.classList.remove('open');document.body.style.overflow='';}
+burger.addEventListener('click',()=>mobileMenu.classList.contains('open')?closeMenu():openMenu());
+mobileClose.addEventListener('click',closeMenu);
+mobileMenu.querySelectorAll('a').forEach(a=>a.addEventListener('click',closeMenu));
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMenu();});
+
+/* ============ FORM VALIDATION (LOCAL ONLY) ============ */
+const form = document.getElementById('contactForm');
+const successBox = document.getElementById('successBox');
+const fields = {
+  name: document.getElementById('fName'),
+  email: document.getElementById('fEmail'),
+  subject: document.getElementById('fSubject'),
+  message: document.getElementById('fMsg')
+};
+function setInvalid(el, invalid){ el.classList.toggle('invalid', invalid); }
+
+form.addEventListener('submit', function(e){
+  e.preventDefault();
+  const nameV = document.getElementById('name').value.trim();
+  const emailV = document.getElementById('email').value.trim();
+  const subjectV = document.getElementById('subject').value;
+  const msgV = document.getElementById('message').value.trim();
+
+  const emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(emailV);
+  let valid = true;
+
+  setInvalid(fields.name, nameV.length < 2);
+  if(nameV.length < 2) valid = false;
+
+  setInvalid(fields.email, !emailOk);
+  if(!emailOk) valid = false;
+
+  setInvalid(fields.subject, subjectV === '');
+  if(subjectV === '') valid = false;
+
+  setInvalid(fields.message, msgV.length < 10);
+  if(msgV.length < 10) valid = false;
+
+  successBox.classList.remove('show');
+  if(valid){
+    successBox.classList.add('show');
+    form.reset();
+    successBox.scrollIntoView({behavior:'smooth', block:'center'});
+  }
+});
+
+['name','email','subject','message'].forEach(id=>{
+  const el = document.getElementById(id);
+  const wrap = el.closest('.field');
+  el.addEventListener('input',()=>wrap.classList.remove('invalid'));
+  el.addEventListener('change',()=>wrap.classList.remove('invalid'));
+});
+
+const io=new IntersectionObserver(en=>{en.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}})},{threshold:.12,rootMargin:'0px 0px -40px 0px'});
+document.querySelectorAll('.fade-up').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>

@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>À propos — NESRAT AUTO SHOWROOM ALG · Ain Benian</title>
+<meta name="description" content="Découvrez NESRAT AUTO SHOWROOM ALG, showroom et vente aux enchères de voitures à Ain Benian.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@300;400;500;600;700;800&family=Noto+Kufi+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<style>
+:root{
+  --ink:#0E1116; --ink-2:#1A1F27; --ink-3:#242B35;
+  --paper:#F6F3EE; --paper-2:#EDE8DF;
+  --gold:#C6A15B; --gold-2:#E0C48A; --gold-deep:#9A7A3A;
+  --muted:#6B7280; --line:rgba(14,17,22,.12); --white:#fff;
+  --radius:18px;
+  --shadow-sm:0 1px 2px rgba(14,17,22,.06), 0 4px 14px rgba(14,17,22,.05);
+  --shadow-md:0 10px 30px rgba(14,17,22,.08), 0 2px 8px rgba(14,17,22,.05);
+  --shadow-lg:0 24px 60px rgba(14,17,22,.13);
+  --ff-display:'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --ff-body:'Manrope', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
+html[dir="rtl"]{ --ff-display:'Noto Kufi Arabic','Manrope',sans-serif; --ff-body:'Noto Kufi Arabic','Manrope',sans-serif; }
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--ff-body);color:var(--ink);background:var(--paper);line-height:1.65;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img,svg{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:none;background:none;color:inherit}
+ul{list-style:none}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:6px}
+.container{width:min(1200px,92vw);margin-inline:auto}
+.section{padding:clamp(64px,9vw,120px) 0}
+.eyebrow{display:inline-flex;align-items:center;gap:.6rem;font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;font-weight:700;color:var(--gold-deep)}
+html[dir="rtl"] .eyebrow{letter-spacing:.06em}
+.eyebrow::before{content:"";width:32px;height:1px;background:var(--gold);display:inline-block}
+h1,h2,h3,.display{font-family:var(--ff-display)}
+h1{font-size:clamp(2.3rem,5vw,4rem);line-height:1.06;font-weight:600;letter-spacing:-.02em}
+h2{font-size:clamp(1.85rem,3.4vw,2.8rem);line-height:1.14;font-weight:600;letter-spacing:-.015em}
+h3{font-size:clamp(1.15rem,1.9vw,1.45rem);line-height:1.28;font-weight:600}
+html[dir="rtl"] h1,html[dir="rtl"] h2{letter-spacing:0}
+p{color:#3C4553}
+.lead{font-size:clamp(1rem,1.5vw,1.15rem);color:#455061;max-width:62ch}
+.muted{color:var(--muted)}
+
+.site-header{position:sticky;top:0;z-index:100;background:rgba(246,243,238,.82);backdrop-filter:blur(14px) saturate(160%);-webkit-backdrop-filter:blur(14px) saturate(160%);border-bottom:1px solid transparent;transition:border-color .3s,background .3s,box-shadow .3s}
+.site-header.is-scrolled{border-bottom-color:var(--line);background:rgba(246,243,238,.94);box-shadow:0 6px 24px rgba(14,17,22,.05)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1.2rem;height:78px}
+.brand{display:flex;align-items:center;gap:.8rem;min-width:0}
+.brand-mark{width:44px;height:44px;flex:0 0 auto}
+.brand-text{display:flex;flex-direction:column;line-height:1.1;min-width:0}
+.brand-name{font-family:var(--ff-display);font-size:1.08rem;font-weight:700;letter-spacing:.02em;white-space:nowrap}
+html[dir="rtl"] .brand-name{letter-spacing:0;font-size:1rem}
+.brand-sub{font-size:.6rem;letter-spacing:.28em;text-transform:uppercase;color:var(--gold-deep);font-weight:700}
+html[dir="rtl"] .brand-sub{letter-spacing:.08em}
+.nav-links{display:flex;align-items:center;gap:.35rem}
+.nav-links a{position:relative;padding:.55rem .9rem;border-radius:999px;font-size:.9rem;font-weight:600;color:#2A323E;transition:color .25s,background .25s}
+.nav-links a:hover{background:rgba(198,161,91,.13);color:var(--ink)}
+.nav-links a.active::after{content:"";position:absolute;left:50%;transform:translateX(-50%);bottom:2px;width:16px;height:2px;border-radius:2px;background:var(--gold)}
+.nav-right{display:flex;align-items:center;gap:.7rem}
+.lang-switch{display:inline-flex;align-items:center;background:#fff;border:1px solid var(--line);border-radius:999px;padding:3px;box-shadow:var(--shadow-sm)}
+.lang-switch button{padding:.36rem .72rem;border-radius:999px;font-size:.78rem;font-weight:700;letter-spacing:.04em;color:var(--muted);transition:all .25s}
+.lang-switch button.active{background:var(--ink);color:#fff;box-shadow:0 2px 8px rgba(14,17,22,.25)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;padding:.85rem 1.55rem;border-radius:999px;font-weight:700;font-size:.92rem;transition:transform .25s cubic-bezier(.2,.8,.2,1),box-shadow .25s,background .25s,color .25s;border:1px solid transparent;white-space:nowrap}
+.btn-primary{background:var(--ink);color:#fff;box-shadow:0 8px 22px rgba(14,17,22,.22)}
+.btn-primary:hover{background:var(--ink-2);transform:translateY(-2px)}
+.btn-gold{background:linear-gradient(135deg,var(--gold),var(--gold-2));color:#241b06;box-shadow:0 8px 24px rgba(198,161,91,.35)}
+.btn-gold:hover{transform:translateY(-2px)}
+.btn-ghost{background:transparent;border-color:rgba(14,17,22,.22);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--ink);background:rgba(14,17,22,.05)}
+.btn-light{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.28);color:#fff}
+.btn-light:hover{background:rgba(255,255,255,.18)}
+.nav .btn{padding:.7rem 1.2rem;font-size:.85rem}
+.hamburger{display:none;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);background:#fff;align-items:center;justify-content:center}
+.hamburger span{display:block;width:18px;height:2px;background:var(--ink);border-radius:2px;position:relative;transition:.3s}
+.hamburger span::before,.hamburger span::after{content:"";position:absolute;left:0;width:18px;height:2px;background:var(--ink);border-radius:2px;transition:.3s}
+.hamburger span::before{top:-6px} .hamburger span::after{top:6px}
+.hamburger[aria-expanded="true"] span{background:transparent}
+.hamburger[aria-expanded="true"] span::before{top:0;transform:rotate(45deg)}
+.hamburger[aria-expanded="true"] span::after{top:0;transform:rotate(-45deg)}
+.mobile-menu{display:none;border-top:1px solid var(--line);background:rgba(246,243,238,.98)}
+.mobile-menu.open{display:block;animation:fadeDown .3s ease}
+.mobile-menu ul{display:flex;flex-direction:column;padding:1rem 0 1.2rem;gap:.15rem}
+.mobile-menu a{display:block;padding:.85rem .4rem;font-weight:600;border-radius:10px}
+.mobile-menu a:hover,.mobile-menu a.active{background:rgba(198,161,91,.14)}
+@keyframes fadeDown{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:none}}
+
+/* PAGE HERO */
+.page-hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#0E1116,#1C232D 55%,#0E1116);
+  color:#fff;padding:clamp(70px,10vw,130px) 0 clamp(60px,8vw,100px);
+}
+.page-hero::before{
+  content:"";position:absolute;width:700px;height:700px;border-radius:50%;
+  right:-220px;top:-320px;background:radial-gradient(circle,rgba(198,161,91,.3),transparent 62%);pointer-events:none;
+}
+html[dir="rtl"] .page-hero::before{right:auto;left:-220px}
+.page-hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:linear-gradient(rgba(198,161,91,.07) 1px, transparent 1px), linear-gradient(90deg, rgba(198,161,91,.07) 1px, transparent 1px);
+  background-size:64px 64px;mask-image:radial-gradient(circle at 50% 40%, #000 30%, transparent 78%);
+  -webkit-mask-image:radial-gradient(circle at 50% 40%, #000 30%, transparent 78%);pointer-events:none;
+}
+.page-hero .container{position:relative;z-index:2}
+.page-hero h1{margin-top:1.1rem}
+.page-hero p{color:#B8C1CE;margin-top:1.3rem;max-width:60ch}
+.page-hero .eyebrow{color:var(--gold-2)}
+.breadcrumb{display:flex;flex-wrap:wrap;gap:.5rem;font-size:.82rem;color:#8E99A8;margin-bottom:1.4rem}
+.breadcrumb a:hover{color:var(--gold-2)}
+.breadcrumb span{opacity:.6}
+
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:clamp(1.4rem,2.4vw,2rem);box-shadow:var(--shadow-sm);transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s,border-color .35s}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-md);border-color:rgba(198,161,91,.45)}
+.card .ic{width:54px;height:54px;border-radius:15px;display:grid;place-items:center;background:linear-gradient(135deg,rgba(198,161,91,.16),rgba(198,161,91,.05));border:1px solid rgba(198,161,91,.3);color:var(--gold-deep);font-size:1.25rem;margin-bottom:1.15rem}
+.grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(265px,1fr));gap:clamp(1rem,2vw,1.6rem)}
+.sec-head{max-width:760px;margin-bottom:clamp(2.2rem,4vw,3.4rem)}
+.sec-head.center{margin-inline:auto;text-align:center}
+.sec-head.center .eyebrow{justify-content:center}
+.sec-head h2{margin-top:1rem}
+.sec-head p{margin-top:1.1rem}
+
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,4.5rem);align-items:center}
+.visual-panel{border-radius:26px;overflow:hidden;position:relative;background:linear-gradient(150deg,#12161D,#222B37);border:1px solid rgba(198,161,91,.2);box-shadow:var(--shadow-lg);aspect-ratio:4/3}
+.visual-panel svg{position:absolute;inset:0;width:100%;height:100%}
+
+.values-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem}
+.value-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.7rem;box-shadow:var(--shadow-sm);position:relative;overflow:hidden;transition:transform .35s,box-shadow .35s,border-color .35s}
+.value-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-md);border-color:rgba(198,161,91,.45)}
+.value-card::before{content:"";position:absolute;inset:0 auto 0 0;width:3px;background:linear-gradient(180deg,var(--gold),var(--gold-2));opacity:0;transition:opacity .3s}
+html[dir="rtl"] .value-card::before{inset:0 0 0 auto}
+.value-card:hover::before{opacity:1}
+.value-card .num{font-family:var(--ff-display);font-size:2.4rem;font-weight:700;color:rgba(198,161,91,.32);line-height:1;margin-bottom:.6rem}
+.value-card h3{margin-bottom:.5rem}
+
+.dark-band{background:radial-gradient(700px 400px at 80% 0%, rgba(198,161,91,.18), transparent 60%),linear-gradient(150deg,#0E1116,#1A1F27 60%,#10151C);color:#fff}
+.dark-band h2,.dark-band h3{color:#fff}
+.dark-band p{color:#B8C1CE}
+.dark-band .eyebrow{color:var(--gold-2)}
+.split-dark{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,4rem);align-items:center}
+.benefit{display:flex;gap:1rem;align-items:flex-start;padding:1.15rem 0;border-bottom:1px solid rgba(255,255,255,.09)}
+.benefit:last-child{border-bottom:none}
+.benefit .vi{width:46px;height:46px;flex:0 0 auto;border-radius:13px;display:grid;place-items:center;background:rgba(198,161,91,.14);border:1px solid rgba(198,161,91,.3);color:var(--gold-2)}
+.benefit h3{font-size:1.05rem;margin-bottom:.25rem}
+.benefit p{font-size:.92rem;margin:0}
+
+.timeline{position:relative;margin-top:2.4rem;padding-inline-start:2rem}
+.timeline::before{content:"";position:absolute;inset-inline-start:7px;top:6px;bottom:6px;width:2px;background:linear-gradient(180deg,var(--gold),rgba(198,161,91,.1))}
+.timeline li{position:relative;padding-bottom:1.7rem}
+.timeline li:last-child{padding-bottom:0}
+.timeline li::before{content:"";position:absolute;inset-inline-start:-2rem;top:.45rem;width:16px;height:16px;border-radius:50%;background:var(--paper);border:2px solid var(--gold);box-shadow:0 0 0 4px rgba(198,161,91,.14)}
+.timeline h3{font-size:1.05rem;margin-bottom:.3rem}
+.timeline p{font-size:.94rem}
+
+.cta-band{position:relative;overflow:hidden;border-radius:28px;background:linear-gradient(140deg,#10151C,#1E2530 55%,#0E1116);color:#fff;padding:clamp(2.4rem,5vw,4rem);box-shadow:var(--shadow-lg);border:1px solid rgba(198,161,91,.22)}
+.cta-band::after{content:"";position:absolute;width:520px;height:520px;border-radius:50%;right:-160px;top:-220px;background:radial-gradient(circle,rgba(198,161,91,.28),transparent 65%);pointer-events:none}
+html[dir="rtl"] .cta-band::after{right:auto;left:-160px}
+.cta-band h2,.cta-band p{position:relative;z-index:2}
+.cta-band p{color:#B8C1CE;margin-top:1rem;max-width:56ch}
+.cta-actions{display:flex;flex-wrap:wrap;gap:.9rem;margin-top:2rem;position:relative;z-index:2}
+
+.site-footer{background:var(--ink);color:#9AA5B4;padding:clamp(3rem,6vw,4.5rem) 0 1.8rem;margin-top:clamp(3rem,6vw,5rem)}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:clamp(1.6rem,4vw,3rem)}
+.site-footer h4{color:#fff;font-size:.82rem;letter-spacing:.16em;text-transform:uppercase;margin-bottom:1.1rem;font-family:var(--ff-body);font-weight:800}
+html[dir="rtl"] .site-footer h4{letter-spacing:0}
+.site-footer a:hover{color:var(--gold-2)}
+.footer-brand{display:flex;align-items:center;gap:.8rem;margin-bottom:1.1rem}
+.footer-brand .brand-name{color:#fff}
+.footer-links{display:grid;gap:.65rem;font-size:.92rem}
+.footer-bottom{margin-top:clamp(2rem,4vw,3rem);padding-top:1.5rem;border-top:1px solid rgba(255,255,255,.09);display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between;font-size:.82rem}
+
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.8,.2,1)}
+.reveal.in{opacity:1;transform:none}
+
+@media (max-width:980px){
+  .split,.split-dark{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:860px){
+  .nav-links,.nav-right .btn{display:none}
+  .hamburger{display:inline-flex}
+}
+@media (max-width:600px){
+  .footer-grid{grid-template-columns:1fr}
+  .brand-sub{display:none}
+}
+@media (prefers-reduced-motion:reduce){*{animation-duration:.001ms !important;transition-duration:.001ms !important}}
+</style>
+</head>
+<body>
+
+<header class="site-header" id="siteHeader">
+  <div class="container">
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="index.html" class="brand" aria-label="NESRAT AUTO SHOWROOM ALG">
+        <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true">
+          <defs><linearGradient id="lgBrand" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#C6A15B"/><stop offset="1" stop-color="#E0C48A"/></linearGradient></defs>
+          <rect x="1" y="1" width="46" height="46" rx="13" fill="#0E1116"/>
+          <rect x="1" y="1" width="46" height="46" rx="13" fill="none" stroke="url(#lgBrand)" stroke-width="1.4" opacity=".65"/>
+          <path d="M11 30h26l-2.4-7.2a3 3 0 0 0-2.85-2.05H16.25a3 3 0 0 0-2.85 2.05L11 30Z" fill="url(#lgBrand)"/>
+          <circle cx="17.5" cy="32" r="3.1" fill="#0E1116" stroke="#C6A15B" stroke-width="1.5"/>
+          <circle cx="30.5" cy="32" r="3.1" fill="#0E1116" stroke="#C6A15B" stroke-width="1.5"/>
+          <path d="M15 17.5l3.6 5.2M33 17.5l-3.6 5.2" stroke="#E0C48A" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">NESRAT AUTO</span>
+          <span class="brand-sub" data-i18n="brandSub">Showroom · Enchères</span>
+        </span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html" data-i18n="navHome">Accueil</a></li>
+        <li><a href="about.html" class="active" data-i18n="navAbout">À propos</a></li>
+        <li><a href="services.html" data-i18n="navServices">Services</a></li>
+        <li><a href="contact.html" data-i18n="navContact">Contact</a></li>
+      </ul>
+      <div class="nav-right">
+        <div class="lang-switch" role="group" aria-label="Langue / اللغة">
+          <button type="button" data-lang="fr" class="active" aria-pressed="true">FR</button>
+          <button type="button" data-lang="ar" aria-pressed="false">AR</button>
+        </div>
+        <a href="tel:+213563054683" class="btn btn-primary" data-i18n="navCall"><i class="fa-solid fa-phone"></i> 0563 05 46 83</a>
+        <button class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false" aria-controls="mobileMenu"><span></span></button>
+      </div>
+    </nav>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <div class="container">
+      <ul>
+        <li><a href="index.html" data-i18n="navHome">Accueil</a></li>
+        <li><a href="about.html" class="active" data-i18n="navAbout">À propos</a></li>
+        <li><a href="services.html" data-i18n="navServices">Services</a></li>
+        <li><a href="contact.html" data-i18n="navContact">Contact</a></li>
+        <li style="margin-top:.6rem"><a href="tel:+213563054683" class="btn btn-primary" style="width:100%" data-i18n="navCall"><i class="fa-solid fa-phone"></i> 0563 05 46 83</a></li>
+      </ul>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <section class="page-hero">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Fil d'Ariane">
+        <a href="index.html" data-i18n="navHome">Accueil</a><span>/</span><span data-i18n="navAbout">À propos</span>
+      </nav>
+      <span class="eyebrow" data-i18n="phEyebrow">Qui sommes-nous</span>
+      <h1 data-i18n="phTitle">Un showroom dédié aux enchères automobiles</h1>
+      <p data-i18n="phLead">NESRAT AUTO SHOWROOM ALG est une adresse d'Ain Benian tournée vers la vente aux enchères de voitures. Nous présentons ici notre approche, nos valeurs et notre manière d'accompagner les visiteurs.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="split">
+        <div class="reveal">
+          <span class="eyebrow" data-i18n="abEyebrow">Notre présentation</span>
+          <h2 style="margin-top:1rem" data-i18n="abTitle">Une activité lisible, au plus près des véhicules</h2>
+          <p class="lead" style="margin-top:1.2rem" data-i18n="abP1">
+            NESRAT AUTO SHOWROOM ALG exerce son activité dans le domaine de la vente aux enchères de voitures. Notre showroom, situé à Ain Benian, constitue le point de contact naturel pour toute personne intéressée par ce mode d'acquisition.
+          </p>
+          <p style="margin-top:1rem" data-i18n="abP2">
+            Nous considérons qu'une bonne expérience d'enchères repose sur des informations claires et sur un échange direct. C'est pourquoi nous privilégions un accueil humain, la disponibilité et la franchise dans nos explications.
+          </p>
+          <p style="margin-top:1rem" data-i18n="abP3">
+            Notre rôle n'est pas de promettre un résultat, mais de vous donner les moyens de comprendre ce qui est proposé et de décider en conscience.
+          </p>
+          <div style="margin-top:2rem;display:flex;flex-wrap:wrap;gap:.9rem">
+            <a href="services.html" class="btn btn-primary" data-i18n="abBtn1">Voir nos services <i class="fa-solid fa-arrow-right"></i></a>
+            <a href="contact.html" class="btn btn-ghost" data-i18n="abBtn2">Nous contacter</a>
+          </div>
+        </div>
+
+        <div class="visual-panel reveal">
+          <svg viewBox="0 0 600 450" role="img" aria-label="Illustration abstraite du showroom et de la vente aux enchères">
+            <defs>
+              <linearGradient id="abG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#C6A15B"/><stop offset="1" stop-color="#EFD9AC"/></linearGradient>
+              <radialGradient id="abGlow" cx="50%" cy="40%" r="60%"><stop offset="0" stop-color="#C6A15B" stop-opacity=".45"/><stop offset="1" stop-color="#C6A15B" stop-opacity="0"/></radialGradient>
+            </defs>
+            <rect width="600" height="450" fill="#131821"/>
+            <circle cx="300" cy="190" r="210" fill="url(#abGlow)"/>
+            <g fill="none" stroke="#C6A15B" stroke-opacity=".3">
+              <circle cx="300" cy="200" r="150"/><circle cx="300" cy="200" r="112" stroke-dasharray="6 9"/>
+            </g>
+            <g transform="translate(110 190)">
+              <path d="M10 84 C10 63 24 53 46 50 L74 24 C85 14 101 9 118 9 H176 C193 9 209 15 220 26 L246 50 C268 53 282 63 282 84 L282 100 C282 109 275 116 266 116 H26 C17 116 10 109 10 100Z" fill="url(#abG)"/>
+              <path d="M60 49 L84 26 C90 20 99 18 110 18 H130 V49Z" fill="#131821" opacity=".78"/>
+              <path d="M142 18 H172 C183 18 194 22 203 31 L220 49 H142Z" fill="#131821" opacity=".78"/>
+              <circle cx="74" cy="108" r="22" fill="#131821" stroke="url(#abG)" stroke-width="4.6"/>
+              <circle cx="74" cy="108" r="8.6" fill="url(#abG)"/>
+              <circle cx="218" cy="108" r="22" fill="#131821" stroke="url(#abG)" stroke-width="4.6"/>
+              <circle cx="218" cy="108" r="8.6" fill="url(#abG)"/>
+            </g>
+            <g transform="translate(430 74) rotate(16)">
+              <rect width="78" height="18" rx="8" fill="url(#abG)"/>
+              <rect x="27" y="16" width="24" height="54" rx="11" fill="#EFD9AC" opacity=".92"/>
+              <rect x="-6" y="68" width="90" height="11" rx="5.5" fill="#C6A15B" opacity=".85"/>
+            </g>
+            <g fill="#EFD9AC" opacity=".8">
+              <circle cx="90" cy="90" r="3"/><circle cx="520" cy="300" r="2.6"/><circle cx="150" cy="360" r="2.2"/>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="background:linear-gradient(180deg,transparent,rgba(198,161,91,.07) 35%,transparent);padding-top:0">
+    <div class="container">
+      <div class="sec-head center reveal">
+        <span class="eyebrow" data-i18n="valEyebrow">Nos valeurs</span>
+        <h2 data-i18n="valTitle">Une manière de travailler, plus qu'une promesse</h2>
+        <p data-i18n="valLead">Nos valeurs se traduisent par des comportements concrets dans la relation avec nos visiteurs.</p>
+      </div>
+
+      <div class="values-grid">
+        <article class="value-card reveal">
+          <div class="num">01</div>
+          <h3 data-i18n="v1Title">Transparence</h3>
+          <p data-i18n="v1Text">Nous expliquons les étapes d'une enchère sans jargon inutile et sans zone d'ombre.</p>
+        </article>
+        <article class="value-card reveal">
+          <div class="num">02</div>
+          <h3 data-i18n="v2Title">Écoute</h3>
+          <p data-i18n="v2Text">Chaque visiteur a un projet propre. Nous prenons le temps de le comprendre.</p>
+        </article>
+        <article class="value-card reveal">
+          <div class="num">03</div>
+          <h3 data-i18n="v3Title">Rigueur</h3>
+          <p data-i18n="v3Text">Nous nous tenons à un discours cohérent, fondé uniquement sur ce que nous savons.</p>
+        </article>
+        <article class="value-card reveal">
+          <div class="num">04</div>
+          <h3 data-i18n="v4Title">Proximité</h3>
+          <p data-i18n="v4Text">Un showroom local à Ain Benian, joignable facilement par téléphone.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section dark-band">
+    <div class="container">
+      <div class="split-dark">
+        <div class="reveal">
+          <span class="eyebrow" data-i18n="expEyebrow">Notre approche</span>
+          <h2 style="margin-top:1rem" data-i18n="expTitle">Comment nous concevons l'expérience d'une vente aux enchères</h2>
+          <p class="lead" style="margin-top:1.2rem;color:#B8C1CE" data-i18n="expLead">Une vente aux enchères automobile comporte plusieurs moments clés. Notre approche consiste à rendre chacun d'eux plus compréhensible.</p>
+
+          <ul class="timeline">
+            <li>
+              <h3 data-i18n="t1Title">Avant la vente</h3>
+              <p data-i18n="t1Text">Nous éclairons les questions générales et orientons vers les informations utiles pour se préparer sereinement.</p>
+            </li>
+            <li>
+              <h3 data-i18n="t2Title">Pendant la vente</h3>
+              <p data-i18n="t2Text">Le suivi se fait dans un cadre organisé, où la participation de chacun est clairement identifiée.</p>
+            </li>
+            <li>
+              <h3 data-i18n="t3Title">Après la vente</h3>
+              <p data-i18n="t3Text">Nous restons disponibles pour échanger sur les étapes qui suivent l'attribution d'un véhicule.</p>
+            </li>
+          </ul>
+        </div>
+
+        <div class="reveal">
+          <div style="border-radius:26px;overflow:hidden;border:1px solid rgba(198,161,91,.28);box-shadow:0 30px 70px rgba(0,0,0,.45);aspect-ratio:1/1;position:relative;background:#0B0E13">
+            <svg viewBox="0 0 500 500" style="position:absolute;inset:0;width:100%;height:100%" aria-hidden="true">
+              <defs>
+                <radialGradient id="eGlow" cx="50%" cy="42%" r="62%"><stop offset="0" stop-color="#C6A15B" stop-opacity=".45"/><stop offset="1" stop-color="#C6A15B" stop-opacity="0"/></radialGradient>
+                <linearGradient id="eG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#C6A15B"/><stop offset="1" stop-color="#F0DCB1"/></linearGradient>
+              </defs>
+              <rect width="500" height="500" fill="#0B0E13"/>
+              <circle cx="250" cy="220" r="215" fill="url(#eGlow)"/>
+              <g fill="none" stroke="#C6A15B" stroke-opacity=".35">
+                <circle cx="250" cy="250" r="170"/><circle cx="250" cy="250" r="130" stroke-dasharray="7 10"/><circle cx="250" cy="250" r="90"/>
+              </g>
+              <g transform="translate(250 250)">
+                <circle r="46" fill="#12161D" stroke="url(#eG)" stroke-width="3"/>
+                <path d="M0 -26 V0 L18 12" stroke="url(#eG)" stroke-width="4" fill="none" stroke-linecap="round"/>
+              </g>
+              <g fill="none" stroke="url(#eG)" stroke-width="1.6" opacity=".75">
+                <path d="M96 96 l18-13 18 13 -18 13z"/>
+                <path d="M368 96 l18-13 18 13 -18 13z"/>
+                <path d="M96 390 l18-13 18 13 -18 13z"/>
+                <path d="M368 390 l18-13 18 13 -18 13z"/>
+              </g>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="sec-head center reveal">
+        <span class="eyebrow" data-i18n="factEyebrow">Repères</span>
+        <h2 data-i18n="factTitle">Les informations utiles sur notre établissement</h2>
+        <p data-i18n="factLead">Des éléments concrets, volontairement limités à ce qui est vérifiable.</p>
+      </div>
+      <div class="grid-3">
+        <article class="card reveal">
+          <span class="ic"><i class="fa-solid fa-gavel"></i></span>
+          <h3 data-i18n="f1Title">Activité principale</h3>
+          <p data-i18n="f1Text">Vente aux enchères de voitures.</p>
+        </article>
+        <article class="card reveal">
+          <span class="ic"><i class="fa-solid fa-location-dot"></i></span>
+          <h3 data-i18n="f2Title">Localisation</h3>
+          <p data-i18n="f2Text">Ain Benian, Algérie.</p>
+        </article>
+        <article class="card reveal">
+          <span class="ic"><i class="fa-solid fa-phone"></i></span>
+          <h3 data-i18n="f3Title">Téléphone</h3>
+          <p><a href="tel:+213563054683" style="color:var(--gold-deep);font-weight:700">0563 05 46 83</a></p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0">
+    <div class="container">
+      <div class="cta-band reveal">
+        <span class="eyebrow" data-i18n="ctaEyebrow">Allons plus loin</span>
+        <h2 style="margin-top:1rem" data-i18n="ctaTitle">Envie d'en savoir plus sur une enchère ?</h2>
+        <p data-i18n="ctaText">Notre équipe est disponible pour répondre à vos questions. Un appel suffit souvent pour y voir clair.</p>
+        <div class="cta-actions">
+          <a href="tel:+213563054683" class="btn btn-gold"><i class="fa-solid fa-phone"></i> 0563 05 46 83</a>
+          <a href="contact.html" class="btn btn-light" data-i18n="ctaBtn2">Page contact <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">
+          <svg width="40" height="40" viewBox="0 0 48 48" aria-hidden="true">
+            <rect x="1" y="1" width="46" height="46" rx="13" fill="#1A1F27"/>
+            <rect x="1" y="1" width="46" height="46" rx="13" fill="none" stroke="#C6A15B" stroke-width="1.4" opacity=".65"/>
+            <path d="M11 30h26l-2.4-7.2a3 3 0 0 0-2.85-2.05H16.25a3 3 0 0 0-2.85 2.05L11 30Z" fill="#C6A15B"/>
+            <circle cx="17.5" cy="32" r="3.1" fill="#1A1F27" stroke="#C6A15B" stroke-width="1.5"/>
+            <circle cx="30.5" cy="32" r="3.1" fill="#1A1F27" stroke="#C6A15B" stroke-width="1.5"/>
+          </svg>
+          <span class="brand-text">
+            <span class="brand-name">NESRAT AUTO SHOWROOM ALG</span>
+            <span class="brand-sub" data-i18n="brandSub">Showroom · Enchères</span>
+          </span>
+        </div>
+        <p style="font-size:.92rem;max-width:38ch" data-i18n="footAbout">Vente aux enchères de voitures à Ain Benian. Une approche claire et professionnelle de l'automobile.</p>
+      </div>
+      <div>
+        <h4 data-i18n="footNav">Navigation</h4>
+        <div class="footer-links">
+          <a href="index.html" data-i18n="navHome">Accueil</a>
+          <a href="about.html" data-i18n="navAbout">À propos</a>
+          <a href="services.html" data-i18n="navServices">Services</a>
+          <a href="contact.html" data-i18n="navContact">Contact</a>
+        </div>
+      </div>
+      <div>
+        <h4 data-i18n="footContact">Contact</h4>
+        <div class="footer-links">
+          <a href="tel:+213563054683"><i class="fa-solid fa-phone"></i> 0563 05 46 83</a>
+          <span><i class="fa-solid fa-location-dot"></i> <span data-i18n="addr">Ain Benian</span></span>
+          <span><i class="fa-solid fa-gavel"></i> <span data-i18n="footActivity">Vente aux enchères de voitures</span></span>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 NESRAT AUTO SHOWROOM ALG.</span>
+      <span data-i18n="footRights">Tous droits réservés.</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  const I18N = {
+    fr: {
+      brandSub:"Showroom · Enchères", navHome:"Accueil", navAbout:"À propos", navServices:"Services", navContact:"Contact",
+      navCall:"0563 05 46 83",
+      phEyebrow:"Qui sommes-nous",
+      phTitle:"Un showroom dédié aux enchères automobiles",
+      phLead:"NESRAT AUTO SHOWROOM ALG est une adresse d'Ain Benian tournée vers la vente aux enchères de voitures. Nous présentons ici notre approche, nos valeurs et notre manière d'accompagner les visiteurs.",
+      abEyebrow:"Notre présentation", abTitle:"Une activité lisible, au plus près des véhicules",
+      abP1:"NESRAT AUTO SHOWROOM ALG exerce son activité dans le domaine de la vente aux enchères de voitures. Notre showroom, situé à Ain Benian, constitue le point de contact naturel pour toute personne intéressée par ce mode d'acquisition.",
+      abP2:"Nous considérons qu'une bonne expérience d'enchères repose sur des informations claires et sur un échange direct. C'est pourquoi nous privilégions un accueil humain, la disponibilité et la franchise dans nos explications.",
+      abP3:"Notre rôle n'est pas de promettre un résultat, mais de vous donner les moyens de comprendre ce qui est proposé et de décider en conscience.",
+      abBtn1:"Voir nos services", abBtn2:"Nous contacter",
+      valEyebrow:"Nos valeurs", valTitle:"Une manière de travailler, plus qu'une promesse",
+      valLead:"Nos valeurs se traduisent par des comportements concrets dans la relation avec nos visiteurs.",
+      v1Title:"Transparence", v1Text:"Nous expliquons les étapes d'une enchère sans jargon inutile et sans zone d'ombre.",
+      v2Title:"Écoute", v2Text:"Chaque visiteur a un projet propre. Nous prenons le temps de le comprendre.",
+      v3Title:"Rigueur", v3Text:"Nous nous tenons à un discours cohérent, fondé uniquement sur ce que nous savons.",
+      v4Title:"Proximité", v4Text:"Un showroom local à Ain Benian, joignable facilement par téléphone.",
+      expEyebrow:"Notre approche", expTitle:"Comment nous concevons l'expérience d'une vente aux enchères",
+      expLead:"Une vente aux enchères automobile comporte plusieurs moments clés. Notre approche consiste à rendre chacun d'eux plus compréhensible.",
+      t1Title:"Avant la vente", t1Text:"Nous éclairons les questions générales et orientons vers les informations utiles pour se préparer sereinement.",
+      t2Title:"Pendant la vente", t2Text:"Le suivi se fait dans un cadre organisé, où la participation de chacun est clairement identifiée.",
+      t3Title:"Après la vente", t3Text:"Nous restons disponibles pour échanger sur les étapes qui suivent l'attribution d'un véhicule.",
+      factEyebrow:"Repères", factTitle:"Les informations utiles sur notre établissement",
+      factLead:"Des éléments concrets, volontairement limités à ce qui est vérifiable.",
+      f1Title:"Activité principale", f1Text:"Vente aux enchères de voitures.",
+      f2Title:"Localisation", f2Text:"Ain Benian, Algérie.",
+      f3Title:"Téléphone",
+      ctaEyebrow:"Allons plus loin", ctaTitle:"Envie d'en savoir plus sur une enchère ?",
+      ctaText:"Notre équipe est disponible pour répondre à vos questions. Un appel suffit souvent pour y voir clair.",
+      ctaBtn2:"Page contact",
+      footAbout:"Vente aux enchères de voitures à Ain Benian. Une approche claire et professionnelle de l'automobile.",
+      footNav:"Navigation", footContact:"Contact", addr:"Ain Benian",
+      footActivity:"Vente aux enchères de voitures", footRights:"Tous droits réservés."
+    },
+    ar: {
+      brandSub:"معرض · مزادات", navHome:"الرئيسية", navAbout:"من نحن", navServices:"الخدمات", navContact:"اتصل بنا",
+      navCall:"0563 05 46 83",
+      phEyebrow:"من نحن",
+      phTitle:"معرض مخصص لمزادات السيارات",
+      phLead:"NESRAT AUTO SHOWROOM ALG عنوان في عين البنيان متوجه نحو مزاد السيارات. نعرض هنا مقاربتنا وقيمنا وطريقتنا في مرافقة الزوار.",
+      abEyebrow:"تقديمنا", abTitle:"نشاط واضح، قريب من السيارات",
+      abP1:"ينشط NESRAT AUTO SHOWROOM ALG في مجال مزاد السيارات. معرضنا، الكائن بعين البنيان، يشكل نقطة التواصل الطبيعية لكل من يهتم بهذا النمط من الاقتناء.",
+      abP2:"نعتبر أن تجربة المزاد الجيدة تقوم على معلومات واضحة وتواصل مباشر. لهذا نُقدّر الاستقبال الإنساني والتوفر والصراحة في الشروحات.",
+      abP3:"دورنا ليس وعداً بالنتائج، بل تمكينكم من فهم المعروض واتخاذ القرار بوعي.",
+      abBtn1:"انظر خدماتنا", abBtn2:"اتصل بنا",
+      valEyebrow:"قيمنا", valTitle:"طريقة عمل أكثر من كونها وعداً",
+      valLead:"قيمنا تترجم إلى سلوكيات ملموسة في العلاقة مع زوارنا.",
+      v1Title:"الشفافية", v1Text:"نشرح مراحل المزاد دون تعقيد وبلا مناطق غامضة.",
+      v2Title:"الاستماع", v2Text:"لكل زائر مشروعه الخاص. نأخذ الوقت لفهمه.",
+      v3Title:"الصرامة", v3Text:"نلتزم بخطاب متسق، مبني فقط على ما نعرفه.",
+      v4Title:"القرب", v4Text:"معرض محلي في عين البنيان، سهل التواصل هاتفياً.",
+      expEyebrow:"مقاربتنا", expTitle:"كيف نتصور تجربة المزاد",
+      expLead:"مزاد السيارات يتضمن عدة لحظات أساسية. مقاربتنا هي جعل كل واحدة منها أوضح.",
+      t1Title:"قبل المزاد", t1Text:"نوضح الأسئلة العامة ونوجه إلى المعلومات المفيدة للاستعداد بهدوء.",
+      t2Title:"أثناء المزاد", t2Text:"تتم المتابعة في إطار منظم، حيث تُحدَّد مشاركة كل طرف بوضوح.",
+      t3Title:"بعد المزاد", t3Text:"نبقى متاحين للتبادل حول الخطوات التي تلي إسناد السيارة.",
+      factEyebrow:"مراجع", factTitle:"معلومات مفيدة حول مؤسستنا",
+      factLead:"عناصر ملموسة، محدودة عن قصد بما هو قابل للتحقق.",
+      f1Title:"النشاط الرئيسي", f1Text:"مزاد السيارات.",
+      f2Title:"الموقع", f2Text:"عين البنيان، الجزائر.",
+      f3Title:"الهاتف",
+      ctaEyebrow:"لنذهب أبعد", ctaTitle:"ترغب في معرفة المزيد عن مزاد؟",
+      ctaText:"فريقنا متاح للإجابة على أسئلتكم. غالباً ما تكفي مكالمة واحدة لتوضيح الصورة.",
+      ctaBtn2:"صفحة الاتصال",
+      footAbout:"مزاد السيارات في عين البنيان. مقاربة واضحة ومهنية للسيارات.",
+      footNav:"التنقل", footContact:"الاتصال", addr:"عين البنيان",
+      footActivity:"مزاد السيارات", footRights:"جميع الحقوق محفوظة."
+    }
+  };
+
+  const header = document.getElementById('siteHeader');
+  window.addEventListener('scroll', () => header.classList.toggle('is-scrolled', window.scrollY > 12), {passive:true});
+
+  const ham = document.getElementById('hamburger');
+  const mm = document.getElementById('mobileMenu');
+  ham.addEventListener('click', () => {
+    const open = ham.getAttribute('aria-expanded') === 'true';
+    ham.setAttribute('aria-expanded', String(!open));
+    mm.classList.toggle('open', !open);
+  });
+
+  function setLang(lang){
+    const dict = I18N[lang];
+    const html = document.documentElement;
+    html.lang = lang;
+    html.dir = (lang === 'ar') ? 'rtl' : 'ltr';
+    document.querySelectorAll('[data-i18n]').forEach(el => {
+      const k = el.getAttribute('data-i18n');
+      if (dict[k]) el.textContent = dict[k];
+    });
+    document.querySelectorAll('.lang-switch button').forEach(b => {
+      const on = b.dataset.lang === lang;
+      b.classList.toggle('active', on);
+      b.setAttribute('aria-pressed', String(on));
+    });
+    try { localStorage.setItem('nesratLang', lang); } catch(e){}
+    document.dispatchEvent(new CustomEvent('langchange', {detail:{lang}}));
+  }
+  document.querySelectorAll('.lang-switch button').forEach(b => b.addEventListener('click', () => setLang(b.dataset.lang)));
+  let saved = 'fr';
+  try { saved = localStorage.getItem('nesratLang') || 'fr'; } catch(e){}
+  if (saved === 'ar') setLang('ar');
+
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, {threshold: 0.12, rootMargin: '0px 0px -40px 0px'});
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+})();
+</script>
+</body>
+</html>

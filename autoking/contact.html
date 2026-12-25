@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — AUTOKING</title>
+<meta name="description" content="Contactez AUTOKING, concessionnaire automobile à Ain Benian. Téléphone 0552 95 12 11, adresse RW28+57J, Ain Benian et localisation sur Google Maps.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Bebas+Neue&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<style>
+:root{
+  --ink:#0b0c0f; --ink-2:#14161b; --line:rgba(255,255,255,.09);
+  --line-2:rgba(11,12,15,.10); --paper:#f6f5f2; --paper-2:#ffffff;
+  --muted:#8b9099; --muted-d:#5d626b; --crimson:#e11d3a; --gold:#d9b06a;
+  --radius:18px; --shadow:0 24px 60px -28px rgba(11,12,15,.45);
+  --shadow-s:0 10px 30px -18px rgba(11,12,15,.5); --maxw:1240px;
+  --ease:cubic-bezier(.22,.61,.36,1);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:'Manrope',system-ui,-apple-system,'Segoe UI',sans-serif;background:var(--paper);color:var(--ink);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+html[dir="rtl"] body{font-family:'Tajawal','Manrope',sans-serif}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit}
+.wrap{width:min(100% - 40px,var(--maxw));margin-inline:auto}
+@media(max-width:600px){.wrap{width:min(100% - 28px,var(--maxw))}}
+.display{font-family:'Bebas Neue',Impact,sans-serif;letter-spacing:.02em;line-height:.92;font-weight:400}
+html[dir="rtl"] .display{font-family:'Tajawal',sans-serif;font-weight:800;letter-spacing:0;line-height:1.05}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:.72rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--crimson)}
+html[dir="rtl"] .eyebrow{letter-spacing:0;font-size:.8rem}
+.eyebrow::before{content:"";width:26px;height:1px;background:var(--crimson);display:block}
+
+.site-header{position:fixed;inset-block-start:0;inset-inline:0;z-index:100;transition:background .4s var(--ease),backdrop-filter .4s var(--ease),border-color .4s var(--ease);border-bottom:1px solid transparent}
+.site-header.scrolled{background:rgba(11,12,15,.86);backdrop-filter:blur(18px) saturate(160%);border-bottom-color:var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:24px;height:82px}
+.brand{display:flex;align-items:center;gap:12px;color:#fff}
+.brand-mark{width:40px;height:40px;flex:0 0 auto}
+.brand-name{display:flex;flex-direction:column;line-height:1}
+.brand-name b{font-family:'Bebas Neue',sans-serif;font-size:1.55rem;letter-spacing:.06em;font-weight:400}
+.brand-name span{font-size:.6rem;letter-spacing:.28em;text-transform:uppercase;color:var(--muted);margin-top:3px}
+html[dir="rtl"] .brand-name b{font-family:'Tajawal',sans-serif;font-weight:800;font-size:1.35rem;letter-spacing:0}
+html[dir="rtl"] .brand-name span{letter-spacing:.08em}
+.nav-links{display:flex;align-items:center;gap:6px;list-style:none;margin:0;padding:0}
+.nav-links a{position:relative;display:block;padding:10px 16px;border-radius:100px;font-size:.9rem;font-weight:600;color:rgba(255,255,255,.72);transition:color .3s var(--ease),background .3s var(--ease)}
+.nav-links a:hover{color:#fff;background:rgba(255,255,255,.07)}
+.nav-links a.active{color:#fff}
+.nav-links a.active::after{content:"";position:absolute;inset-block-end:2px;inset-inline-start:50%;transform:translateX(-50%);width:18px;height:2px;border-radius:2px;background:var(--crimson)}
+html[dir="rtl"] .nav-links a.active::after{transform:translateX(50%)}
+.nav-right{display:flex;align-items:center;gap:14px}
+.lang-switch{display:inline-flex;align-items:center;gap:2px;padding:4px;border-radius:100px;background:rgba(255,255,255,.08);border:1px solid var(--line)}
+.lang-switch button{border:0;background:transparent;color:rgba(255,255,255,.7);cursor:pointer;font-size:.78rem;font-weight:700;letter-spacing:.08em;padding:7px 13px;border-radius:100px;transition:all .3s var(--ease)}
+.lang-switch button:hover{color:#fff}
+.lang-switch button.on{background:var(--crimson);color:#fff;box-shadow:0 6px 18px -8px var(--crimson)}
+.call-btn{display:inline-flex;align-items:center;gap:9px;padding:11px 20px;border-radius:100px;background:#fff;color:var(--ink);font-weight:700;font-size:.86rem;transition:transform .3s var(--ease),box-shadow .3s var(--ease)}
+.call-btn:hover{transform:translateY(-2px);box-shadow:0 14px 26px -14px rgba(255,255,255,.6)}
+.call-btn i{color:var(--crimson)}
+.burger{display:none;width:46px;height:46px;border-radius:14px;border:1px solid var(--line);background:rgba(255,255,255,.07);color:#fff;cursor:pointer;align-items:center;justify-content:center}
+.mobile-panel{position:fixed;inset:0;z-index:99;background:rgba(11,12,15,.97);display:flex;flex-direction:column;justify-content:center;gap:6px;padding:40px;opacity:0;visibility:hidden;transition:opacity .35s var(--ease),visibility .35s}
+.mobile-panel.open{opacity:1;visibility:visible}
+.mobile-panel a{font-family:'Bebas Neue',sans-serif;font-size:2.2rem;color:#fff;padding:10px 0;border-bottom:1px solid var(--line);letter-spacing:.04em;opacity:0;transform:translateY(12px);transition:all .45s var(--ease)}
+html[dir="rtl"] .mobile-panel a{font-family:'Tajawal',sans-serif;font-weight:800;font-size:1.8rem;letter-spacing:0}
+.mobile-panel.open a{opacity:1;transform:none}
+.mobile-panel.open a:nth-child(2){transition-delay:.06s}
+.mobile-panel.open a:nth-child(3){transition-delay:.12s}
+.mobile-panel.open a:nth-child(4){transition-delay:.18s}
+.mobile-close{position:absolute;inset-block-start:24px;inset-inline-end:26px;width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:transparent;color:#fff;font-size:1.1rem;cursor:pointer}
+@media(max-width:980px){.nav-links,.call-btn{display:none}.burger{display:flex}}
+
+/* Page hero */
+.page-hero{position:relative;background:var(--ink);color:#fff;overflow:hidden;padding-block:170px 92px}
+.page-hero svg.bgtop{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.page-hero::after{content:"";position:absolute;inset:0;background:radial-gradient(900px 500px at 82% 10%,rgba(225,29,58,.22),transparent 62%)}
+.page-hero .wrap{position:relative;z-index:2}
+.page-hero h1{margin:18px 0 0;font-size:clamp(2.8rem,7vw,5.6rem);text-transform:uppercase;color:#fff}
+html[dir="rtl"] .page-hero h1{font-size:clamp(2.2rem,5vw,3.8rem);text-transform:none}
+.page-hero p{margin:24px 0 0;max-width:60ch;color:rgba(255,255,255,.72);line-height:1.8;font-size:1.04rem}
+.crumbs{display:inline-flex;align-items:center;gap:10px;font-size:.82rem;color:rgba(255,255,255,.55);margin-bottom:6px}
+.crumbs a:hover{color:#fff}
+.crumbs i{font-size:.62rem;opacity:.7}
+
+.section{padding-block:clamp(64px,8vw,110px)}
+.section-head{max-width:720px;margin-bottom:clamp(34px,4vw,52px)}
+.section-head h2{margin:16px 0 0;font-size:clamp(2.2rem,4.4vw,3.4rem);text-transform:uppercase}
+html[dir="rtl"] .section-head h2{font-size:clamp(1.8rem,3.4vw,2.6rem);text-transform:none}
+.section-head p{margin:20px 0 0;color:var(--muted-d);font-size:1.02rem;line-height:1.8}
+
+/* Contact cards */
+.contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.ccard{
+  position:relative;background:var(--paper-2);border:1px solid var(--line-2);border-radius:var(--radius);
+  padding:34px 30px;display:flex;flex-direction:column;gap:14px;
+  transition:transform .45s var(--ease),box-shadow .45s var(--ease),border-color .45s var(--ease);
+}
+.ccard:hover{transform:translateY(-7px);box-shadow:var(--shadow);border-color:rgba(225,29,58,.28)}
+.ccard-ico{width:56px;height:56px;border-radius:16px;display:grid;place-items:center;background:linear-gradient(140deg,rgba(225,29,58,.12),rgba(217,176,106,.14));color:var(--crimson);font-size:1.3rem;border:1px solid rgba(225,29,58,.16)}
+.ccard h3{margin:0;font-size:.76rem;letter-spacing:.2em;text-transform:uppercase;color:var(--muted-d);font-weight:700}
+html[dir="rtl"] .ccard h3{letter-spacing:0;font-size:.9rem}
+.ccard .val{font-size:1.18rem;font-weight:800;line-height:1.5;letter-spacing:-.01em;word-break:break-word}
+.ccard .sub{font-size:.86rem;color:var(--muted-d);line-height:1.7}
+.ccard a.link{display:inline-flex;align-items:center;gap:9px;font-size:.88rem;font-weight:700;color:var(--crimson);margin-top:auto;padding-top:8px}
+.ccard a.link i{font-size:.78rem;transition:transform .3s var(--ease)}
+html[dir="rtl"] .ccard a.link i{transform:scaleX(-1)}
+.ccard a.link:hover i{transform:translateX(4px)}
+html[dir="rtl"] .ccard a.link:hover i{transform:scaleX(-1) translateX(4px)}
+@media(max-width:900px){.contact-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.contact-grid{grid-template-columns:1fr}}
+
+/* Map */
+.map-shell{
+  position:relative;border-radius:26px;overflow:hidden;border:1px solid var(--line-2);
+  box-shadow:var(--shadow);background:#dfe1e4;
+}
+.map-frame{position:relative;width:100%;aspect-ratio:16/9;min-height:340px}
+.map-frame iframe{width:100%;height:100%;border:0;display:block}
+.map-foot{
+  display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px;
+  padding:22px 26px;background:var(--paper-2);border-top:1px solid var(--line-2);
+}
+.map-foot .addr{display:flex;align-items:flex-start;gap:12px;font-size:.94rem;color:var(--muted-d);line-height:1.6}
+.map-foot .addr i{color:var(--crimson);margin-top:3px}
+@media(max-width:560px){.map-frame{aspect-ratio:4/3;min-height:300px}}
+
+/* Form */
+.contact-layout{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,4vw,52px);align-items:start}
+.form-card{background:var(--paper-2);border:1px solid var(--line-2);border-radius:26px;padding:clamp(28px,4vw,44px);box-shadow:var(--shadow-s)}
+.form-card h2{margin:14px 0 8px;font-size:1.6rem;text-transform:uppercase;font-family:'Bebas Neue',sans-serif;letter-spacing:.03em;font-weight:400}
+html[dir="rtl"] .form-card h2{font-family:'Tajawal',sans-serif;font-weight:800;font-size:1.35rem;letter-spacing:0;text-transform:none}
+.form-card > p.note{color:var(--muted-d);font-size:.9rem;line-height:1.7;margin:0 0 26px}
+.field{display:flex;flex-direction:column;gap:8px;margin-bottom:18px}
+.field label{font-size:.8rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted-d)}
+html[dir="rtl"] .field label{letter-spacing:0;font-size:.9rem}
+.field input,.field textarea,.field select{
+  width:100%;padding:14px 16px;border-radius:12px;border:1px solid rgba(11,12,15,.14);
+  background:#fbfbfa;font-family:inherit;font-size:.95rem;color:var(--ink);
+  transition:border-color .3s var(--ease),box-shadow .3s var(--ease),background .3s var(--ease);
+}
+.field input:focus,.field textarea:focus,.field select:focus{
+  outline:none;border-color:var(--crimson);background:#fff;box-shadow:0 0 0 4px rgba(225,29,58,.12);
+}
+.field textarea{resize:vertical;min-height:130px}
+.field .err{font-size:.78rem;color:var(--crimson);font-weight:600;min-height:16px;display:none}
+.field.invalid input,.field.invalid textarea,.field.invalid select{border-color:var(--crimson);background:#fff6f7}
+.field.invalid .err{display:block}
+.form-actions{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:6px}
+.form-status{
+  display:none;margin-top:20px;padding:16px 18px;border-radius:14px;
+  background:rgba(16,138,86,.10);border:1px solid rgba(16,138,86,.34);color:#0b6b45;
+  font-size:.92rem;font-weight:600;line-height:1.6;align-items:flex-start;gap:12px;
+}
+.form-status.show{display:flex}
+.form-status i{margin-top:2px}
+.form-disclaimer{margin-top:18px;font-size:.78rem;color:var(--muted-d);line-height:1.65;border-top:1px dashed rgba(11,12,15,.14);padding-top:16px}
+
+.side-card{background:var(--ink);color:#fff;border-radius:26px;padding:clamp(28px,4vw,42px);position:relative;overflow:hidden}
+.side-card::after{content:"";position:absolute;inset:0;background:radial-gradient(500px 320px at 90% 8%,rgba(225,29,58,.3),transparent 62%)}
+.side-card > *{position:relative;z-index:2}
+.side-card h2{margin:14px 0 14px;font-size:1.6rem;text-transform:uppercase;font-family:'Bebas Neue',sans-serif;letter-spacing:.03em;font-weight:400}
+html[dir="rtl"] .side-card h2{font-family:'Tajawal',sans-serif;font-weight:800;font-size:1.35rem;letter-spacing:0;text-transform:none}
+.side-card p{color:rgba(255,255,255,.7);line-height:1.8;font-size:.95rem;margin:0 0 22px}
+.side-list{display:grid;gap:16px}
+.side-list a,.side-list div{display:flex;gap:14px;align-items:flex-start;padding:16px 18px;border-radius:14px;border:1px solid var(--line);background:rgba(255,255,255,.04);transition:border-color .3s var(--ease),background .3s var(--ease)}
+.side-list a:hover{border-color:rgba(217,176,106,.45);background:rgba(255,255,255,.07)}
+.side-list i{color:var(--gold);margin-top:3px;width:18px;text-align:center}
+.side-list .t{font-weight:700;font-size:.94rem;color:#fff}
+.side-list .d{font-size:.84rem;color:rgba(255,255,255,.6);margin-top:3px;line-height:1.6}
+@media(max-width:900px){.contact-layout{grid-template-columns:1fr}}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:16px 30px;border-radius:100px;font-weight:700;font-size:.94rem;cursor:pointer;border:1px solid transparent;transition:transform .3s var(--ease),box-shadow .3s var(--ease),background .3s var(--ease),color .3s var(--ease)}
+.btn-primary{background:var(--crimson);color:#fff;box-shadow:0 18px 40px -18px var(--crimson)}
+.btn-primary:hover{background:var(--ink);color:#fff;transform:translateY(-3px)}
+.btn-ghost{border-color:rgba(255,255,255,.24);color:#fff;background:rgba(255,255,255,.04)}
+.btn-ghost:hover{background:#fff;color:var(--ink);transform:translateY(-3px)}
+.btn-dark{background:var(--ink);color:#fff}
+.btn-dark:hover{background:var(--crimson);transform:translateY(-3px)}
+.btn-outline{border-color:var(--line-2);color:var(--ink)}
+.btn-outline:hover{background:var(--ink);color:#fff;transform:translateY(-3px)}
+.btn-sm{padding:12px 22px;font-size:.86rem}
+
+.footer{background:var(--ink);color:rgba(255,255,255,.62);padding-block:70px 34px;margin-top:20px}
+.footer-top{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:44px;padding-bottom:44px;border-bottom:1px solid var(--line)}
+.footer h4{color:#fff;font-size:.82rem;letter-spacing:.18em;text-transform:uppercase;margin:0 0 20px;font-weight:700}
+html[dir="rtl"] .footer h4{letter-spacing:0;font-size:.92rem}
+.footer p{line-height:1.8;font-size:.92rem;margin:0 0 14px}
+.footer ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.footer a{font-size:.92rem;transition:color .3s var(--ease)}
+.footer a:hover{color:#fff}
+.footer-bottom{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between;padding-top:26px;font-size:.82rem}
+@media(max-width:820px){.footer-top{grid-template-columns:1fr 1fr}}
+@media(max-width:540px){.footer-top{grid-template-columns:1fr}}
+
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+::-webkit-scrollbar{width:10px}
+::-webkit-scrollbar-track{background:#e9e8e4}
+::-webkit-scrollbar-thumb{background:#c9c8c3;border-radius:10px}
+::-webkit-scrollbar-thumb:hover{background:var(--crimson)}
+</style>
+</head>
+<body>
+
+<header class="site-header" id="header">
+  <div class="wrap">
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="index.html" class="brand" aria-label="AUTOKING">
+        <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true">
+          <defs>
+            <linearGradient id="lg1" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#e11d3a"/><stop offset="1" stop-color="#b0122a"/>
+            </linearGradient>
+          </defs>
+          <rect x="1.5" y="1.5" width="45" height="45" rx="13" fill="none" stroke="rgba(255,255,255,.22)" stroke-width="1.5"/>
+          <path d="M12 33 L24 12 L36 33" fill="none" stroke="url(#lg1)" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M17.6 27.4 L30.4 27.4" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+          <circle cx="24" cy="38" r="2.6" fill="#d9b06a"/>
+        </svg>
+        <span class="brand-name"><b>AUTOKING</b><span data-i18n="brand_sub">Concessionnaire auto</span></span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html" data-i18n="nav_home">Accueil</a></li>
+        <li><a href="about.html" data-i18n="nav_about">À propos</a></li>
+        <li><a href="services.html" data-i18n="nav_services">Services</a></li>
+        <li><a href="contact.html" class="active" data-i18n="nav_contact">Contact</a></li>
+      </ul>
+      <div class="nav-right">
+        <div class="lang-switch" role="group" aria-label="Langue">
+          <button type="button" class="on" data-lang="fr" aria-pressed="true">FR</button>
+          <button type="button" data-lang="ar" aria-pressed="false">AR</button>
+        </div>
+        <a href="tel:0552951211" class="call-btn"><i class="fa-solid fa-phone" aria-hidden="true"></i><span>0552 95 12 11</span></a>
+        <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mobilePanel"><i class="fa-solid fa-bars" aria-hidden="true"></i></button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<div class="mobile-panel" id="mobilePanel" role="dialog" aria-modal="true" aria-label="Menu">
+  <button class="mobile-close" id="mobileClose" aria-label="Fermer le menu"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
+  <a href="index.html" data-i18n="nav_home">Accueil</a>
+  <a href="about.html" data-i18n="nav_about">À propos</a>
+  <a href="services.html" data-i18n="nav_services">Services</a>
+  <a href="contact.html" data-i18n="nav_contact">Contact</a>
+</div>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <svg class="bgtop" viewBox="0 0 1440 620" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <defs>
+      <pattern id="grid4" width="70" height="70" patternUnits="userSpaceOnUse">
+        <path d="M70 0 L0 0 0 70" fill="none" stroke="rgba(255,255,255,.045)" stroke-width="1"/>
+      </pattern>
+    </defs>
+    <rect width="1440" height="620" fill="url(#grid4)"/>
+    <circle cx="1180" cy="180" r="230" fill="none" stroke="rgba(217,176,106,.12)" stroke-width="1"/>
+    <circle cx="1180" cy="180" r="150" fill="none" stroke="rgba(225,29,58,.16)" stroke-width="1"/>
+    <path d="M-80 520 Q720 380 1520 520" fill="none" stroke="rgba(255,255,255,.06)" stroke-width="1"/>
+  </svg>
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Fil d'Ariane">
+      <a href="index.html" data-i18n="nav_home">Accueil</a>
+      <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+      <span data-i18n="nav_contact">Contact</span>
+    </nav>
+    <span class="eyebrow" data-i18n="contact_eyebrow">Contact</span>
+    <h1 class="display" data-i18n="contact_title">Parlons ensemble</h1>
+    <p data-i18n="contact_lede">
+      Une question sur un véhicule, une direction à prendre ou une information à clarifier : notre équipe est joignable et vous accueille à Ain Benian.
+    </p>
+  </div>
+</section>
+
+<!-- CONTACT CARDS -->
+<section class="section" style="padding-bottom:0">
+  <div class="wrap">
+    <div class="contact-grid">
+      <article class="ccard reveal">
+        <div class="ccard-ico"><i class="fa-solid fa-phone" aria-hidden="true"></i></div>
+        <h3 data-i18n="cc_phone_t">Téléphone</h3>
+        <div class="val">0552 95 12 11</div>
+        <div class="sub" data-i18n="cc_phone_d">Appelez-nous directement pour échanger avec notre équipe.</div>
+        <a href="tel:0552951211" class="link">
+          <span data-i18n="cc_phone_btn">Appeler</span>
+          <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+        </a>
+      </article>
+
+      <article class="ccard reveal">
+        <div class="ccard-ico"><i class="fa-solid fa-location-dot" aria-hidden="true"></i></div>
+        <h3 data-i18n="cc_addr_t">Adresse</h3>
+        <div class="val">RW28+57J, Ain Benian</div>
+        <div class="sub" data-i18n="cc_addr_d">Retrouvez-nous à cette adresse. Utilisez l'itinéraire ci-dessous pour vous guider.</div>
+        <a href="https://www.google.com/maps/dir/?api=1&destination=36.5466296,2.9001175" target="_blank" rel="noopener" class="link">
+          <span data-i18n="cc_addr_btn">Itinéraire</span>
+          <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+        </a>
+      </article>
+
+      <article class="ccard reveal">
+        <div class="ccard-ico"><i class="fa-solid fa-star" aria-hidden="true"></i></div>
+        <h3 data-i18n="cc_rating_t">Évaluation</h3>
+        <div class="val">4.4 / 5</div>
+        <div class="sub" data-i18n="cc_rating_d">Note attribuée à notre établissement sur Google.</div>
+        <a href="https://www.google.com/maps?q=36.5466296,2.9001175" target="_blank" rel="noopener" class="link">
+          <span data-i18n="cc_rating_btn">Voir sur la carte</span>
+          <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+        </a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- MAP -->
+<section class="section">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow" data-i18n="map_eyebrow">Localisation</span>
+      <h2 class="display" data-i18n="map_title">Nous trouver</h2>
+      <p data-i18n="map_lede">AUTOKING se trouve à Ain Benian. La carte ci-dessous vous permet de visualiser notre emplacement exact.</p>
+    </div>
+
+    <div class="map-shell reveal">
+      <div class="map-frame">
+        <iframe
+          src="https://maps.google.com/maps?q=36.5466296,2.9001175&z=16&output=embed"
+          width="100%"
+          height="100%"
+          loading="lazy"
+          allowfullscreen
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Google Maps - Business Location"
+          aria-label="Carte Google Maps montrant la localisation d'AUTOKING"></iframe>
+      </div>
+      <div class="map-foot">
+        <div class="addr">
+          <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+          <div>
+            <strong style="color:var(--ink)">AUTOKING</strong><br>
+            RW28+57J, Ain Benian
+          </div>
+        </div>
+        <a href="https://www.google.com/maps/dir/?api=1&destination=36.5466296,2.9001175"
+           target="_blank" rel="noopener" class="btn btn-primary btn-sm">
+          <i class="fa-solid fa-diamond-turn-right" aria-hidden="true"></i>
+          <span data-i18n="map_directions">Itinéraire</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FORM + SIDE -->
+<section class="section" style="padding-top:0">
+  <div class="wrap">
+    <div class="contact-layout">
+
+      <div class="form-card reveal">
+        <span class="eyebrow" data-i18n="form_eyebrow">Écrivez-nous</span>
+        <h2 data-i18n="form_title">Formulaire de contact</h2>
+        <p class="note" data-i18n="form_note">
+          Renseignez les champs ci-dessous pour préparer votre message. Ce formulaire est une démonstration : il valide votre saisie localement et n'envoie, ne stocke ni ne transmet aucune donnée.
+        </p>
+
+        <form id="demoForm" novalidate>
+          <div class="field" id="f-nom">
+            <label for="nom" data-i18n="form_l_name">Nom complet</label>
+            <input type="text" id="nom" name="nom" autocomplete="name" placeholder="Ex. Karim Benali" aria-describedby="err-nom">
+            <span class="err" id="err-nom" data-i18n="form_err_name">Merci d'indiquer votre nom (2 caractères minimum).</span>
+          </div>
+
+          <div class="field" id="f-tel">
+            <label for="tel" data-i18n="form_l_phone">Téléphone</label>
+            <input type="tel" id="tel" name="tel" inputmode="tel" autocomplete="tel" placeholder="0552 95 12 11" aria-describedby="err-tel">
+            <span class="err" id="err-tel" data-i18n="form_err_phone">Veuillez saisir un numéro de téléphone valide (au moins 8 chiffres).</span>
+          </div>
+
+          <div class="field" id="f-sujet">
+            <label for="sujet" data-i18n="form_l_subject">Objet</label>
+            <select id="sujet" name="sujet" aria-describedby="err-sujet">
+              <option value="" data-i18n="form_opt_choose">Choisir un objet</option>
+              <option value="info" data-i18n="form_opt_info">Demande d'information</option>
+              <option value="vehicule" data-i18n="form_opt_vehicle">Renseignement sur un véhicule</option>
+              <option value="rdv" data-i18n="form_opt_rdv">Prise de rendez-vous</option>
+              <option value="autre" data-i18n="form_opt_other">Autre</option>
+            </select>
+            <span class="err" id="err-sujet" data-i18n="form_err_subject">Veuillez sélectionner un objet.</span>
+          </div>
+
+          <div class="field" id="f-msg">
+            <label for="message" data-i18n="form_l_message">Message</label>
+            <textarea id="message" name="message" placeholder="Décrivez brièvement votre demande…" aria-describedby="err-msg"></textarea>
+            <span class="err" id="err-msg" data-i18n="form_err_message">Merci de rédiger votre message (10 caractères minimum).</span>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary">
+              <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+              <span data-i18n="form_submit">Vérifier le formulaire</span>
+            </button>
+            <button type="reset" class="btn btn-outline btn-sm" data-i18n="form_reset">Réinitialiser</button>
+          </div>
+
+          <div class="form-status" id="formStatus" role="status" aria-live="polite">
+            <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
+            <span data-i18n="form_success">Merci ! Votre saisie est valide. Ce formulaire de démonstration ne transmet aucun message : appelez-nous au 0552 95 12 11 pour nous joindre.</span>
+          </div>
+
+          <p class="form-disclaimer" data-i18n="form_disclaimer">
+            Formulaire de démonstration uniquement. Aucune donnée n'est enregistrée, envoyée ou partagée.
+          </p>
+        </form>
+      </div>
+
+      <aside class="side-card reveal">
+        <span class="eyebrow" style="color:var(--gold)" data-i18n="side_eyebrow">Contact direct</span>
+        <h2 data-i18n="side_title">Nous joindre simplement</h2>
+        <p data-i18n="side_desc">
+          Le plus rapide reste l'appel téléphonique. Vous pouvez également venir nous rencontrer directement à Ain Benian.
+        </p>
+
+        <div class="side-list">
+          <a href="tel:0552951211">
+            <i class="fa-solid fa-phone" aria-hidden="true"></i>
+            <div>
+              <div class="t">0552 95 12 11</div>
+              <div class="d" data-i18n="side_phone_d">Appel direct avec notre équipe</div>
+            </div>
+          </a>
+          <div>
+            <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+            <div>
+              <div class="t">RW28+57J, Ain Benian</div>
+              <div class="d" data-i18n="side_addr_d">Adresse de notre établissement</div>
+            </div>
+          </div>
+          <a href="https://www.google.com/maps/dir/?api=1&destination=36.5466296,2.9001175" target="_blank" rel="noopener">
+            <i class="fa-solid fa-diamond-turn-right" aria-hidden="true"></i>
+            <div>
+              <div class="t" data-i18n="side_dir_t">Itinéraire</div>
+              <div class="d" data-i18n="side_dir_d">Ouvrir la navigation dans Google Maps</div>
+            </div>
+          </a>
+        </div>
+      </aside>
+
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div>
+        <a href="index.html" class="brand" style="margin-bottom:18px">
+          <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true">
+            <rect x="1.5" y="1.5" width="45" height="45" rx="13" fill="none" stroke="rgba(255,255,255,.22)" stroke-width="1.5"/>
+            <path d="M12 33 L24 12 L36 33" fill="none" stroke="#e11d3a" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M17.6 27.4 L30.4 27.4" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+            <circle cx="24" cy="38" r="2.6" fill="#d9b06a"/>
+          </svg>
+          <span class="brand-name"><b>AUTOKING</b><span data-i18n="brand_sub">Concessionnaire auto</span></span>
+        </a>
+        <p data-i18n="footer_about">Concessionnaire automobile situé à Ain Benian. Un espace de découverte et de conseil pour votre projet de véhicule.</p>
+      </div>
+      <div>
+        <h4 data-i18n="footer_nav">Navigation</h4>
+        <ul>
+          <li><a href="index.html" data-i18n="nav_home">Accueil</a></li>
+          <li><a href="about.html" data-i18n="nav_about">À propos</a></li>
+          <li><a href="services.html" data-i18n="nav_services">Services</a></li>
+          <li><a href="contact.html" data-i18n="nav_contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-i18n="footer_contact">Contact</h4>
+        <ul>
+          <li><a href="tel:0552951211"><i class="fa-solid fa-phone" style="width:18px" aria-hidden="true"></i> 0552 95 12 11</a></li>
+          <li><span><i class="fa-solid fa-location-dot" style="width:18px" aria-hidden="true"></i> RW28+57J, Ain Benian</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 AUTOKING. <span data-i18n="footer_rights">Tous droits réservés.</span></span>
+      <span data-i18n="footer_loc">Ain Benian, Algérie</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+const I18N = {
+  fr:{
+    brand_sub:"Concessionnaire auto",
+    nav_home:"Accueil", nav_about:"À propos", nav_services:"Services", nav_contact:"Contact",
+    contact_eyebrow:"Contact", contact_title:"Parlons ensemble",
+    contact_lede:"Une question sur un véhicule, une direction à prendre ou une information à clarifier : notre équipe est joignable et vous accueille à Ain Benian.",
+    cc_phone_t:"Téléphone", cc_phone_d:"Appelez-nous directement pour échanger avec notre équipe.", cc_phone_btn:"Appeler",
+    cc_addr_t:"Adresse", cc_addr_d:"Retrouvez-nous à cette adresse. Utilisez l'itinéraire ci-dessous pour vous guider.", cc_addr_btn:"Itinéraire",
+    cc_rating_t:"Évaluation", cc_rating_d:"Note attribuée à notre établissement sur Google.", cc_rating_btn:"Voir sur la carte",
+    map_eyebrow:"Localisation", map_title:"Nous trouver",
+    map_lede:"AUTOKING se trouve à Ain Benian. La carte ci-dessous vous permet de visualiser notre emplacement exact.",
+    map_directions:"Itinéraire",
+    form_eyebrow:"Écrivez-nous", form_title:"Formulaire de contact",
+    form_note:"Renseignez les champs ci-dessous pour préparer votre message. Ce formulaire est une démonstration : il valide votre saisie localement et n'envoie, ne stocke ni ne transmet aucune donnée.",
+    form_l_name:"Nom complet", form_l_phone:"Téléphone", form_l_subject:"Objet", form_l_message:"Message",
+    form_opt_choose:"Choisir un objet", form_opt_info:"Demande d'information",
+    form_opt_vehicle:"Renseignement sur un véhicule", form_opt_rdv:"Prise de rendez-vous", form_opt_other:"Autre",
+    form_err_name:"Merci d'indiquer votre nom (2 caractères minimum).",
+    form_err_phone:"Veuillez saisir un numéro de téléphone valide (au moins 8 chiffres).",
+    form_err_subject:"Veuillez sélectionner un objet.",
+    form_err_message:"Merci de rédiger votre message (10 caractères minimum).",
+    form_submit:"Vérifier le formulaire", form_reset:"Réinitialiser",
+    form_success:"Merci ! Votre saisie est valide. Ce formulaire de démonstration ne transmet aucun message : appelez-nous au 0552 95 12 11 pour nous joindre.",
+    form_disclaimer:"Formulaire de démonstration uniquement. Aucune donnée n'est enregistrée, envoyée ou partagée.",
+    side_eyebrow:"Contact direct", side_title:"Nous joindre simplement",
+    side_desc:"Le plus rapide reste l'appel téléphonique. Vous pouvez également venir nous rencontrer directement à Ain Benian.",
+    side_phone_d:"Appel direct avec notre équipe", side_addr_d:"Adresse de notre établissement",
+    side_dir_t:"Itinéraire", side_dir_d:"Ouvrir la navigation dans Google Maps",
+    footer_about:"Concessionnaire automobile situé à Ain Benian. Un espace de découverte et de conseil pour votre projet de véhicule.",
+    footer_nav:"Navigation", footer_contact:"Contact",
+    footer_rights:"Tous droits réservés.", footer_loc:"Ain Benian, Algérie"
+  },
+  ar:{
+    brand_sub:"وكيل سيارات",
+    nav_home:"الرئيسية", nav_about:"من نحن", nav_services:"خدماتنا", nav_contact:"اتصل بنا",
+    contact_eyebrow:"اتصال", contact_title:"لنتحدث معاً",
+    contact_lede:"سؤال حول سيارة، اتجاه تريدون سلوكه أو معلومة توضحونها: فريقنا متاح ويستقبلكم في عين بنيان.",
+    cc_phone_t:"الهاتف", cc_phone_d:"اتصلوا بنا مباشرة للتواصل مع فريقنا.", cc_phone_btn:"اتصل الآن",
+    cc_addr_t:"العنوان", cc_addr_d:"تجدوننا في هذا العنوان. استعملوا الاتجاهات أدناه لمرافقتكم.", cc_addr_btn:"الاتجاهات",
+    cc_rating_t:"التقييم", cc_rating_d:"تقييم مؤسستنا على خرائط جوجل.", cc_rating_btn:"عرض على الخريطة",
+    map_eyebrow:"الموقع", map_title:"أين تجدوننا",
+    map_lede:"يقع أوتوكينغ في عين بنيان. تتيح لكم الخريطة أدناه رؤية موقعنا بدقة.",
+    map_directions:"الاتجاهات",
+    form_eyebrow:"راسلونا", form_title:"نموذج التواصل",
+    form_note:"املأوا الحقول أدناه لتحضير رسالتكم. هذا النموذج للعرض: يتحقق من البيانات محلياً ولا يرسل ولا يخزن ولا ينقل أي بيانات.",
+    form_l_name:"الاسم الكامل", form_l_phone:"الهاتف", form_l_subject:"الموضوع", form_l_message:"الرسالة",
+    form_opt_choose:"اختر موضوعاً", form_opt_info:"طلب معلومات",
+    form_opt_vehicle:"استفسار عن سيارة", form_opt_rdv:"تحديد موعد", form_opt_other:"أخرى",
+    form_err_name:"يرجى إدخال اسمكم (حرفان على الأقل).",
+    form_err_phone:"يرجى إدخال رقم هاتف صحيح (8 أرقام على الأقل).",
+    form_err_subject:"يرجى اختيار موضوع.",
+    form_err_message:"يرجى كتابة رسالتكم (10 أحرف على الأقل).",
+    form_submit:"التحقق من النموذج", form_reset:"إعادة التعيين",
+    form_success:"شكراً! بياناتكم صحيحة. هذا النموذج للعرض ولا ينقل أي رسالة: اتصلوا بنا على 0552 95 12 11.",
+    form_disclaimer:"نموذج للعرض فقط. لا يتم حفظ أو إرسال أو مشاركة أي بيانات.",
+    side_eyebrow:"اتصال مباشر", side_title:"تواصل بسيط معنا",
+    side_desc:"الأسرع هو الاتصال الهاتفي. يمكنكم أيضاً زيارتنا مباشرة في عين بنيان.",
+    side_phone_d:"اتصال مباشر مع فريقنا", side_addr_d:"عنوان مؤسستنا",
+    side_dir_t:"الاتجاهات", side_dir_d:"فتح الملاحة في خرائط جوجل",
+    footer_about:"وكيل سيارات في عين بنيان. مساحة للاكتشاف والاستشارة لمشروعكم.",
+    footer_nav:"التنقل", footer_contact:"اتصال",
+    footer_rights:"جميع الحقوق محفوظة.", footer_loc:"عين بنيان، الجزائر"
+  }
+};
+
+function applyLang(lang){
+  document.documentElement.lang = lang;
+  document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+  document.querySelectorAll('[data-i18n]').forEach(el=>{
+    const k = el.getAttribute('data-i18n');
+    if(I18N[lang][k] !== undefined) el.innerHTML = I18N[lang][k];
+  });
+  document.querySelectorAll('.lang-switch button').forEach(b=>{
+    const on = b.dataset.lang === lang;
+    b.classList.toggle('on', on);
+    b.setAttribute('aria-pressed', on ? 'true':'false');
+  });
+  try{ localStorage.setItem('autoking_lang', lang); }catch(e){}
+}
+document.querySelectorAll('.lang-switch button').forEach(b=> b.addEventListener('click', ()=> applyLang(b.dataset.lang)));
+
+/* Header */
+const header = document.getElementById('header');
+const onScroll = ()=> header.classList.toggle('scrolled', window.scrollY > 24);
+window.addEventListener('scroll', onScroll, {passive:true}); onScroll();
+
+/* Mobile menu */
+const burger = document.getElementById('burger'), panel = document.getElementById('mobilePanel'), closeBtn = document.getElementById('mobileClose');
+function setMenu(open){ panel.classList.toggle('open', open); burger.setAttribute('aria-expanded', open?'true':'false'); document.body.style.overflow = open?'hidden':''; }
+burger.addEventListener('click', ()=> setMenu(true));
+closeBtn.addEventListener('click', ()=> setMenu(false));
+panel.querySelectorAll('a').forEach(a=> a.addEventListener('click', ()=> setMenu(false)));
+document.addEventListener('keydown', e=>{ if(e.key==='Escape') setMenu(false); });
+
+/* Reveal */
+const io = new IntersectionObserver((entries)=>{
+  entries.forEach(en=>{ if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); } });
+},{threshold:.14, rootMargin:'0px 0px -40px 0px'});
+document.querySelectorAll('.reveal').forEach((el,i)=>{ el.style.transitionDelay = (i%4)*90+'ms'; io.observe(el); });
+
+/* Demo form validation (local only) */
+const form = document.getElementById('demoForm');
+const status = document.getElementById('formStatus');
+function setErr(id, on){ document.getElementById(id).classList.toggle('invalid', on); }
+form.addEventListener('submit', function(e){
+  e.preventDefault();
+  const nom = document.getElementById('nom').value.trim();
+  const tel = document.getElementById('tel').value.trim();
+  const sujet = document.getElementById('sujet').value;
+  const msg = document.getElementById('message').value.trim();
+
+  const eName = nom.length < 2;
+  const ePhone = (tel.replace(/\D/g,'').length < 8);
+  const eSubject = sujet === '';
+  const eMsg = msg.length < 10;
+
+  setErr('f-nom', eName);
+  setErr('f-tel', ePhone);
+  setErr('f-sujet', eSubject);
+  setErr('f-msg', eMsg);
+
+  status.classList.remove('show');
+
+  if(!eName && !ePhone && !eSubject && !eMsg){
+    status.classList.add('show');
+    status.scrollIntoView({behavior:'smooth', block:'center'});
+  }
+});
+form.addEventListener('reset', function(){
+  ['f-nom','f-tel','f-sujet','f-msg'].forEach(id=> setErr(id,false));
+  status.classList.remove('show');
+});
+['nom','tel','sujet','message'].forEach(id=>{
+  const el = document.getElementById(id);
+  el.addEventListener('input', ()=>{
+    const map = {nom:'f-nom', tel:'f-tel', sujet:'f-sujet', message:'f-msg'};
+    document.getElementById(map[id]).classList.remove('invalid');
+  });
+});
+
+try{ const saved = localStorage.getItem('autoking_lang'); if(saved && I18N[saved]) applyLang(saved); }catch(e){}
+</script>
+</body>
+</html>

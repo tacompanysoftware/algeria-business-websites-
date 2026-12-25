@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Services — Hôtel Le Beau Rivage Bleu, Ain Benian</title>
+<meta name="description" content="Les prestations de l'Hôtel Le Beau Rivage Bleu à Ain Benian : hébergement, accueil, confort et services associés à un séjour hôtelier.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B2540'/%3E%3Cpath d='M12 42c6-6 12-6 18 0s12 6 18 0' stroke='%23D9A94E' stroke-width='3' fill='none' stroke-linecap='round'/%3E%3Ccircle cx='32' cy='24' r='7' fill='none' stroke='%23E9F2F8' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Manrope:wght@300;400;500;600;700&family=Noto+Kufi+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<style>
+:root{
+  --deep:#0B2540; --deep-2:#123456; --sea:#1E6B96; --sea-soft:#4E93B8;
+  --brass:#D9A94E; --brass-soft:#EFCB91;
+  --sand:#F7F4EE; --sand-2:#EFE9DE; --ink:#17222E; --muted:#5C6C7A;
+  --white:#FFFFFF; --line:rgba(11,37,64,.12);
+  --serif:'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --sans:'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius:4px;
+  --shadow-sm:0 1px 2px rgba(11,37,64,.05), 0 8px 24px -12px rgba(11,37,64,.18);
+  --shadow-md:0 2px 4px rgba(11,37,64,.04), 0 24px 48px -24px rgba(11,37,64,.28);
+  --max:1220px;
+}
+html[lang="ar"]{ --serif:'Noto Kufi Arabic', 'Cormorant Garamond', serif; --sans:'Noto Kufi Arabic', system-ui, sans-serif; }
+*,*::before,*::after{box-sizing:border-box;}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+body{margin:0;font-family:var(--sans);color:var(--ink);background:var(--sand);line-height:1.7;font-size:16.5px;overflow-x:hidden;}
+html[lang="ar"] body{line-height:1.95;font-size:16px;}
+svg{max-width:100%;display:block;}
+a{color:inherit;text-decoration:none;}
+button{font-family:inherit;}
+h1,h2,h3,h4{font-family:var(--serif);font-weight:500;line-height:1.15;margin:0;letter-spacing:-.01em;}
+p{margin:0;}
+ul{margin:0;padding:0;list-style:none;}
+:focus-visible{outline:2px solid var(--brass);outline-offset:3px;border-radius:2px;}
+.wrap{width:100%;max-width:var(--max);margin-inline:auto;padding-inline:24px;}
+.eyebrow{font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;font-weight:600;color:var(--sea);display:inline-flex;align-items:center;gap:.7rem;}
+html[lang="ar"] .eyebrow{letter-spacing:0;text-transform:none;font-size:.82rem;}
+.eyebrow::before{content:"";width:38px;height:1px;background:var(--brass);display:block;}
+.section{padding:clamp(68px,8vw,120px) 0;}
+.lead{color:var(--muted);font-size:1.03rem;max-width:64ch;}
+html[lang="ar"] .lead{max-width:70ch;}
+.center{text-align:center;}
+.center .lead{margin-inline:auto;}
+.center .eyebrow{justify-content:center;}
+.h-sec{font-size:clamp(2rem,4.2vw,3.1rem);}
+html[lang="ar"] .h-sec{font-size:clamp(1.7rem,3.6vw,2.55rem);}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.65rem;padding:.92rem 1.7rem;border-radius:var(--radius);font-size:.82rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;border:1px solid transparent;cursor:pointer;transition:.35s cubic-bezier(.2,.7,.3,1);font-family:var(--sans);}
+html[lang="ar"] .btn{letter-spacing:0;text-transform:none;font-size:.92rem;}
+.btn--primary{background:var(--deep);color:#fff;box-shadow:var(--shadow-sm);}
+.btn--primary:hover{background:var(--sea);transform:translateY(-2px);box-shadow:var(--shadow-md);}
+.btn--brass{background:var(--brass);color:var(--deep);}
+.btn--brass:hover{background:var(--brass-soft);transform:translateY(-2px);}
+.btn--ghost{background:transparent;color:var(--deep);border-color:rgba(11,37,64,.28);}
+.btn--ghost:hover{background:var(--deep);color:#fff;border-color:var(--deep);}
+
+.site-header{position:sticky;top:0;z-index:100;background:rgba(247,244,238,.86);backdrop-filter:blur(14px) saturate(150%);border-bottom:1px solid transparent;transition:border-color .35s, box-shadow .35s;}
+.site-header.is-stuck{border-bottom-color:var(--line);box-shadow:0 10px 30px -24px rgba(11,37,64,.5);}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1.2rem;min-height:80px;}
+.brand{display:flex;align-items:center;gap:.85rem;}
+.brand__mark{width:46px;height:46px;flex:0 0 46px;}
+.brand__text{display:flex;flex-direction:column;line-height:1.1;}
+.brand__name{font-family:var(--serif);font-size:1.16rem;font-weight:600;color:var(--deep);}
+.brand__sub{font-size:.6rem;letter-spacing:.28em;text-transform:uppercase;color:var(--muted);}
+html[lang="ar"] .brand__sub{letter-spacing:.05em;font-size:.68rem;}
+.nav{display:flex;align-items:center;gap:.3rem;}
+.nav a{position:relative;padding:.6rem .95rem;font-size:.82rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--deep);transition:color .3s;}
+html[lang="ar"] .nav a{letter-spacing:0;text-transform:none;font-size:.95rem;}
+.nav a::after{content:"";position:absolute;left:.95rem;right:.95rem;bottom:.32rem;height:1px;background:var(--brass);transform:scaleX(0);transform-origin:center;transition:transform .35s cubic-bezier(.2,.7,.3,1);}
+.nav a:hover::after,.nav a.is-active::after{transform:scaleX(1);}
+.nav a.is-active{color:var(--sea);}
+.header-tools{display:flex;align-items:center;gap:.7rem;}
+.lang-switch{display:inline-flex;align-items:center;background:rgba(11,37,64,.06);border:1px solid var(--line);border-radius:999px;padding:3px;}
+.lang-switch button{border:0;background:transparent;cursor:pointer;padding:.34rem .8rem;border-radius:999px;font-size:.75rem;font-weight:700;letter-spacing:.06em;color:var(--muted);transition:.3s;}
+.lang-switch button[aria-pressed="true"]{background:var(--deep);color:#fff;box-shadow:var(--shadow-sm);}
+.burger{display:none;border:1px solid var(--line);background:#fff;border-radius:var(--radius);width:44px;height:44px;align-items:center;justify-content:center;cursor:pointer;color:var(--deep);font-size:1.05rem;}
+@media (max-width:960px){
+  .nav{position:fixed;inset:80px 0 auto 0;flex-direction:column;align-items:stretch;gap:0;background:var(--sand);border-bottom:1px solid var(--line);box-shadow:var(--shadow-md);padding:.5rem 24px 1.4rem;transform:translateY(-140%);opacity:0;pointer-events:none;transition:.4s cubic-bezier(.2,.7,.3,1);}
+  .nav.is-open{transform:translateY(0);opacity:1;pointer-events:auto;}
+  .nav a{padding:.95rem .2rem;border-bottom:1px solid var(--line);}
+  .nav a::after{display:none;}
+  .burger{display:inline-flex;}
+}
+
+.page-hero{position:relative;overflow:hidden;color:#fff;background:radial-gradient(110% 90% at 10% 0%, #1B4E7A 0%, rgba(27,78,122,0) 60%), linear-gradient(160deg,#0B2540 0%, #103457 55%, #16456E 100%);padding:clamp(64px,7vw,104px) 0 clamp(64px,7vw,104px);}
+.page-hero::after{content:"";position:absolute;inset:auto 0 0 0;height:100px;background:linear-gradient(to top, var(--sand), rgba(247,244,238,0));}
+.page-hero .wrap{position:relative;z-index:2;}
+.page-hero h1{font-size:clamp(2.2rem,5vw,3.8rem);color:#fff;margin:1rem 0 1rem;letter-spacing:-.02em;}
+html[lang="ar"] .page-hero h1{font-size:clamp(1.9rem,4.2vw,3rem);line-height:1.35;}
+.page-hero p{color:rgba(233,242,248,.8);max-width:60ch;font-size:1.04rem;}
+.hero-deco{position:absolute;inset:0;z-index:1;pointer-events:none;opacity:.9;}
+
+/* service grid */
+.serv-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:56px;}
+@media (max-width:920px){.serv-grid{grid-template-columns:1fr 1fr;}}
+@media (max-width:620px){.serv-grid{grid-template-columns:1fr;}}
+.serv{position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:2.2rem 2rem 2rem;box-shadow:var(--shadow-sm);overflow:hidden;transition:transform .45s cubic-bezier(.2,.7,.3,1), box-shadow .45s, border-color .45s;}
+.serv:hover{transform:translateY(-6px);box-shadow:var(--shadow-md);border-color:rgba(217,169,78,.55);}
+.serv__top{display:flex;align-items:center;justify-content:space-between;margin-bottom:1.5rem;}
+.serv__icon{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(150deg,var(--deep),var(--sea));color:var(--brass-soft);font-size:1.2rem;}
+.serv__num{font-family:var(--serif);font-size:1.6rem;color:rgba(11,37,64,.16);line-height:1;}
+.serv h3{font-size:1.42rem;color:var(--deep);margin-bottom:.65rem;}
+.serv p{font-size:.93rem;color:var(--muted);}
+.serv ul{margin-top:1.2rem;display:grid;gap:.5rem;}
+.serv li{display:flex;gap:.65rem;font-size:.86rem;color:var(--muted);}
+.serv li i{color:var(--brass);font-size:.62rem;margin-top:.5rem;}
+
+/* process */
+.process{background:var(--deep);color:#fff;position:relative;overflow:hidden;}
+.process::before{content:"";position:absolute;inset:-30% -8% auto auto;width:620px;height:620px;border-radius:50%;background:radial-gradient(circle, rgba(30,107,150,.5), rgba(30,107,150,0) 68%);}
+.process .wrap{position:relative;z-index:2;}
+.process .eyebrow{color:var(--brass-soft);}
+.process .lead{color:rgba(233,242,248,.72);}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;margin-top:56px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.12);border-radius:var(--radius);overflow:hidden;}
+.step{background:var(--deep);padding:2rem 1.6rem;transition:background .4s;}
+.step:hover{background:var(--deep-2);}
+.step__n{font-family:var(--serif);font-size:2rem;color:var(--brass);line-height:1;}
+.step h3{font-size:1.15rem;color:#fff;margin:.9rem 0 .5rem;}
+.step p{font-size:.87rem;color:rgba(233,242,248,.7);}
+@media (max-width:960px){.steps{grid-template-columns:1fr 1fr;}}
+@media (max-width:540px){.steps{grid-template-columns:1fr;}}
+
+/* benefits */
+.benefits{display:grid;grid-template-columns:1fr 1fr;gap:clamp(34px,6vw,74px);align-items:center;}
+@media (max-width:900px){.benefits{grid-template-columns:1fr;}}
+.benefit-list{display:grid;gap:1.3rem;margin-top:2rem;}
+.benefit{display:flex;gap:1.1rem;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.35rem 1.4rem;box-shadow:var(--shadow-sm);transition:transform .4s,box-shadow .4s;}
+.benefit:hover{transform:translateX(4px);box-shadow:var(--shadow-md);}
+[dir="rtl"] .benefit:hover{transform:translateX(-4px);}
+.benefit i{font-size:1.05rem;color:var(--sea);margin-top:.25rem;}
+.benefit h3{font-size:1.06rem;font-family:var(--sans);font-weight:700;color:var(--deep);}
+.benefit p{font-size:.9rem;color:var(--muted);margin-top:.25rem;}
+.art-frame{border-radius:var(--radius);overflow:hidden;background:#fff;border:1px solid var(--line);box-shadow:var(--shadow-md);}
+.art-frame svg{width:100%;height:auto;display:block;}
+
+.cta-band{background:linear-gradient(120deg, var(--sea) 0%, var(--deep) 100%);color:#fff;border-radius:var(--radius);padding:clamp(40px,6vw,72px);display:grid;grid-template-columns:1.3fr auto;gap:32px;align-items:center;position:relative;overflow:hidden;box-shadow:var(--shadow-md);}
+.cta-band::after{content:"";position:absolute;inset:auto -60px -80px auto;width:340px;height:340px;border-radius:50%;border:1px solid rgba(255,255,255,.16);}
+.cta-band h2{font-size:clamp(1.8rem,3.4vw,2.5rem);color:#fff;}
+.cta-band p{color:rgba(233,242,248,.8);margin-top:.7rem;max-width:52ch;}
+@media (max-width:820px){.cta-band{grid-template-columns:1fr;}}
+
+.site-footer{background:#081A2D;color:rgba(233,242,248,.72);padding:clamp(56px,7vw,88px) 0 28px;}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:48px;}
+.footer-brand{display:flex;align-items:center;gap:.85rem;margin-bottom:1.2rem;}
+.footer-brand .brand__name{color:#fff;}
+.footer-brand .brand__sub{color:rgba(233,242,248,.5);}
+.site-footer p{font-size:.9rem;line-height:1.75;}
+.foot-title{font-family:var(--sans);font-size:.74rem;letter-spacing:.2em;text-transform:uppercase;color:var(--brass);font-weight:700;margin-bottom:1.1rem;}
+html[lang="ar"] .foot-title{letter-spacing:0;text-transform:none;font-size:.86rem;}
+.foot-list{display:grid;gap:.6rem;}
+.foot-list a{font-size:.9rem;transition:color .3s;}
+.foot-list a:hover{color:var(--brass-soft);}
+.foot-contact li{display:flex;gap:.7rem;font-size:.9rem;align-items:flex-start;margin-bottom:.7rem;}
+.foot-contact i{color:var(--brass);margin-top:.32rem;font-size:.8rem;}
+.footer-bottom{margin-top:48px;padding-top:22px;border-top:1px solid rgba(255,255,255,.1);display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem;font-size:.78rem;color:rgba(233,242,248,.45);}
+@media (max-width:820px){.footer-grid{grid-template-columns:1fr;gap:34px;}}
+
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .8s cubic-bezier(.2,.7,.3,1), transform .8s cubic-bezier(.2,.7,.3,1);}
+.reveal.is-visible{opacity:1;transform:none;}
+@media (prefers-reduced-motion:reduce){*{animation-duration:.001ms !important;transition-duration:.001ms !important;}.reveal{opacity:1;transform:none;}}
+</style>
+</head>
+<body>
+
+<header class="site-header" id="siteHeader">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html" aria-label="Hôtel Le Beau Rivage Bleu">
+      <svg class="brand__mark" viewBox="0 0 64 64" aria-hidden="true">
+        <rect width="64" height="64" rx="14" fill="#0B2540"/>
+        <path d="M10 43c6.5-6 12.5-6 19 0s12.5 6 19 0" fill="none" stroke="#1E6B96" stroke-width="2.5" stroke-linecap="round"/>
+        <path d="M13 49c5.5-4.5 10.5-4.5 16 0s10.5 4.5 16 0" fill="none" stroke="#D9A94E" stroke-width="2" stroke-linecap="round" opacity=".85"/>
+        <circle cx="32" cy="23" r="7.5" fill="none" stroke="#E9F2F8" stroke-width="2"/>
+        <path d="M24.5 23a7.5 7.5 0 0 1 15 0" fill="none" stroke="#D9A94E" stroke-width="2" stroke-linecap="round"/>
+        <path d="M32 15.5V12" stroke="#E9F2F8" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+      <span class="brand__text">
+        <span class="brand__name" data-i18n="brandName">Le Beau Rivage Bleu</span>
+        <span class="brand__sub" data-i18n="brandSub">Hôtel · Ain Benian</span>
+      </span>
+    </a>
+    <nav class="nav" id="mainNav" aria-label="Navigation principale">
+      <a href="index.html" data-i18n="navHome">Accueil</a>
+      <a href="about.html" data-i18n="navAbout">À propos</a>
+      <a href="services.html" class="is-active" data-i18n="navServices">Services</a>
+      <a href="contact.html" data-i18n="navContact">Contact</a>
+    </nav>
+    <div class="header-tools">
+      <div class="lang-switch" role="group" aria-label="Langue / Language">
+        <button type="button" id="btnFr" aria-pressed="true">FR</button>
+        <button type="button" id="btnAr" aria-pressed="false">AR</button>
+      </div>
+      <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="mainNav"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <section class="page-hero">
+    <svg class="hero-deco" viewBox="0 0 1440 420" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <g stroke="rgba(233,242,248,.14)" fill="none" stroke-width="1.2">
+        <path d="M-40 320C200 260 380 380 620 320s440-110 700-40 340 90 520 40"/>
+        <path d="M-40 360C200 300 380 420 620 360s440-110 700-40 340 90 520 40"/>
+        <path d="M-40 400C200 340 380 460 620 400s440-110 700-40 340 90 520 40"/>
+      </g>
+      <rect x="1050" y="60" width="240" height="240" rx="18" fill="none" stroke="rgba(217,169,78,.25)" stroke-width="1.2"/>
+      <circle cx="1170" cy="180" r="46" fill="rgba(217,169,78,.1)"/>
+    </svg>
+    <div class="wrap">
+      <span class="eyebrow" style="color:var(--brass-soft)"><span data-i18n="pageEyebrow">Services</span></span>
+      <h1 data-i18n="pageTitle">Des prestations pensées pour bien séjourner</h1>
+      <p data-i18n="pageSub">Un hôtel ne se résume pas à une chambre : c'est un ensemble d'attentions qui rendent un séjour fluide et agréable.</p>
+    </div>
+  </section>
+
+  <!-- SERVICE GRID -->
+  <section class="section">
+    <div class="wrap">
+      <div class="center reveal">
+        <span class="eyebrow" data-i18n="servEyebrow">Prestations</span>
+        <h2 class="h-sec" style="margin:1rem 0 1rem" data-i18n="servTitle">Les grandes familles de services</h2>
+        <p class="lead" data-i18n="servText">Nous présentons ici les domaines autour desquels s'organise l'expérience d'un séjour au Beau Rivage Bleu.</p>
+      </div>
+
+      <div class="serv-grid">
+        <article class="serv reveal">
+          <div class="serv__top">
+            <div class="serv__icon"><i class="fa-solid fa-bed" aria-hidden="true"></i></div>
+            <div class="serv__num">01</div>
+          </div>
+          <h3 data-i18n="s1Title">Hébergement</h3>
+          <p data-i18n="s1Text">Des chambres conçues pour le repos, avec une attention portée à l'essentiel : un lit confortable, un espace rangé et une lumière douce.</p>
+          <ul>
+            <li><i class="fa-solid fa-circle" aria-hidden="true"></i><span data-i18n="s1L1">Chambres au calme</span></li>
+            <li><i class="fa-solid fa-circle" aria-hidden="true"></i><span data-i18n="s1L2">Linge soigneusement préparé</span></li>
+            <li><i class="fa-solid fa-circle" aria-hidden="true"></i><span data-i18n="s1L3">Rangements pratiques</span></li>
+          </ul>
+        </article>
+
+        <article class="serv reveal">
+          <div class="serv__top">
+            <div class="serv__icon"><i class="fa-solid fa-bell-concierge" aria-hidden="true"></i></div>
+            <div class="serv__num">02</div>
+          </div>
+          <h3 data-i18n="s2Title">Accueil &amp; réception</h3>
+          <p data-i18n="s2Text">Le point de contact de votre séjour : orientation, réponses à vos questions et organisation de votre venue.</p>
+          <ul>
+            <li><i class="fa-solid fa-circle" aria-hidden="true"></i><span data-i18n="s2L1">Information avant l'arrivée</span></li>
+            <li><i class="fa-solid fa-circle" aria-hidden="true"></i><span data-i18n="s2L2">Accueil lors de votre venue</span></li>
+            <li><i class="fa-solid fa-circle" aria-hidden="true"></i><span data-i18n="s2L3">Conseils sur les environs</span></li>
+          </ul>
+        </article>
+
+        <article class="serv reveal">
+          <div class="serv__top">
+            <div class="serv__icon"><i class="fa-solid fa-broom" aria-hidden="true"></i></div>
+            <div class="serv__num">03</div>
+          </div>
+          <h3 data-i18n="s3Title">Entretien &amp; propreté</h3>
+          <p data-i18n="s3Text">Un entretien rigoureux des espaces communs et des chambres, acteur silencieux de votre confort.</p>
+          <ul>
+            <li><i class="fa-solid fa-circle" aria-hidden="true"></i><span data-i18n="s3L1">Entretien quotidien</span></li>
+            <li><i class="fa-solid fa-circle" aria-hidden="true"></i><span data-i18n="s3L2">Produits respectueux</span></li>
+            <li><i class="fa-solid fa-circle" aria-hidden="true"></i><span data-i18n="s3L3">Attention aux détails</span></li>
+          </ul>
+        </article>
+
+        <article class="serv reveal">
+          <div class="serv__top">
+            <div class="serv__icon"><i class="fa-solid fa-mug-hot" aria-hidden="true"></i></div>
+            <div class="serv__num">04</div>
+          </div>
+          <h3 data-i18n="s4Title">Petit matin</h3>
+          <p data-i18n="s4Text">Un moment dédié au réveil, pour commencer la journée sans précipitation et profiter de la lumière.</p>
+          <ul>
+            <li><i class="fa-solid fa-circle" aria-hidden="true"></i><span data-i18n="s4L1">Espace paisible</span></li>
+            <li><i class="fa-solid fa-circle" aria-hidden="true"></i><span data-i18n="s4L2">Ambiance calme</span></li>
+            <li><i class="fa-solid fa-circle" aria-hidden="true"></i><span data-i18n="s4L3">Moment convivial</span></li>
+          </ul>
+        </article>
+
+        <article class="serv reveal">
+          <div class="serv__top">
+            <div class="serv__icon"><i class="fa-solid fa-water" aria-hidden="true"></i></div>
+            <div class="serv__num">05</div>
+          </div>
+          <h3 data-i18n="s5Title">Vivre la côte</h3>
+          <p data-i18n="s5Text">À Ain Benian, profiter de l'air marin, des promenades et de la lumière du littoral, à deux pas de votre chambre.</p>
+          <ul>
+            <li><i class="fa-solid fa-circle" aria-hidden="true"></i><span data-i18n="s5L1">Proximité de la mer</span></li>
+            <li><i class="fa-solid fa-circle" aria-hidden="true"></i><span data-i18n="s5L2">Itinéraires et repères locaux</span></li>
+            <li><i class="fa-solid fa-circle" aria-hidden="true"></i><span data-i18n="s5L3">Ambiance côtière</span></li>
+          </ul>
+        </article>
+
+        <article class="serv reveal">
+          <div class="serv__top">
+            <div class="serv__icon"><i class="fa-solid fa-comments" aria-hidden="true"></i></div>
+            <div class="serv__num">06</div>
+          </div>
+          <h3 data-i18n="s6Title">Demandes particulières</h3>
+          <p data-i18n="s6Text">Chaque séjour est différent. Soumettez-nous vos besoins : nous étudierons ensemble la meilleure façon d'y répondre.</p>
+          <ul>
+            <li><i class="fa-solid fa-circle" aria-hidden="true"></i><span data-i18n="s6L1">Écoute attentive</span></li>
+            <li><i class="fa-solid fa-circle" aria-hidden="true"></i><span data-i18n="s6L2">Réponse personnalisée</span></li>
+            <li><i class="fa-solid fa-circle" aria-hidden="true"></i><span data-i18n="s6L3">Solutions pragmatiques</span></li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="section process">
+    <div class="wrap">
+      <div class="center reveal">
+        <span class="eyebrow" data-i18n="procEyebrow">Le parcours</span>
+        <h2 class="h-sec" style="margin:1rem 0 1rem;color:#fff" data-i18n="procTitle">Comment se déroule un séjour</h2>
+        <p class="lead" data-i18n="procText">Quatre étapes simples, de la première prise de contact au moment de partir.</p>
+      </div>
+
+      <div class="steps reveal">
+        <div class="step">
+          <div class="step__n">01</div>
+          <h3 data-i18n="st1Title">Prise de contact</h3>
+          <p data-i18n="st1Text">Vous nous écrivez ou passez nous voir. Nous écoutons votre demande et vos contraintes.</p>
+        </div>
+        <div class="step">
+          <div class="step__n">02</div>
+          <h3 data-i18n="st2Title">Organisation</h3>
+          <p data-i18n="st2Text">Nous préparons votre venue : le type d'espace, les informations utiles et les détails pratiques.</p>
+        </div>
+        <div class="step">
+          <div class="step__n">03</div>
+          <h3 data-i18n="st3Title">Votre séjour</h3>
+          <p data-i18n="st3Text">Vous arrivez et profitez du calme. Notre équipe reste disponible si un besoin apparaît.</p>
+        </div>
+        <div class="step">
+          <div class="step__n">04</div>
+          <h3 data-i18n="st4Title">Départ serein</h3>
+          <p data-i18n="st4Text">Nous veillons à un départ simple et ponctuel, et restons disponibles pour une prochaine visite.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BENEFITS -->
+  <section class="section">
+    <div class="wrap benefits">
+      <div class="reveal">
+        <div class="art-frame">
+          <svg viewBox="0 0 560 520" role="img" aria-label="Illustration d'un moment de détente">
+            <defs>
+              <linearGradient id="bBg" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#EFE9DE"/><stop offset="100%" stop-color="#DDE7EE"/>
+              </linearGradient>
+              <linearGradient id="bSea" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#4E93B8"/><stop offset="100%" stop-color="#0B2540"/>
+              </linearGradient>
+            </defs>
+            <rect width="560" height="520" fill="url(#bBg)"/>
+            <circle cx="410" cy="120" r="52" fill="#EFCB91"/>
+            <path d="M0 340h560v180H0z" fill="url(#bSea)"/>
+            <g stroke="rgba(233,242,248,.3)" stroke-width="2" fill="none">
+              <path d="M0 366c40-14 80-14 120 0s80 14 120 0 80-14 120 0 80 14 120 0 80-14 120 0 40 8 40 8"/>
+              <path d="M0 400c40-14 80-14 120 0s80 14 120 0 80-14 120 0 80 14 120 0 80-14 120 0 40 8 40 8"/>
+              <path d="M0 434c40-14 80-14 120 0s80 14 120 0 80-14 120 0 80 14 120 0 80-14 120 0 40 8 40 8"/>
+            </g>
+            <!-- umbrella -->
+            <path d="M140 340V180" stroke="#0B2540" stroke-width="3"/>
+            <path d="M60 190a80 80 0 0 1 160 0z" fill="#0B2540"/>
+            <path d="M60 190a80 80 0 0 1 160 0" fill="none" stroke="#D9A94E" stroke-width="2"/>
+            <!-- lounge chair -->
+            <path d="M300 340l60-60 70 60z" fill="rgba(11,37,64,.85)"/>
+            <path d="M320 340h130" stroke="#D9A94E" stroke-width="3"/>
+            <!-- towel -->
+            <rect x="350" y="300" width="70" height="16" rx="8" fill="#E9F2F8"/>
+          </svg>
+        </div>
+      </div>
+
+      <div class="reveal">
+        <span class="eyebrow" data-i18n="benEyebrow">Bénéfices</span>
+        <h2 class="h-sec" style="margin:1rem 0 1rem" data-i18n="benTitle">Ce que vous apporte notre organisation</h2>
+        <p class="lead" data-i18n="benText">Un séjour réussi tient souvent à des choses simples, correctement préparées.</p>
+
+        <div class="benefit-list">
+          <div class="benefit">
+            <i class="fa-solid fa-clock" aria-hidden="true"></i>
+            <div>
+              <h3 data-i18n="ben1Title">Moins de friction</h3>
+              <p data-i18n="ben1Text">Des informations claires et des demandes traitées simplement, pour vous éviter les tergiversations.</p>
+            </div>
+          </div>
+          <div class="benefit">
+            <i class="fa-solid fa-moon" aria-hidden="true"></i>
+            <div>
+              <h3 data-i18n="ben2Title">Un vrai repos</h3>
+              <p data-i18n="ben2Text">Des espaces pensés pour baisser la tension : moins de bruit, plus de douceur et de confort.</p>
+            </div>
+          </div>
+          <div class="benefit">
+            <i class="fa-solid fa-handshake" aria-hidden="true"></i>
+            <div>
+              <h3 data-i18n="ben3Title">Un rapport humain</h3>
+              <p data-i18n="ben3Text">Une interlocution attentive, capable de s'adapter à votre rythme et à vos habitudes.</p>
+            </div>
+          </div>
+          <div class="benefit">
+            <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+            <div>
+              <h3 data-i18n="ben4Title">La proximité du littoral</h3>
+              <p data-i18n="ben4Text">Un emplacement à Ain Benian qui facilite les sorties vers la côte et la découverte de la région.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section">
+    <div class="wrap">
+      <div class="cta-band reveal">
+        <div>
+          <span class="eyebrow" style="color:var(--brass-soft)" data-i18n="ctaEyebrow">Discutons ensemble</span>
+          <h2 style="margin-top:.9rem" data-i18n="ctaTitle">Une prestation qui vous intéresse ?</h2>
+          <p data-i18n="ctaText">Contactez-nous pour en savoir plus ou pour préparer votre prochaine venus au Beau Rivage Bleu.</p>
+        </div>
+        <div>
+          <a class="btn btn--brass" href="contact.html"><span data-i18n="ctaBtn">Prendre contact</span><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">
+          <svg class="brand__mark" viewBox="0 0 64 64" aria-hidden="true">
+            <rect width="64" height="64" rx="14" fill="#123456"/>
+            <path d="M10 43c6.5-6 12.5-6 19 0s12.5 6 19 0" fill="none" stroke="#4E93B8" stroke-width="2.5" stroke-linecap="round"/>
+            <path d="M13 49c5.5-4.5 10.5-4.5 16 0s10.5 4.5 16 0" fill="none" stroke="#D9A94E" stroke-width="2" stroke-linecap="round"/>
+            <circle cx="32" cy="23" r="7.5" fill="none" stroke="#E9F2F8" stroke-width="2"/>
+            <path d="M24.5 23a7.5 7.5 0 0 1 15 0" fill="none" stroke="#D9A94E" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+          <span class="brand__text">
+            <span class="brand__name" data-i18n="brandName">Le Beau Rivage Bleu</span>
+            <span class="brand__sub" data-i18n="brandSub">Hôtel · Ain Benian</span>
+          </span>
+        </div>
+        <p data-i18n="footerText">Un hôtel à Ain Benian, pensé autour du confort, de la sérénité et d'une hospitalité attentive.</p>
+      </div>
+      <div>
+        <div class="foot-title" data-i18n="footerNav">Navigation</div>
+        <ul class="foot-list">
+          <li><a href="index.html" data-i18n="navHome">Accueil</a></li>
+          <li><a href="about.html" data-i18n="navAbout">À propos</a></li>
+          <li><a href="services.html" data-i18n="navServices">Services</a></li>
+          <li><a href="contact.html" data-i18n="navContact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="foot-title" data-i18n="footerContact">Coordonnées</div>
+        <ul class="foot-contact">
+          <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span data-i18n="footerAddress">QWX2+MH Ain Benian</span></li>
+          <li><i class="fa-solid fa-star" aria-hidden="true"></i><span data-i18n="footerRating">Note : 168</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 <span data-i18n="brandName">Le Beau Rivage Bleu</span>. <span data-i18n="footerRights">Tous droits réservés.</span></span>
+      <span data-i18n="footerMade">Hôtel à Ain Benian</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var dict = {
+    fr:{
+      brandName:"Le Beau Rivage Bleu", brandSub:"Hôtel · Ain Benian",
+      navHome:"Accueil", navAbout:"À propos", navServices:"Services", navContact:"Contact",
+      pageEyebrow:"Services", pageTitle:"Des prestations pensées pour bien séjourner",
+      pageSub:"Un hôtel ne se résume pas à une chambre : c'est un ensemble d'attentions qui rendent un séjour fluide et agréable.",
+      servEyebrow:"Prestations", servTitle:"Les grandes familles de services",
+      servText:"Nous présentons ici les domaines autour desquels s'organise l'expérience d'un séjour au Beau Rivage Bleu.",
+      s1Title:"Hébergement", s1Text:"Des chambres conçues pour le repos, avec une attention portée à l'essentiel : un lit confortable, un espace rangé et une lumière douce.",
+      s1L1:"Chambres au calme", s1L2:"Linge soigneusement préparé", s1L3:"Rangements pratiques",
+      s2Title:"Accueil & réception", s2Text:"Le point de contact de votre séjour : orientation, réponses à vos questions et organisation de votre venue.",
+      s2L1:"Information avant l'arrivée", s2L2:"Accueil lors de votre venue", s2L3:"Conseils sur les environs",
+      s3Title:"Entretien & propreté", s3Text:"Un entretien rigoureux des espaces communs et des chambres, acteur silencieux de votre confort.",
+      s3L1:"Entretien quotidien", s3L2:"Produits respectueux", s3L3:"Attention aux détails",
+      s4Title:"Petit matin", s4Text:"Un moment dédié au réveil, pour commencer la journée sans précipitation et profiter de la lumière.",
+      s4L1:"Espace paisible", s4L2:"Ambiance calme", s4L3:"Moment convivial",
+      s5Title:"Vivre la côte", s5Text:"À Ain Benian, profiter de l'air marin, des promenades et de la lumière du littoral, à deux pas de votre chambre.",
+      s5L1:"Proximité de la mer", s5L2:"Itinéraires et repères locaux", s5L3:"Ambiance côtière",
+      s6Title:"Demandes particulières", s6Text:"Chaque séjour est différent. Soumettez-nous vos besoins : nous étudierons ensemble la meilleure façon d'y répondre.",
+      s6L1:"Écoute attentive", s6L2:"Réponse personnalisée", s6L3:"Solutions pragmatiques",
+      procEyebrow:"Le parcours", procTitle:"Comment se déroule un séjour",
+      procText:"Quatre étapes simples, de la première prise de contact au moment de partir.",
+      st1Title:"Prise de contact", st1Text:"Vous nous écrivez ou passez nous voir. Nous écoutons votre demande et vos contraintes.",
+      st2Title:"Organisation", st2Text:"Nous préparons votre venue : le type d'espace, les informations utiles et les détails pratiques.",
+      st3Title:"Votre séjour", st3Text:"Vous arrivez et profitez du calme. Notre équipe reste disponible si un besoin apparaît.",
+      st4Title:"Départ serein", st4Text:"Nous veillons à un départ simple et ponctuel, et restons disponibles pour une prochaine visite.",
+      benEyebrow:"Bénéfices", benTitle:"Ce que vous apporte notre organisation",
+      benText:"Un séjour réussi tient souvent à des choses simples, correctement préparées.",
+      ben1Title:"Moins de friction", ben1Text:"Des informations claires et des demandes traitées simplement, pour vous éviter les tergiversations.",
+      ben2Title:"Un vrai repos", ben2Text:"Des espaces pensés pour baisser la tension : moins de bruit, plus de douceur et de confort.",
+      ben3Title:"Un rapport humain", ben3Text:"Une interlocution attentive, capable de s'adapter à votre rythme et à vos habitudes.",
+      ben4Title:"La proximité du littoral", ben4Text:"Un emplacement à Ain Benian qui facilite les sorties vers la côte et la découverte de la région.",
+      ctaEyebrow:"Discutons ensemble", ctaTitle:"Une prestation qui vous intéresse ?",
+      ctaText:"Contactez-nous pour en savoir plus ou pour préparer votre prochaine venue au Beau Rivage Bleu.",
+      ctaBtn:"Prendre contact",
+      footerText:"Un hôtel à Ain Benian, pensé autour du confort, de la sérénité et d'une hospitalité attentive.",
+      footerNav:"Navigation", footerContact:"Coordonnées",
+      footerAddress:"QWX2+MH Ain Benian", footerRating:"Note : 168",
+      footerRights:"Tous droits réservés.", footerMade:"Hôtel à Ain Benian"
+    },
+    ar:{
+      brandName:"لو بو ريفاج بلو", brandSub:"فندق · عين بنيان",
+      navHome:"الرئيسية", navAbout:"من نحن", navServices:"الخدمات", navContact:"اتصل بنا",
+      pageEyebrow:"الخدمات", pageTitle:"خدمات مُصمّمة لإقامة ناجحة",
+      pageSub:"الفندق ليس مجرّد غرفة: إنه مجموعة من العنايات التي تجعل الإقامة سلسة وممتعة.",
+      servEyebrow:"خدماتنا", servTitle:"العائلات الكبرى للخدمات",
+      servText:"نعرض هنا المجالات التي تتمحور حولها تجربة الإقامة في لو بو ريفاج بلو.",
+      s1Title:"الإقامة", s1Text:"غرف مصمّمة للراحة، بعناية بالأساسيات: سرير مريح، وفضاء مرتّب، وضوء ناعم.",
+      s1L1:"غرف هادئة", s1L2:"بياض مُعدّ بعناية", s1L3:"تخزين عملي",
+      s2Title:"الاستقبال", s2Text:"نقطة التواصل في إقامتك: التوجيه، والإجابة عن أسئلتك، وتنظيم وصولك.",
+      s2L1:"معلومات قبل الوصول", s2L2:"استقبال عند قدومك", s2L3:"نصائح حول المحيط",
+      s3Title:"الصيانة والنظافة", s3Text:"صيانة دقيقة للفضاءات المشتركة والغرف، فاعل صامت في راحتك.",
+      s3L1:"صيانة يومية", s3L2:"مواد محترمة", s3L3:"عناية بالتفاصيل",
+      s4Title:"لحظة الصباح", s4Text:"لحظة مخصّصة للاستيقاظ، لتبدأ يومك دون عجلة وتستمتع بالضوء.",
+      s4L1:"فضاء مطمئن", s4L2:"جوّ هادئ", s4L3:"لحظة ودّية",
+      s5Title:"عيش الساحل", s5Text:"في عين بنيان، استمتع بهواء البحر والنزهات وضوء الساحل، على بُعد خطوات من غرفتك.",
+      s5L1:"قرب من البحر", s5L2:"إرشادات ومعالم محلية", s5L3:"أجواء ساحلية",
+      s6Title:"طلبات خاصة", s6Text:"كل إقامة مختلفة. اعرض علينا احتياجاتك: سنبحث معك أفضل طريقة للاستجابة لها.",
+      s6L1:"انصات واعٍ", s6L2:"ردّ مخصّص", s6L3:"حلول عملية",
+      procEyebrow:"المسار", procTitle:"كيف تسير الإقامة",
+      procText:"أربع مراحل بسيطة، من أول تواصل إلى لحظة المغادرة.",
+      st1Title:"أول تواصل", st1Text:"تراسلنا أو تمرّ علينا. نصغي لطلبك وقيدك.",
+      st2Title:"التنظيم", st2Text:"نجهّز لقدومك: نوع الفضاء، والمعلومات المفيدة، والتفاصيل العملية.",
+      st3Title:"إقامتك", st3Text:"تصل وتستمتع بالهدوء. فريقنا يبقى متاحاً إن ظهرت أي حاجة.",
+      st4Title:"مغادرة هادئة", st4Text:"نحرص على مغادرة بسيطة وفي الموعد، ونبقى متاحين لزيارة قادمة.",
+      benEyebrow:"الفوائد", benTitle:"ما يمنحه لك تنظيمنا",
+      benText:"الإقامة الناجحة تُبنى غالباً على أمور بسيطة، مُعدّة بإتقان.",
+      ben1Title:"أقل تعقيداً", ben1Text:"معلومات واضحة وطلبات تُلبّى ببساطة، لتوفّر عليك الحيرة.",
+      ben2Title:"راحة حقيقية", ben2Text:"فضاءات مخطّطة لتهدئة التوتر: ضوضاء أقل، ونعومة وراحة أكثر.",
+      ben3Title:"علاقة إنسانية", ben3Text:"تواصل منصت، قادر على التكيّف مع وتيرتك وعاداتك.",
+      ben4Title:"قرب من الساحل", ben4Text:"موقع في عين بنيان يسهّل الخروج إلى الساحل واكتشاف المنطقة.",
+      ctaEyebrow:"لنتحدّث", ctaTitle:"هل تهمّك خدمة معيّنة؟",
+      ctaText:"تواصل معنا لمعرفة المزيد أو لتحضير زيارتك القادمة إلى لو بو ريفاج بلو.",
+      ctaBtn:"تواصل معنا",
+      footerText:"فندق في عين بنيان، مصمّم حول الراحة والسكينة والضيافة الواعية.",
+      footerNav:"التنقّل", footerContact:"معلومات الاتصال",
+      footerAddress:"QWX2+MH عين بنيان", footerRating:"التقييم: 168",
+      footerRights:"جميع الحقوق محفوظة.", footerMade:"فندق في عين بنيان"
+    }
+  };
+
+  function applyLang(lang){
+    var html = document.documentElement;
+    html.setAttribute('lang', lang);
+    html.setAttribute('dir', lang === 'ar' ? 'rtl' : 'ltr');
+    var t = dict[lang];
+    document.querySelectorAll('[data-i18n]').forEach(function(el){
+      var k = el.getAttribute('data-i18n');
+      if (t[k] !== undefined) el.textContent = t[k];
+    });
+    document.getElementById('btnFr').setAttribute('aria-pressed', lang === 'fr');
+    document.getElementById('btnAr').setAttribute('aria-pressed', lang === 'ar');
+    try { localStorage.setItem('lbrb_lang', lang); } catch(e){}
+  }
+  document.getElementById('btnFr').addEventListener('click', function(){ applyLang('fr'); });
+  document.getElementById('btnAr').addEventListener('click', function(){ applyLang('ar'); });
+  var saved = null;
+  try { saved = localStorage.getItem('lbrb_lang'); } catch(e){}
+  if (saved === 'ar' || saved === 'fr') applyLang(saved);
+
+  var header = document.getElementById('siteHeader');
+  window.addEventListener('scroll', function(){ header.classList.toggle('is-stuck', window.scrollY > 12); }, {passive:true});
+
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainNav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('is-open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.innerHTML = open ? '<i class="fa-solid fa-xmark"></i>' : '<i class="fa-solid fa-bars"></i>';
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      nav.classList.remove('is-open');
+      burger.setAttribute('aria-expanded','false');
+      burger.innerHTML = '<i class="fa-solid fa-bars"></i>';
+    });
+  });
+
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if (en.isIntersecting){ en.target.classList.add('is-visible'); io.unobserve(en.target); }
+    });
+  }, {threshold:0.12, rootMargin:'0px 0px -40px 0px'});
+  document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+})();
+</script>
+</body>
+</html>

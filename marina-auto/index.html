@@ -1,0 +1,807 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Marina Auto — Vente de voitures d'occasion à Ain Benian</title>
+<meta name="description" content="Marina Auto, vendeur de voitures d'occasion à Ain Benian 16000. Une sélection de véhicules d'occasion présentés avec transparence et accompagnement personnalisé.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<style>
+:root{
+  --ink:#0b1220;
+  --ink-2:#131c2e;
+  --slate:#5a6a82;
+  --paper:#f6f7f9;
+  --white:#ffffff;
+  --accent:#e8613c;
+  --accent-soft:#ffb9a4;
+  --gold:#d9a441;
+  --line:rgba(11,18,32,.09);
+  --line-2:rgba(11,18,32,.14);
+  --radius:20px;
+  --radius-sm:12px;
+  --shadow-sm:0 2px 8px rgba(11,18,32,.05);
+  --shadow:0 14px 40px -18px rgba(11,18,32,.28);
+  --shadow-lg:0 30px 70px -30px rgba(11,18,32,.4);
+  --maxw:1200px;
+  --ff-head:'Sora',system-ui,sans-serif;
+  --ff-body:'Inter',system-ui,sans-serif;
+}
+html[lang="ar"]{
+  --ff-head:'Cairo',system-ui,sans-serif;
+  --ff-body:'Cairo',system-ui,sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:var(--ff-body);
+  background:var(--paper);
+  color:var(--ink);
+  line-height:1.65;
+  font-size:16px;
+  overflow-x:hidden;
+}
+h1,h2,h3,h4{font-family:var(--ff-head);line-height:1.15;margin:0;letter-spacing:-.02em;font-weight:600}
+p{margin:0}
+a{color:inherit;text-decoration:none}
+img,svg{max-width:100%;display:block}
+button{font-family:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{width:100%;max-width:var(--maxw);margin-inline:auto;padding-inline:24px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:12px 20px;z-index:999;border-radius:0 0 10px 0}
+.skip:focus{left:0}
+
+/* ---------- HEADER ---------- */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(246,247,249,.82);
+  backdrop-filter:saturate(180%) blur(18px);
+  -webkit-backdrop-filter:saturate(180%) blur(18px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:20px;height:76px}
+.brand{display:flex;align-items:center;gap:12px}
+.brand svg{width:44px;height:44px;flex:none}
+.brand-text{display:flex;flex-direction:column;line-height:1.05}
+.brand-name{font-family:var(--ff-head);font-weight:700;font-size:1.12rem;letter-spacing:-.03em}
+.brand-sub{font-size:.66rem;letter-spacing:.22em;text-transform:uppercase;color:var(--slate);font-weight:500}
+html[lang="ar"] .brand-sub{letter-spacing:0;text-transform:none;font-size:.72rem}
+
+.nav{display:flex;align-items:center;gap:4px}
+.nav a{
+  padding:10px 16px;border-radius:999px;font-size:.92rem;font-weight:500;color:var(--slate);
+  transition:color .25s ease,background .25s ease;position:relative;
+}
+.nav a:hover{color:var(--ink);background:rgba(11,18,32,.05)}
+.nav a[aria-current="page"]{color:var(--ink);background:var(--white);box-shadow:var(--shadow-sm)}
+
+.header-actions{display:flex;align-items:center;gap:12px}
+.lang-switch{
+  display:inline-flex;align-items:center;background:rgba(11,18,32,.06);
+  border-radius:999px;padding:4px;gap:2px;
+}
+.lang-switch button{
+  border:0;background:transparent;cursor:pointer;font-size:.78rem;font-weight:600;
+  padding:7px 14px;border-radius:999px;color:var(--slate);letter-spacing:.04em;
+  transition:background .25s ease,color .25s ease;
+}
+.lang-switch button.active{background:var(--ink);color:#fff}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  padding:14px 26px;border-radius:999px;font-weight:600;font-size:.94rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .25s ease,box-shadow .25s ease,background .25s ease,color .25s ease;
+  font-family:var(--ff-head);
+}
+.btn-primary{background:var(--ink);color:#fff;box-shadow:var(--shadow)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:var(--shadow-lg);background:#16203a}
+.btn-accent{background:var(--accent);color:#fff;box-shadow:0 14px 34px -14px rgba(232,97,60,.85)}
+.btn-accent:hover{transform:translateY(-2px);background:#d9542f}
+.btn-ghost{background:var(--white);color:var(--ink);border-color:var(--line-2);box-shadow:var(--shadow-sm)}
+.btn-ghost:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+.btn-sm{padding:10px 20px;font-size:.86rem}
+.header-cta{display:none}
+@media(min-width:1080px){.header-cta{display:inline-flex}}
+
+.burger{
+  display:none;width:46px;height:46px;border-radius:14px;border:1px solid var(--line-2);
+  background:var(--white);cursor:pointer;align-items:center;justify-content:center;
+}
+.burger span{display:block;width:18px;height:2px;background:var(--ink);border-radius:2px;position:relative;transition:.3s}
+.burger span::before,.burger span::after{content:'';position:absolute;left:0;width:18px;height:2px;background:var(--ink);border-radius:2px;transition:.3s}
+.burger span::before{top:-6px}
+.burger span::after{top:6px}
+.burger.open span{background:transparent}
+.burger.open span::before{top:0;transform:rotate(45deg)}
+.burger.open span::after{top:0;transform:rotate(-45deg)}
+
+@media(max-width:900px){
+  .nav{
+    position:fixed;inset:76px 0 auto 0;background:var(--white);flex-direction:column;
+    align-items:stretch;gap:0;padding:14px 24px 26px;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);transform:translateY(-140%);transition:transform .38s cubic-bezier(.4,0,.2,1);
+  }
+  .nav.open{transform:translateY(0)}
+  .nav a{padding:15px 8px;border-radius:10px;font-size:1rem;border-bottom:1px solid var(--line)}
+  .nav a:last-child{border-bottom:0}
+  .burger{display:inline-flex}
+  .header-cta-mobile{display:flex;margin-top:16px}
+}
+.header-cta-mobile{display:none}
+@media(max-width:900px){.header-cta-mobile{display:inline-flex;width:100%}}
+
+/* ---------- HERO ---------- */
+.hero{
+  position:relative;overflow:hidden;background:linear-gradient(165deg,#0b1220 0%,#111c31 55%,#182743 100%);
+  color:#fff;padding:96px 0 110px;
+}
+.hero::after{
+  content:'';position:absolute;inset:auto 0 0 0;height:140px;
+  background:linear-gradient(to bottom,rgba(246,247,249,0),rgba(246,247,249,.06));
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;position:relative;z-index:2}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:10px;font-size:.76rem;letter-spacing:.2em;
+  text-transform:uppercase;font-weight:600;color:var(--accent-soft);
+  padding:9px 18px;border-radius:999px;border:1px solid rgba(255,185,164,.28);
+  background:rgba(232,97,60,.1);margin-bottom:26px;
+}
+html[lang="ar"] .eyebrow{letter-spacing:0;text-transform:none;font-size:.82rem}
+.eyebrow .dot{width:7px;height:7px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px rgba(232,97,60,.2)}
+.hero h1{font-size:clamp(2.3rem,5vw,3.85rem);font-weight:600;letter-spacing:-.035em;margin-bottom:22px}
+.hero h1 em{font-style:normal;color:var(--accent-soft);position:relative;white-space:nowrap}
+.hero h1 em::after{
+  content:'';position:absolute;left:0;right:0;bottom:.06em;height:.1em;border-radius:4px;
+  background:linear-gradient(90deg,rgba(232,97,60,.85),rgba(217,164,65,.3));
+}
+.hero p.lead{font-size:1.08rem;color:rgba(255,255,255,.72);max-width:52ch;margin-bottom:34px;font-weight:300}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:44px}
+.btn-light{background:#fff;color:var(--ink)}
+.btn-light:hover{transform:translateY(-2px);box-shadow:0 24px 50px -22px rgba(0,0,0,.7)}
+.btn-outline{background:transparent;color:#fff;border-color:rgba(255,255,255,.26)}
+.btn-outline:hover{background:rgba(255,255,255,.09);transform:translateY(-2px)}
+
+.hero-facts{display:flex;flex-wrap:wrap;gap:34px;padding-top:26px;border-top:1px solid rgba(255,255,255,.12)}
+.fact{display:flex;flex-direction:column;gap:2px}
+.fact b{font-family:var(--ff-head);font-size:1.42rem;font-weight:600;letter-spacing:-.02em}
+.fact span{font-size:.8rem;color:rgba(255,255,255,.55);letter-spacing:.03em}
+
+.hero-visual{position:relative}
+.hero-visual svg{width:100%;height:auto;filter:drop-shadow(0 40px 70px rgba(0,0,0,.45))}
+.glow{position:absolute;width:520px;height:520px;border-radius:50%;filter:blur(120px);opacity:.5;pointer-events:none}
+.glow-a{background:rgba(232,97,60,.55);top:-160px;right:-120px}
+.glow-b{background:rgba(64,120,255,.35);bottom:-200px;left:-140px}
+
+@media(max-width:960px){
+  .hero{padding:66px 0 78px}
+  .hero-grid{grid-template-columns:1fr;gap:44px}
+  .hero-visual{max-width:520px;margin-inline:auto}
+}
+
+/* ---------- SECTION ---------- */
+section{position:relative}
+.sec{padding:100px 0}
+.sec-alt{background:var(--white)}
+.sec-head{max-width:720px;margin-bottom:56px}
+.sec-head.center{margin-inline:auto;text-align:center}
+.kicker{
+  display:inline-flex;align-items:center;gap:9px;font-size:.74rem;font-weight:600;
+  letter-spacing:.2em;text-transform:uppercase;color:var(--accent);margin-bottom:18px;
+}
+html[lang="ar"] .kicker{letter-spacing:0;text-transform:none;font-size:.82rem}
+.kicker::before{content:'';width:26px;height:2px;background:var(--accent);border-radius:2px}
+.sec-head.center .kicker::before{display:none}
+.sec-head h2{font-size:clamp(1.85rem,3.4vw,2.7rem);letter-spacing:-.03em;margin-bottom:18px}
+.sec-head p{color:var(--slate);font-size:1.02rem;font-weight:300;max-width:60ch}
+.sec-head.center p{margin-inline:auto}
+
+/* ---------- INTRO SPLIT ---------- */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+@media(max-width:900px){.split{grid-template-columns:1fr;gap:40px}}
+.split-figure{
+  position:relative;border-radius:var(--radius);overflow:hidden;background:linear-gradient(160deg,#101a2c,#1c2c47);
+  box-shadow:var(--shadow-lg);padding:26px;
+}
+.split-figure svg{width:100%;height:auto}
+.lead-xl{font-size:1.12rem;color:var(--ink);font-weight:400;margin-bottom:18px}
+.muted{color:var(--slate);font-weight:300}
+.check-list{list-style:none;padding:0;margin:28px 0 0;display:grid;gap:16px}
+.check-list li{display:flex;gap:14px;align-items:flex-start;font-size:.97rem}
+.check-list .ic{
+  flex:none;width:30px;height:30px;border-radius:9px;background:rgba(232,97,60,.1);
+  display:grid;place-items:center;color:var(--accent);font-size:.8rem;margin-top:1px;
+}
+.check-list strong{font-weight:600;display:block;margin-bottom:1px}
+.check-list span{color:var(--slate);font-weight:300;font-size:.92rem}
+
+/* ---------- CARDS ---------- */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:26px}
+@media(max-width:980px){.grid-3{grid-template-columns:repeat(2,1fr)}.grid-4{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:640px){.grid-3,.grid-2,.grid-4{grid-template-columns:1fr}}
+
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:34px 30px;box-shadow:var(--shadow-sm);
+  transition:transform .35s cubic-bezier(.4,0,.2,1),box-shadow .35s ease,border-color .35s ease;
+  position:relative;overflow:hidden;
+}
+.card::before{
+  content:'';position:absolute;inset:0 0 auto 0;height:3px;
+  background:linear-gradient(90deg,var(--accent),var(--gold));
+  transform:scaleX(0);transform-origin:left;transition:transform .45s cubic-bezier(.4,0,.2,1);
+}
+html[dir="rtl"] .card::before{transform-origin:right}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--line-2)}
+.card:hover::before{transform:scaleX(1)}
+.card-ic{
+  width:52px;height:52px;border-radius:15px;display:grid;place-items:center;
+  background:linear-gradient(150deg,rgba(232,97,60,.12),rgba(217,164,65,.1));
+  color:var(--accent);font-size:1.18rem;margin-bottom:22px;border:1px solid rgba(232,97,60,.14);
+}
+.card h3{font-size:1.15rem;margin-bottom:10px;letter-spacing:-.015em}
+.card p{color:var(--slate);font-size:.94rem;font-weight:300}
+
+/* feature number cards */
+.num-card{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:32px 28px;box-shadow:var(--shadow-sm);transition:.35s ease}
+.num-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.num-card .num{font-family:var(--ff-head);font-size:.8rem;font-weight:700;color:var(--accent);letter-spacing:.14em;margin-bottom:16px;display:block}
+.num-card h3{font-size:1.06rem;margin-bottom:9px}
+.num-card p{font-size:.92rem;color:var(--slate);font-weight:300}
+
+/* ---------- SHOWCASE STRIP ---------- */
+.showcase{
+  background:linear-gradient(150deg,#0b1220,#16233a);color:#fff;border-radius:28px;
+  padding:56px;display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;
+  box-shadow:var(--shadow-lg);position:relative;overflow:hidden;
+}
+.showcase::after{
+  content:'';position:absolute;width:440px;height:440px;border-radius:50%;right:-160px;top:-180px;
+  background:radial-gradient(circle,rgba(232,97,60,.4),transparent 68%);pointer-events:none;
+}
+.showcase h2{font-size:clamp(1.6rem,2.8vw,2.25rem);margin-bottom:16px;position:relative;z-index:2}
+.showcase p{color:rgba(255,255,255,.68);font-weight:300;margin-bottom:28px;position:relative;z-index:2}
+.showcase .showcase-actions{display:flex;flex-wrap:wrap;gap:12px;position:relative;z-index:2}
+.showcase-art{position:relative;z-index:2}
+.showcase-art svg{width:100%;height:auto}
+@media(max-width:900px){.showcase{padding:38px 26px;grid-template-columns:1fr;gap:32px}}
+
+/* ---------- STATS BAR ---------- */
+.stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);
+  border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+}
+.stats > div{background:var(--white);padding:34px 26px;text-align:center}
+.stats .stat-num{font-family:var(--ff-head);font-size:2.1rem;font-weight:600;letter-spacing:-.03em;color:var(--ink)}
+.stats .stat-num i{color:var(--gold);font-size:1.1rem;vertical-align:middle;margin-inline-end:6px}
+.stats .stat-lbl{font-size:.85rem;color:var(--slate);margin-top:6px;font-weight:300}
+@media(max-width:700px){.stats{grid-template-columns:1fr}}
+
+/* ---------- CTA BAND ---------- */
+.cta-band{
+  background:linear-gradient(140deg,#e8613c,#c94d2c);color:#fff;border-radius:28px;
+  padding:60px;display:flex;align-items:center;justify-content:space-between;gap:36px;flex-wrap:wrap;
+  box-shadow:0 30px 70px -30px rgba(232,97,60,.7);position:relative;overflow:hidden;
+}
+.cta-band::before{
+  content:'';position:absolute;inset:0;
+  background:radial-gradient(circle at 12% 20%,rgba(255,255,255,.22),transparent 55%);
+}
+.cta-band h2{font-size:clamp(1.5rem,2.6vw,2.1rem);margin-bottom:10px;position:relative;z-index:2}
+.cta-band p{color:rgba(255,255,255,.85);font-weight:300;position:relative;z-index:2;max-width:54ch}
+.cta-band .btn{position:relative;z-index:2}
+@media(max-width:760px){.cta-band{padding:38px 26px}}
+
+/* ---------- FOOTER ---------- */
+.site-footer{background:#0b1220;color:rgba(255,255,255,.7);padding:76px 0 30px;margin-top:100px}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:48px;padding-bottom:48px;border-bottom:1px solid rgba(255,255,255,.1)}
+@media(max-width:820px){.footer-grid{grid-template-columns:1fr 1fr;gap:36px}}
+@media(max-width:560px){.footer-grid{grid-template-columns:1fr}}
+.site-footer .brand-name{color:#fff}
+.site-footer .brand-sub{color:rgba(255,255,255,.45)}
+.footer-about{margin-top:20px;font-size:.92rem;font-weight:300;max-width:42ch;color:rgba(255,255,255,.58)}
+.footer-title{font-family:var(--ff-head);color:#fff;font-size:.82rem;letter-spacing:.16em;text-transform:uppercase;font-weight:600;margin-bottom:20px}
+html[lang="ar"] .footer-title{letter-spacing:0;text-transform:none;font-size:.92rem}
+.footer-links{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.footer-links a{font-size:.93rem;transition:color .25s ease,padding .25s ease;display:inline-block}
+.footer-links a:hover{color:var(--accent-soft)}
+.footer-contact{display:grid;gap:14px;font-size:.93rem}
+.footer-contact div{display:flex;gap:12px;align-items:flex-start}
+.footer-contact i{color:var(--accent);margin-top:4px;font-size:.88rem}
+.footer-bottom{
+  display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;
+  padding-top:26px;font-size:.84rem;color:rgba(255,255,255,.42);
+}
+
+/* ---- reveal ---- */
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s cubic-bezier(.4,0,.2,1),transform .7s cubic-bezier(.4,0,.2,1)}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){
+  .reveal{opacity:1;transform:none;transition:none}
+  html{scroll-behavior:auto}
+  *{animation-duration:.001ms !important;transition-duration:.001ms !important}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu principal</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="index.html" class="brand" aria-label="Marina Auto — Accueil">
+      <svg viewBox="0 0 64 64" fill="none" aria-hidden="true">
+        <defs>
+          <linearGradient id="lg1" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#e8613c"/>
+            <stop offset="1" stop-color="#d9a441"/>
+          </linearGradient>
+        </defs>
+        <circle cx="32" cy="32" r="31" fill="#0b1220"/>
+        <path d="M14 40c0-1.2 1-2.1 2.2-2.1h1.4l3.2-7.1c.6-1.4 2-2.3 3.5-2.3h15.4c1.5 0 2.9.9 3.5 2.3l3.2 7.1h1.4c1.2 0 2.2.9 2.2 2.1v3.3c0 .9-.7 1.6-1.6 1.6h-1.1v1.6c0 1.2-1 2.2-2.2 2.2s-2.2-1-2.2-2.2v-1.6H25.1v1.6c0 1.2-1 2.2-2.2 2.2s-2.2-1-2.2-2.2v-1.6h-1.1c-.9 0-1.6-.7-1.6-1.6V40Z" fill="url(#lg1)"/>
+        <path d="M24.6 32.4l2.4-5.4c.2-.5.7-.8 1.2-.8h8.6c.5 0 1 .3 1.2.8l2.4 5.4H24.6Z" fill="#0b1220" opacity=".85"/>
+        <circle cx="22.4" cy="40.6" r="2" fill="#0b1220"/>
+        <circle cx="41.6" cy="40.6" r="2" fill="#0b1220"/>
+      </svg>
+      <span class="brand-text">
+        <span class="brand-name">Marina Auto</span>
+        <span class="brand-sub" data-fr="Ain Benian" data-ar="عين البنيان">Ain Benian</span>
+      </span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="Navigation principale">
+      <a href="index.html" aria-current="page" data-fr="Accueil" data-ar="الرئيسية">Accueil</a>
+      <a href="about.html" data-fr="À propos" data-ar="من نحن">À propos</a>
+      <a href="services.html" data-fr="Services" data-ar="الخدمات">Services</a>
+      <a href="contact.html" data-fr="Contact" data-ar="اتصل بنا">Contact</a>
+      <a class="btn btn-primary btn-sm header-cta-mobile" href="tel:+213660017703">
+        <i class="fa-solid fa-phone" aria-hidden="true"></i> 0660 01 77 03
+      </a>
+    </nav>
+
+    <div class="header-actions">
+      <div class="lang-switch" role="group" aria-label="Sélection de la langue">
+        <button type="button" class="active" id="btnFr" aria-pressed="true" lang="fr">FR</button>
+        <button type="button" id="btnAr" aria-pressed="false" lang="ar">AR</button>
+      </div>
+      <a class="btn btn-primary btn-sm header-cta" href="tel:+213660017703">
+        <i class="fa-solid fa-phone" aria-hidden="true"></i> 0660 01 77 03
+      </a>
+      <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="glow glow-a"></div>
+    <div class="glow glow-b"></div>
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"><span class="dot"></span><span data-fr="Vendeur de voitures d'occasion · Ain Benian" data-ar="بائع سيارات مستعملة · عين البنيان">Vendeur de voitures d'occasion · Ain Benian</span></span>
+        <h1 data-fr-html="Votre prochaine voiture d'occasion, <em>présentée avec clarté</em>." data-ar-html="سيارتك المستعملة القادمة، <em>بشفافية ووضوح</em>.">Votre prochaine voiture d'occasion, <em>présentée avec clarté</em>.</h1>
+        <p class="lead" data-fr="Marina Auto vous accueille à Ain Benian pour l'achat d'un véhicule d'occasion. Une sélection soignée, un échange direct et une approche centrée sur votre choix." data-ar="ترحب بكم Marina Auto في عين البنيان لاقتناء سيارة مستعملة. تشكيلة منتقاة، تواصل مباشر، ونهج يركز على اختياركم.">Marina Auto vous accueille à Ain Benian pour l'achat d'un véhicule d'occasion. Une sélection soignée, un échange direct et une approche centrée sur votre choix.</p>
+        <div class="hero-actions">
+          <a class="btn btn-accent" href="services.html">
+            <span data-fr="Découvrir nos services" data-ar="اكتشف خدماتنا">Découvrir nos services</span>
+            <i class="fa-solid fa-arrow-right rtl-flip" aria-hidden="true"></i>
+          </a>
+          <a class="btn btn-outline" href="contact.html">
+            <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+            <span data-fr="Nous contacter" data-ar="اتصل بنا">Nous contacter</span>
+          </a>
+        </div>
+        <div class="hero-facts">
+          <div class="fact">
+            <b data-fr="5,0" data-ar="5,0">5,0</b>
+            <span data-fr="Note Google" data-ar="تقييم جوجل">Note Google</span>
+          </div>
+          <div class="fact">
+            <b data-fr="Ain Benian" data-ar="عين البنيان">Ain Benian</b>
+            <span data-fr="Localisation" data-ar="الموقع">Localisation</span>
+          </div>
+          <div class="fact">
+            <b data-fr="Occasion" data-ar="مستعملة">Occasion</b>
+            <span data-fr="Véhicules sélectionnés" data-ar="سيارات منتقاة">Véhicules sélectionnés</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true">
+        <svg viewBox="0 0 520 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="gBody" x1="60" y1="150" x2="470" y2="280" gradientUnits="userSpaceOnUse">
+              <stop offset="0" stop-color="#e8613c"/>
+              <stop offset="1" stop-color="#d9a441"/>
+            </linearGradient>
+            <linearGradient id="gGlass" x1="150" y1="150" x2="360" y2="230" gradientUnits="userSpaceOnUse">
+              <stop offset="0" stop-color="#0b1220"/>
+              <stop offset="1" stop-color="#1c2c47"/>
+            </linearGradient>
+            <linearGradient id="gShadow" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#000" stop-opacity=".45"/>
+              <stop offset="1" stop-color="#000" stop-opacity="0"/>
+            </linearGradient>
+          </defs>
+          <ellipse cx="270" cy="350" rx="205" ry="26" fill="url(#gShadow)"/>
+          <!-- road baseline -->
+          <path d="M20 322h480" stroke="#ffffff" stroke-opacity=".14" stroke-width="2" stroke-dasharray="18 22" stroke-linecap="round"/>
+          <!-- car body -->
+          <path d="M62 268c0-16 12-27 28-30l44-8 40-52c8-11 21-17 35-17h92c17 0 33 8 43 21l38 48 44 9c15 3 26 15 26 30v14c0 9-7 16-16 16h-20v12c0 11-9 20-20 20s-20-9-20-20v-12H138v12c0 11-9 20-20 20s-20-9-20-20v-12H78c-9 0-16-7-16-16v-15Z" fill="url(#gBody)"/>
+          <!-- greenhouse -->
+          <path d="M152 222l36-46c5-7 13-11 22-11h60c11 0 21 5 27 14l30 43H152Z" fill="url(#gGlass)"/>
+          <path d="M176 216l28-36c3-4 8-6 13-6h22v42h-63Z" fill="#2d4266" opacity=".9"/>
+          <path d="M254 174h18c7 0 14 4 18 10l22 32h-58v-42Z" fill="#2d4266" opacity=".9"/>
+          <!-- lights -->
+          <path d="M470 250h30c2 0 4 2 4 4v10c0 3-2 5-5 5h-29v-19Z" fill="#fff" opacity=".82"/>
+          <path d="M58 252h20v16H58c-3 0-5-2-5-5v-6c0-3 2-5 5-5Z" fill="#ff5d3d"/>
+          <!-- wheels -->
+          <circle cx="118" cy="316" r="34" fill="#0b1220"/>
+          <circle cx="118" cy="316" r="15" fill="#8b9ab3"/>
+          <circle cx="118" cy="316" r="6" fill="#0b1220"/>
+          <circle cx="410" cy="316" r="34" fill="#0b1220"/>
+          <circle cx="410" cy="316" r="15" fill="#8b9ab3"/>
+          <circle cx="410" cy="316" r="6" fill="#0b1220"/>
+          <!-- decorative grid -->
+          <g stroke="#ffffff" stroke-opacity=".1" stroke-width="1">
+            <path d="M60 60h400"/>
+            <path d="M60 84h400"/>
+            <path d="M120 40v60"/>
+            <path d="M240 40v60"/>
+            <path d="M360 40v60"/>
+          </g>
+          <circle cx="452" cy="72" r="6" fill="#e8613c"/>
+          <circle cx="452" cy="72" r="14" fill="#e8613c" opacity=".2"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTRO -->
+  <section class="sec">
+    <div class="wrap split">
+      <div class="reveal">
+        <span class="kicker" data-fr="Bienvenue" data-ar="مرحباً">Bienvenue</span>
+        <h2 class="sec-head" style="margin-bottom:18px" data-fr="Marina Auto, votre interlocuteur à Ain Benian" data-ar="Marina Auto، نقطة تواصلكم في عين البنيان">Marina Auto, votre interlocuteur à Ain Benian</h2>
+        <p class="lead-xl" data-fr="Nous nous consacrons à la vente de voitures d'occasion. Notre ambition est simple : vous permettrez de trouver un véhicule qui vous convient, dans un cadre clair et sans pression." data-ar="نحن نعمل في مجال بيع السيارات المستعملة. هدفنا بسيط: مساعدتكم على إيجاد السيارة التي تناسبكم، في إطار واضح ودون أي ضغط.">Nous nous consacrons à la vente de voitures d'occasion. Notre ambition est simple : vous permettrez de trouver un véhicule qui vous convient, dans un cadre clair et sans pression.</p>
+        <p class="muted" data-fr="Chaque échange commence par l'écoute de vos besoins : usage quotidien, budget, préférences. À partir de là, nous vous orientons vers les modèles d'occasion disponibles et répondons à vos questions." data-ar="كل لقاء يبدأ بالإنصات إلى احتياجاتكم: الاستعمال اليومي، الميزانية، التفضيلات. ومن هذا المنطلق نوجهكم نحو الموديلات المستعملة المتوفرة ونجيب عن أسئلتكم.">Chaque échange commence par l'écoute de vos besoins : usage quotidien, budget, préférences. À partir de là, nous vous orientons vers les modèles d'occasion disponibles et répondons à vos questions.</p>
+
+        <ul class="check-list">
+          <li>
+            <span class="ic"><i class="fa-solid fa-car-side" aria-hidden="true"></i></span>
+            <div>
+              <strong data-fr="Spécialiste du véhicule d'occasion" data-ar="متخصصون في السيارات المستعملة">Spécialiste du véhicule d'occasion</strong>
+              <span data-fr="Un accompagnement dédié aux voitures de seconde main." data-ar="مواكبة مخصصة للسيارات المستعملة.">Un accompagnement dédié aux voitures de seconde main.</span>
+            </div>
+          </li>
+          <li>
+            <span class="ic"><i class="fa-solid fa-comments" aria-hidden="true"></i></span>
+            <div>
+              <strong data-fr="Un contact direct et humain" data-ar="تواصل مباشر وإنساني">Un contact direct et humain</strong>
+              <span data-fr="Vous échangez avec nous par téléphone ou sur place." data-ar="تتواصلون معنا عبر الهاتف أو في عين المكان.">Vous échangez avec nous par téléphone ou sur place.</span>
+            </div>
+          </li>
+          <li>
+            <span class="ic"><i class="fa-solid fa-location-dot" aria-hidden="true"></i></span>
+            <div>
+              <strong data-fr="Implantés à Ain Benian" data-ar="متواجدون في عين البنيان">Implantés à Ain Benian</strong>
+              <span data-fr="Une adresse facile à rejoindre dans la zone." data-ar="عنوان سهل الوصول إليه في المنطقة.">Une adresse facile à rejoindre dans la zone.</span>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <div class="split-figure reveal" aria-hidden="true">
+        <svg viewBox="0 0 480 380" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="gPanel" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#e8613c"/>
+              <stop offset="1" stop-color="#d9a441"/>
+            </linearGradient>
+            <linearGradient id="gLine" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#fff" stop-opacity=".5"/>
+              <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+            </linearGradient>
+          </defs>
+          <rect width="480" height="380" rx="18" fill="#101a2c"/>
+          <g opacity=".18" stroke="#fff" stroke-width="1">
+            <path d="M0 76h480M0 152h480M0 228h480M0 304h480"/>
+            <path d="M80 0v380M160 0v380M240 0v380M320 0v380M400 0v380"/>
+          </g>
+
+          <!-- key illustration -->
+          <g>
+            <circle cx="150" cy="188" r="58" fill="none" stroke="url(#gPanel)" stroke-width="14"/>
+            <circle cx="150" cy="188" r="16" fill="url(#gPanel)"/>
+            <rect x="196" y="176" width="176" height="24" rx="12" fill="url(#gPanel)"/>
+            <rect x="330" y="196" width="16" height="34" rx="6" fill="url(#gPanel)"/>
+            <rect x="304" y="196" width="16" height="28" rx="6" fill="url(#gPanel)"/>
+            <rect x="278" y="196" width="16" height="22" rx="6" fill="url(#gPanel)"/>
+          </g>
+
+          <g transform="translate(300 56)">
+            <circle cx="56" cy="56" r="56" fill="none" stroke="#fff" stroke-opacity=".14" stroke-width="2" stroke-dasharray="6 8"/>
+            <path d="M56 26v30l20 12" stroke="#fff" stroke-opacity=".55" stroke-width="3" stroke-linecap="round" fill="none"/>
+          </g>
+
+          <g transform="translate(28 262)">
+            <rect width="150" height="82" rx="12" fill="#1b2942" stroke="#fff" stroke-opacity=".12"/>
+            <rect x="16" y="18" width="70" height="8" rx="4" fill="#fff" fill-opacity=".5"/>
+            <rect x="16" y="36" width="110" height="8" rx="4" fill="#fff" fill-opacity=".22"/>
+            <rect x="16" y="54" width="52" height="8" rx="4" fill="#fff" fill-opacity=".22"/>
+          </g>
+
+          <circle cx="398" cy="316" r="10" fill="#e8613c"/>
+          <circle cx="398" cy="316" r="22" fill="#e8613c" fill-opacity=".18"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- ACTIVITY OVERVIEW -->
+  <section class="sec sec-alt">
+    <div class="wrap">
+      <div class="sec-head center reveal">
+        <span class="kicker" data-fr="Activité principale" data-ar="النشاط الرئيسي">Activité principale</span>
+        <h2 data-fr="La vente de voitures d'occasion, notre métier" data-ar="بيع السيارات المستعملة، مهنتنا">La vente de voitures d'occasion, notre métier</h2>
+        <p data-fr="Trois dimensions simples guident notre façon de travailler : la clarté dans la présentation, la disponibilité pour répondre à vos questions et la proximité pour faciliter votre choix." data-ar="ثلاثة أبعاد بسيطة توجه طريقة عملنا: الوضوح في العرض، التوفر للإجابة على أسئلتكم، والقرب لتسهيل اختياركم.">Trois dimensions simples guident notre façon de travailler : la clarté dans la présentation, la disponibilité pour répondre à vos questions et la proximité pour faciliter votre choix.</p>
+      </div>
+
+      <div class="grid-3">
+        <article class="card reveal">
+          <div class="card-ic"><i class="fa-solid fa-list-check" aria-hidden="true"></i></div>
+          <h3 data-fr="Présentation claire" data-ar="عرض واضح">Présentation claire</h3>
+          <p data-fr="Nous vous parlons du véhicule tel qu'il est, sans exagération, afin que vous puissiez décider en connaissance de cause." data-ar="نتحدث إليكم عن السيارة كما هي، دون مبالغة، حتى تتخذوا قراركم عن دراية تامة.">Nous vous parlons du véhicule tel qu'il est, sans exagération, afin que vous puissiez décider en connaissance de cause.</p>
+        </article>
+        <article class="card reveal">
+          <div class="card-ic"><i class="fa-solid fa-handshake-angle" aria-hidden="true"></i></div>
+          <h3 data-fr="Accompagnement de proximité" data-ar="مواكبة عن قرب">Accompagnement de proximité</h3>
+          <p data-fr="Un conseil direct, sans intermédiaire inutile, pour un achat d'occasion plus serein." data-ar="استشارة مباشرة دون وسطاء غير ضروريين، من أجل شراء سيارة مستعملة بأريحية أكبر.">Un conseil direct, sans intermédiaire inutile, pour un achat d'occasion plus serein.</p>
+        </article>
+        <article class="card reveal">
+          <div class="card-ic"><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i></div>
+          <h3 data-fr="Choix adapté à votre usage" data-ar="اختيار يناسب استعمالكم">Choix adapté à votre usage</h3>
+          <p data-fr="Nous vous aidons à comparer les options disponibles selon vos priorités : usage, confort, budget." data-ar="نساعدكم على مقارنة الخيارات المتوفرة حسب أولوياتكم: الاستعمال، الراحة، الميزانية.">Nous vous aidons à comparer les options disponibles selon vos priorités : usage, confort, budget.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICE HIGHLIGHTS -->
+  <section class="sec">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker" data-fr="Points forts" data-ar="نقاط القوة">Points forts</span>
+        <h2 data-fr="Ce que vous pouvez attendre de Marina Auto" data-ar="ما يمكنكم انتظاره من Marina Auto">Ce que vous pouvez attendre de Marina Auto</h2>
+        <p data-fr="Des engagements de service exprimés simplement, adaptés à notre activité de vente de véhicules d'occasion." data-ar="التزامات خدمية بصياغة بسيطة، ملائمة لنشاطنا في بيع السيارات المستعملة.">Des engagements de service exprimés simplement, adaptés à notre activité de vente de véhicules d'occasion.</p>
+      </div>
+
+      <div class="grid-4">
+        <div class="num-card reveal">
+          <span class="num">01</span>
+          <h3 data-fr="Échange téléphonique" data-ar="تواصل هاتفي">Échange téléphonique</h3>
+          <p data-fr="Un premier échange par téléphone pour cadrer votre besoin avant de vous déplacer." data-ar="مكالمة أولى لتحديد احتياجكم قبل التنقل إلينا.">Un premier échange par téléphone pour cadrer votre besoin avant de vous déplacer.</p>
+        </div>
+        <div class="num-card reveal">
+          <span class="num">02</span>
+          <h3 data-fr="Visite sur place" data-ar="زيارة في عين المكان">Visite sur place</h3>
+          <p data-fr="Vous venez à Ain Benian pour voir les véhicules disponibles et poser toutes vos questions." data-ar="تزوروننا في عين البنيان لمعاينة السيارات المتوفرة وطرح كل أسئلتكم.">Vous venez à Ain Benian pour voir les véhicules disponibles et poser toutes vos questions.</p>
+        </div>
+        <div class="num-card reveal">
+          <span class="num">03</span>
+          <h3 data-fr="Conseil impartial" data-ar="استشارة محايدة">Conseil impartial</h3>
+          <p data-fr="Nous vous orientons selon vos besoins réels, pas selon un modèle imposé." data-ar="نوجهكم حسب احتياجاتكم الحقيقية لا حسب موديل مفروض.">Nous vous orientons selon vos besoins réels, pas selon un modèle imposé.</p>
+        </div>
+        <div class="num-card reveal">
+          <span class="num">04</span>
+          <h3 data-fr="Décision en confiance" data-ar="قرار واثق">Décision en confiance</h3>
+          <p data-fr="Vous repartez avec l'ensemble des informations dont vous avez besoin pour décider." data-ar="تغادرون مع كل المعلومات التي تحتاجونها لاتخاذ قراركم.">Vous repartez avec l'ensemble des informations dont vous avez besoin pour décider.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SHOWCASE -->
+  <section class="sec" style="padding-top:0">
+    <div class="wrap">
+      <div class="showcase reveal">
+        <div>
+          <h2 data-fr="Un véhicule d'occasion, une décision importante" data-ar="سيارة مستعملة، قرار مهم">Un véhicule d'occasion, une décision importante</h2>
+          <p data-fr="Acheter une voiture d'occasion demande de la méthode. Chez Marina Auto, nous prenons le temps de vous montrer les points essentiels et de répondre à vos interrogations, pour que votre choix soit le vôtre." data-ar="شراء سيارة مستعملة يتطلب منهجية. في Marina Auto، نأخذ الوقت اللازم لإبراز النقاط الأساسية والإجابة على تساؤلاتكم، حتى يكون اختياركم اختياركم حقاً.">Acheter une voiture d'occasion demande de la méthode. Chez Marina Auto, nous prenons le temps de vous montrer les points essentiels et de répondre à vos interrogations, pour que votre choix soit le vôtre.</p>
+          <div class="showcase-actions">
+            <a class="btn btn-light" href="services.html"><span data-fr="Voir nos services" data-ar="اطلع على خدماتنا">Voir nos services</span><i class="fa-solid fa-arrow-right rtl-flip" aria-hidden="true"></i></a>
+            <a class="btn btn-outline" href="contact.html"><span data-fr="Prendre contact" data-ar="تواصل معنا">Prendre contact</span></a>
+          </div>
+        </div>
+        <div class="showcase-art" aria-hidden="true">
+          <svg viewBox="0 0 420 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="scG" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#e8613c"/>
+                <stop offset="1" stop-color="#d9a441"/>
+              </linearGradient>
+            </defs>
+            <rect x="18" y="34" width="270" height="150" rx="16" fill="#fff" fill-opacity=".06" stroke="#fff" stroke-opacity=".14"/>
+            <path d="M74 128c0-8 6-14 14-15l20-4 18-24c4-5 10-8 16-8h42c9 0 17 4 22 11l17 21 20 4c7 2 13 8 13 15v8c0 5-4 9-9 9h-9v6c0 6-5 11-11 11s-11-5-11-11v-6H132v6c0 6-5 11-11 11s-11-5-11-11v-6H83c-5 0-9-4-9-9v-8Z" fill="url(#scG)"/>
+            <path d="M128 113l16-22c2-3 6-5 10-5h28c5 0 9 2 12 6l13 21h-79Z" fill="#0b1220" opacity=".8"/>
+            <circle cx="121" cy="154" r="15" fill="#0b1220"/>
+            <circle cx="121" cy="154" r="6" fill="#8b9ab3"/>
+            <circle cx="216" cy="154" r="15" fill="#0b1220"/>
+            <circle cx="216" cy="154" r="6" fill="#8b9ab3"/>
+
+            <g transform="translate(276 66)">
+              <rect width="128" height="118" rx="16" fill="#fff" fill-opacity=".07" stroke="#fff" stroke-opacity=".16"/>
+              <circle cx="64" cy="46" r="24" fill="none" stroke="#e8613c" stroke-width="5"/>
+              <path d="M50 46l10 10 20-20" stroke="#e8613c" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+              <rect x="28" y="84" width="72" height="8" rx="4" fill="#fff" fill-opacity=".4"/>
+            </g>
+
+            <g transform="translate(60 208)">
+              <rect width="150" height="60" rx="14" fill="#fff" fill-opacity=".06" stroke="#fff" stroke-opacity=".14"/>
+              <circle cx="34" cy="30" r="16" fill="#e8613c" fill-opacity=".18"/>
+              <circle cx="34" cy="30" r="7" fill="#e8613c"/>
+              <rect x="62" y="20" width="70" height="7" rx="3.5" fill="#fff" fill-opacity=".45"/>
+              <rect x="62" y="35" width="46" height="7" rx="3.5" fill="#fff" fill-opacity=".2"/>
+            </g>
+
+            <path d="M18 262h384" stroke="#fff" stroke-opacity=".12" stroke-width="2" stroke-dasharray="14 18" stroke-linecap="round"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="sec sec-alt">
+    <div class="wrap">
+      <div class="stats reveal">
+        <div>
+          <div class="stat-num"><i class="fa-solid fa-star" aria-hidden="true"></i>5,0</div>
+          <div class="stat-lbl" data-fr="Note attribuée sur Google" data-ar="التقييم المسجل على جوجل">Note attribuée sur Google</div>
+        </div>
+        <div>
+          <div class="stat-num" data-fr="Ain Benian" data-ar="عين البنيان">Ain Benian</div>
+          <div class="stat-lbl" data-fr="Adresse de notre point de vente" data-ar="عنوان نقطة البيع لدينا">Adresse de notre point de vente</div>
+        </div>
+        <div>
+          <div class="stat-num" data-fr="Occasion" data-ar="مستعملة">Occasion</div>
+          <div class="stat-lbl" data-fr="Segment exclusif de notre activité" data-ar="المجال الذي نعمل فيه حصرياً">Segment exclusif de notre activité</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="sec">
+    <div class="wrap">
+      <div class="cta-band reveal">
+        <div>
+          <h2 data-fr="Une question sur un véhicule d'occasion ?" data-ar="هل لديكم سؤال حول سيارة مستعملة؟">Une question sur un véhicule d'occasion ?</h2>
+          <p data-fr="Appelez Marina Auto ou rendez-nous visite à Ain Benian. Nous serons heureux de vous répondre." data-ar="اتصلوا بـ Marina Auto أو زورونا في عين البنيان. سنكون سعداء بالإجابة عليكم.">Appelez Marina Auto ou rendez-nous visite à Ain Benian. Nous serons heureux de vous répondre.</p>
+        </div>
+        <a class="btn btn-light" href="tel:+213660017703">
+          <i class="fa-solid fa-phone" aria-hidden="true"></i> 0660 01 77 03
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="brand">
+          <svg viewBox="0 0 64 64" fill="none" aria-hidden="true">
+            <circle cx="32" cy="32" r="31" fill="#131c2e"/>
+            <path d="M14 40c0-1.2 1-2.1 2.2-2.1h1.4l3.2-7.1c.6-1.4 2-2.3 3.5-2.3h15.4c1.5 0 2.9.9 3.5 2.3l3.2 7.1h1.4c1.2 0 2.2.9 2.2 2.1v3.3c0 .9-.7 1.6-1.6 1.6h-1.1v1.6c0 1.2-1 2.2-2.2 2.2s-2.2-1-2.2-2.2v-1.6H25.1v1.6c0 1.2-1 2.2-2.2 2.2s-2.2-1-2.2-2.2v-1.6h-1.1c-.9 0-1.6-.7-1.6-1.6V40Z" fill="#e8613c"/>
+            <path d="M24.6 32.4l2.4-5.4c.2-.5.7-.8 1.2-.8h8.6c.5 0 1 .3 1.2.8l2.4 5.4H24.6Z" fill="#0b1220"/>
+            <circle cx="22.4" cy="40.6" r="2" fill="#0b1220"/>
+            <circle cx="41.6" cy="40.6" r="2" fill="#0b1220"/>
+          </svg>
+          <span class="brand-text">
+            <span class="brand-name">Marina Auto</span>
+            <span class="brand-sub" data-fr="Ain Benian" data-ar="عين البنيان">Ain Benian</span>
+          </span>
+        </div>
+        <p class="footer-about" data-fr="Vendeur de voitures d'occasion à Ain Benian. Nous vous accompagnons dans le choix d'un véhicule adapté à vos besoins, avec clarté et disponibilité." data-ar="بائع سيارات مستعملة في عين البنيان. نواكبكم في اختيار سيارة تناسب احتياجاتكم، بوضوح وتوفر.">Vendeur de voitures d'occasion à Ain Benian. Nous vous accompagnons dans le choix d'un véhicule adapté à vos besoins, avec clarté et disponibilité.</p>
+      </div>
+
+      <div>
+        <h3 class="footer-title" data-fr="Navigation" data-ar="التنقل">Navigation</h3>
+        <ul class="footer-links">
+          <li><a href="index.html" data-fr="Accueil" data-ar="الرئيسية">Accueil</a></li>
+          <li><a href="about.html" data-fr="À propos" data-ar="من نحن">À propos</a></li>
+          <li><a href="services.html" data-fr="Services" data-ar="الخدمات">Services</a></li>
+          <li><a href="contact.html" data-fr="Contact" data-ar="اتصل بنا">Contact</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="footer-title" data-fr="Coordonnées" data-ar="معلومات التواصل">Coordonnées</h3>
+        <div class="footer-contact">
+          <div><i class="fa-solid fa-phone" aria-hidden="true"></i><a href="tel:+213660017703">0660 01 77 03</a></div>
+          <div><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span data-fr="Ain Benian 16000" data-ar="عين البنيان 16000">Ain Benian 16000</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span data-fr="© 2026 Marina Auto. Tous droits réservés." data-ar="© 2026 Marina Auto. جميع الحقوق محفوظة.">© 2026 Marina Auto. Tous droits réservés.</span>
+      <span data-fr="Ain Benian 16000 · Vente de voitures d'occasion" data-ar="عين البنيان 16000 · بيع السيارات المستعملة">Ain Benian 16000 · Vente de voitures d'occasion</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var DICT = {
+    fr: {dir:'ltr', title:"Marina Auto — Vente de voitures d'occasion à Ain Benian"},
+    ar: {dir:'rtl', title:"Marina Auto — بيع السيارات المستعملة في عين البنيان"}
+  };
+
+  function applyLang(lang){
+    var html = document.documentElement;
+    html.setAttribute('lang', lang);
+    html.setAttribute('dir', DICT[lang].dir);
+    document.title = DICT[lang].title;
+
+    document.querySelectorAll('[data-fr]').forEach(function(el){
+      var v = el.getAttribute('data-' + lang);
+      if(v !== null) el.textContent = v;
+    });
+    document.querySelectorAll('[data-fr-html]').forEach(function(el){
+      var v = el.getAttribute('data-' + lang + '-html');
+      if(v !== null) el.innerHTML = v;
+    });
+
+    var bf = document.getElementById('btnFr'), ba = document.getElementById('btnAr');
+    if(bf && ba){
+      bf.classList.toggle('active', lang === 'fr');
+      ba.classList.toggle('active', lang === 'ar');
+      bf.setAttribute('aria-pressed', lang === 'fr');
+      ba.setAttribute('aria-pressed', lang === 'ar');
+    }
+    try{ localStorage.setItem('marina-lang', lang); }catch(e){}
+  }
+
+  document.getElementById('btnFr').addEventListener('click', function(){ applyLang('fr'); });
+  document.getElementById('btnAr').addEventListener('click', function(){ applyLang('ar'); });
+
+  var saved = null;
+  try{ saved = localStorage.getItem('marina-lang'); }catch(e){}
+  if(saved === 'ar'){ applyLang('ar'); }
+
+  /* mobile menu */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('nav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.classList.toggle('open', open);
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      nav.classList.remove('open');
+      burger.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* reveal on scroll */
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
+    });
+  }, {threshold:.12, rootMargin:'0px 0px -40px 0px'});
+  document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+})();
+</script>
+</body>
+</html>

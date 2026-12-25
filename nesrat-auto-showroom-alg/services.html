@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Services — NESRAT AUTO SHOWROOM ALG · Ain Benian</title>
+<meta name="description" content="Services de NESRAT AUTO SHOWROOM ALG : vente aux enchères de voitures, accueil en showroom, information et accompagnement à Ain Benian.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@300;400;500;600;700;800&family=Noto+Kufi+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<style>
+:root{
+  --ink:#0E1116; --ink-2:#1A1F27; --ink-3:#242B35;
+  --paper:#F6F3EE; --paper-2:#EDE8DF;
+  --gold:#C6A15B; --gold-2:#E0C48A; --gold-deep:#9A7A3A;
+  --muted:#6B7280; --line:rgba(14,17,22,.12); --white:#fff;
+  --radius:18px;
+  --shadow-sm:0 1px 2px rgba(14,17,22,.06), 0 4px 14px rgba(14,17,22,.05);
+  --shadow-md:0 10px 30px rgba(14,17,22,.08), 0 2px 8px rgba(14,17,22,.05);
+  --shadow-lg:0 24px 60px rgba(14,17,22,.13);
+  --ff-display:'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --ff-body:'Manrope', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
+html[dir="rtl"]{ --ff-display:'Noto Kufi Arabic','Manrope',sans-serif; --ff-body:'Noto Kufi Arabic','Manrope',sans-serif; }
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--ff-body);color:var(--ink);background:var(--paper);line-height:1.65;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img,svg{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:none;background:none;color:inherit}
+ul{list-style:none}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:6px}
+.container{width:min(1200px,92vw);margin-inline:auto}
+.section{padding:clamp(64px,9vw,120px) 0}
+.eyebrow{display:inline-flex;align-items:center;gap:.6rem;font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;font-weight:700;color:var(--gold-deep)}
+html[dir="rtl"] .eyebrow{letter-spacing:.06em}
+.eyebrow::before{content:"";width:32px;height:1px;background:var(--gold);display:inline-block}
+h1,h2,h3{font-family:var(--ff-display)}
+h1{font-size:clamp(2.3rem,5vw,4rem);line-height:1.06;font-weight:600;letter-spacing:-.02em}
+h2{font-size:clamp(1.85rem,3.4vw,2.8rem);line-height:1.14;font-weight:600;letter-spacing:-.015em}
+h3{font-size:clamp(1.15rem,1.9vw,1.45rem);line-height:1.28;font-weight:600}
+html[dir="rtl"] h1,html[dir="rtl"] h2{letter-spacing:0}
+p{color:#3C4553}
+.lead{font-size:clamp(1rem,1.5vw,1.15rem);color:#455061;max-width:62ch}
+.muted{color:var(--muted)}
+
+.site-header{position:sticky;top:0;z-index:100;background:rgba(246,243,238,.82);backdrop-filter:blur(14px) saturate(160%);-webkit-backdrop-filter:blur(14px) saturate(160%);border-bottom:1px solid transparent;transition:border-color .3s,background .3s,box-shadow .3s}
+.site-header.is-scrolled{border-bottom-color:var(--line);background:rgba(246,243,238,.94);box-shadow:0 6px 24px rgba(14,17,22,.05)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1.2rem;height:78px}
+.brand{display:flex;align-items:center;gap:.8rem;min-width:0}
+.brand-mark{width:44px;height:44px;flex:0 0 auto}
+.brand-text{display:flex;flex-direction:column;line-height:1.1;min-width:0}
+.brand-name{font-family:var(--ff-display);font-size:1.08rem;font-weight:700;letter-spacing:.02em;white-space:nowrap}
+html[dir="rtl"] .brand-name{letter-spacing:0;font-size:1rem}
+.brand-sub{font-size:.6rem;letter-spacing:.28em;text-transform:uppercase;color:var(--gold-deep);font-weight:700}
+html[dir="rtl"] .brand-sub{letter-spacing:.08em}
+.nav-links{display:flex;align-items:center;gap:.35rem}
+.nav-links a{position:relative;padding:.55rem .9rem;border-radius:999px;font-size:.9rem;font-weight:600;color:#2A323E;transition:color .25s,background .25s}
+.nav-links a:hover{background:rgba(198,161,91,.13);color:var(--ink)}
+.nav-links a.active::after{content:"";position:absolute;left:50%;transform:translateX(-50%);bottom:2px;width:16px;height:2px;border-radius:2px;background:var(--gold)}
+.nav-right{display:flex;align-items:center;gap:.7rem}
+.lang-switch{display:inline-flex;align-items:center;background:#fff;border:1px solid var(--line);border-radius:999px;padding:3px;box-shadow:var(--shadow-sm)}
+.lang-switch button{padding:.36rem .72rem;border-radius:999px;font-size:.78rem;font-weight:700;letter-spacing:.04em;color:var(--muted);transition:all .25s}
+.lang-switch button.active{background:var(--ink);color:#fff;box-shadow:0 2px 8px rgba(14,17,22,.25)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;padding:.85rem 1.55rem;border-radius:999px;font-weight:700;font-size:.92rem;transition:transform .25s cubic-bezier(.2,.8,.2,1),box-shadow .25s,background .25s,color .25s;border:1px solid transparent;white-space:nowrap}
+.btn-primary{background:var(--ink);color:#fff;box-shadow:0 8px 22px rgba(14,17,22,.22)}
+.btn-primary:hover{background:var(--ink-2);transform:translateY(-2px)}
+.btn-gold{background:linear-gradient(135deg,var(--gold),var(--gold-2));color:#241b06;box-shadow:0 8px 24px rgba(198,161,91,.35)}
+.btn-gold:hover{transform:translateY(-2px)}
+.btn-ghost{background:transparent;border-color:rgba(14,17,22,.22);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--ink);background:rgba(14,17,22,.05)}
+.btn-light{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.28);color:#fff}
+.btn-light:hover{background:rgba(255,255,255,.18)}
+.nav .btn{padding:.7rem 1.2rem;font-size:.85rem}
+.hamburger{display:none;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);background:#fff;align-items:center;justify-content:center}
+.hamburger span{display:block;width:18px;height:2px;background:var(--ink);border-radius:2px;position:relative;transition:.3s}
+.hamburger span::before,.hamburger span::after{content:"";position:absolute;left:0;width:18px;height:2px;background:var(--ink);border-radius:2px;transition:.3s}
+.hamburger span::before{top:-6px} .hamburger span::after{top:6px}
+.hamburger[aria-expanded="true"] span{background:transparent}
+.hamburger[aria-expanded="true"] span::before{top:0;transform:rotate(45deg)}
+.hamburger[aria-expanded="true"] span::after{top:0;transform:rotate(-45deg)}
+.mobile-menu{display:none;border-top:1px solid var(--line);background:rgba(246,243,238,.98)}
+.mobile-menu.open{display:block;animation:fadeDown .3s ease}
+.mobile-menu ul{display:flex;flex-direction:column;padding:1rem 0 1.2rem;gap:.15rem}
+.mobile-menu a{display:block;padding:.85rem .4rem;font-weight:600;border-radius:10px}
+.mobile-menu a:hover,.mobile-menu a.active{background:rgba(198,161,91,.14)}
+@keyframes fadeDown{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:none}}
+
+.page-hero{position:relative;overflow:hidden;background:linear-gradient(150deg,#0E1116,#1C232D 55%,#0E1116);color:#fff;padding:clamp(70px,10vw,130px) 0 clamp(60px,8vw,100px)}
+.page-hero::before{content:"";position:absolute;width:700px;height:700px;border-radius:50%;right:-220px;top:-320px;background:radial-gradient(circle,rgba(198,161,91,.3),transparent 62%);pointer-events:none}
+html[dir="rtl"] .page-hero::before{right:auto;left:-220px}
+.page-hero::after{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(198,161,91,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(198,161,91,.07) 1px,transparent 1px);background-size:64px 64px;mask-image:radial-gradient(circle at 50% 40%,#000 30%,transparent 78%);-webkit-mask-image:radial-gradient(circle at 50% 40%,#000 30%,transparent 78%);pointer-events:none}
+.page-hero .container{position:relative;z-index:2}
+.page-hero h1{margin-top:1.1rem}
+.page-hero p{color:#B8C1CE;margin-top:1.3rem;max-width:60ch}
+.page-hero .eyebrow{color:var(--gold-2)}
+.breadcrumb{display:flex;flex-wrap:wrap;gap:.5rem;font-size:.82rem;color:#8E99A8;margin-bottom:1.4rem}
+.breadcrumb a:hover{color:var(--gold-2)}
+.breadcrumb span{opacity:.6}
+
+.sec-head{max-width:760px;margin-bottom:clamp(2.2rem,4vw,3.4rem)}
+.sec-head.center{margin-inline:auto;text-align:center}
+.sec-head.center .eyebrow{justify-content:center}
+.sec-head h2{margin-top:1rem}
+.sec-head p{margin-top:1.1rem}
+
+.svc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:clamp(1.1rem,2.2vw,1.8rem)}
+.svc{background:#fff;border:1px solid var(--line);border-radius:20px;padding:clamp(1.5rem,2.6vw,2.1rem);box-shadow:var(--shadow-sm);transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s,border-color .35s;position:relative;overflow:hidden;display:flex;flex-direction:column}
+.svc:hover{transform:translateY(-6px);box-shadow:var(--shadow-md);border-color:rgba(198,161,91,.45)}
+.svc::after{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--gold),var(--gold-2));transform:scaleX(0);transform-origin:left;transition:transform .4s ease}
+html[dir="rtl"] .svc::after{transform-origin:right}
+.svc:hover::after{transform:scaleX(1)}
+.svc .ic{width:58px;height:58px;border-radius:16px;display:grid;place-items:center;background:linear-gradient(135deg,rgba(198,161,91,.18),rgba(198,161,91,.05));border:1px solid rgba(198,161,91,.32);color:var(--gold-deep);font-size:1.35rem;margin-bottom:1.2rem}
+.svc h3{margin-bottom:.65rem}
+.svc p{font-size:.95rem;flex:1}
+.svc .tagline{display:inline-flex;align-items:center;gap:.45rem;margin-top:1.2rem;font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--gold-deep)}
+html[dir="rtl"] .svc .tagline{letter-spacing:0}
+
+.process{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1.2rem;margin-top:2.2rem}
+.step{position:relative;background:#fff;border:1px solid var(--line);border-radius:18px;padding:1.6rem;box-shadow:var(--shadow-sm)}
+.step .n{font-family:var(--ff-display);font-size:2.2rem;font-weight:700;color:rgba(198,161,91,.35);line-height:1;margin-bottom:.5rem}
+.step h3{font-size:1.05rem;margin-bottom:.4rem}
+.step p{font-size:.9rem}
+
+.dark-band{background:radial-gradient(700px 400px at 80% 0%,rgba(198,161,91,.18),transparent 60%),linear-gradient(150deg,#0E1116,#1A1F27 60%,#10151C);color:#fff}
+.dark-band h2,.dark-band h3{color:#fff}
+.dark-band p{color:#B8C1CE}
+.dark-band .eyebrow{color:var(--gold-2)}
+.split-dark{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,4rem);align-items:center}
+.benefit{display:flex;gap:1rem;align-items:flex-start;padding:1.1rem 0;border-bottom:1px solid rgba(255,255,255,.09)}
+.benefit:last-child{border-bottom:none}
+.benefit .vi{width:44px;height:44px;flex:0 0 auto;border-radius:12px;display:grid;place-items:center;background:rgba(198,161,91,.14);border:1px solid rgba(198,161,91,.3);color:var(--gold-2)}
+.benefit h3{font-size:1.02rem;margin-bottom:.2rem}
+.benefit p{font-size:.9rem;margin:0}
+
+.visual-panel{border-radius:26px;overflow:hidden;position:relative;background:linear-gradient(150deg,#12161D,#222B37);border:1px solid rgba(198,161,91,.2);box-shadow:0 30px 70px rgba(0,0,0,.45);aspect-ratio:1/1}
+.visual-panel svg{position:absolute;inset:0;width:100%;height:100%}
+
+.notice{background:linear-gradient(135deg,rgba(198,161,91,.12),rgba(198,161,91,.03));border:1px solid rgba(198,161,91,.35);border-radius:18px;padding:1.4rem 1.5rem;display:flex;gap:1rem;align-items:flex-start;margin-top:2rem}
+.notice i{color:var(--gold-deep);font-size:1.2rem;margin-top:.15rem}
+.notice p{margin:0;font-size:.94rem}
+
+.cta-band{position:relative;overflow:hidden;border-radius:28px;background:linear-gradient(140deg,#10151C,#1E2530 55%,#0E1116);color:#fff;padding:clamp(2.4rem,5vw,4rem);box-shadow:var(--shadow-lg);border:1px solid rgba(198,161,91,.22)}
+.cta-band::after{content:"";position:absolute;width:520px;height:520px;border-radius:50%;right:-160px;top:-220px;background:radial-gradient(circle,rgba(198,161,91,.28),transparent 65%);pointer-events:none}
+html[dir="rtl"] .cta-band::after{right:auto;left:-160px}
+.cta-band h2,.cta-band p{position:relative;z-index:2}
+.cta-band p{color:#B8C1CE;margin-top:1rem;max-width:56ch}
+.cta-actions{display:flex;flex-wrap:wrap;gap:.9rem;margin-top:2rem;position:relative;z-index:2}
+
+.site-footer{background:var(--ink);color:#9AA5B4;padding:clamp(3rem,6vw,4.5rem) 0 1.8rem;margin-top:clamp(3rem,6vw,5rem)}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:clamp(1.6rem,4vw,3rem)}
+.site-footer h4{color:#fff;font-size:.82rem;letter-spacing:.16em;text-transform:uppercase;margin-bottom:1.1rem;font-family:var(--ff-body);font-weight:800}
+html[dir="rtl"] .site-footer h4{letter-spacing:0}
+.site-footer a:hover{color:var(--gold-2)}
+.footer-brand{display:flex;align-items:center;gap:.8rem;margin-bottom:1.1rem}
+.footer-brand .brand-name{color:#fff}
+.footer-links{display:grid;gap:.65rem;font-size:.92rem}
+.footer-bottom{margin-top:clamp(2rem,4vw,3rem);padding-top:1.5rem;border-top:1px solid rgba(255,255,255,.09);display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between;font-size:.82rem}
+
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.8,.2,1)}
+.reveal.in{opacity:1;transform:none}
+
+@media (max-width:980px){
+  .split-dark{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:860px){
+  .nav-links,.nav-right .btn{display:none}
+  .hamburger{display:inline-flex}
+}
+@media (max-width:600px){
+  .footer-grid{grid-template-columns:1fr}
+  .brand-sub{display:none}
+}
+@media (prefers-reduced-motion:reduce){*{animation-duration:.001ms !important;transition-duration:.001ms !important}}
+</style>
+</head>
+<body>
+
+<header class="site-header" id="siteHeader">
+  <div class="container">
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="index.html" class="brand" aria-label="NESRAT AUTO SHOWROOM ALG">
+        <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true">
+          <defs><linearGradient id="lgBrand" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#C6A15B"/><stop offset="1" stop-color="#E0C48A"/></linearGradient></defs>
+          <rect x="1" y="1" width="46" height="46" rx="13" fill="#0E1116"/>
+          <rect x="1" y="1" width="46" height="46" rx="13" fill="none" stroke="url(#lgBrand)" stroke-width="1.4" opacity=".65"/>
+          <path d="M11 30h26l-2.4-7.2a3 3 0 0 0-2.85-2.05H16.25a3 3 0 0 0-2.85 2.05L11 30Z" fill="url(#lgBrand)"/>
+          <circle cx="17.5" cy="32" r="3.1" fill="#0E1116" stroke="#C6A15B" stroke-width="1.5"/>
+          <circle cx="30.5" cy="32" r="3.1" fill="#0E1116" stroke="#C6A15B" stroke-width="1.5"/>
+          <path d="M15 17.5l3.6 5.2M33 17.5l-3.6 5.2" stroke="#E0C48A" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">NESRAT AUTO</span>
+          <span class="brand-sub" data-i18n="brandSub">Showroom · Enchères</span>
+        </span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html" data-i18n="navHome">Accueil</a></li>
+        <li><a href="about.html" data-i18n="navAbout">À propos</a></li>
+        <li><a href="services.html" class="active" data-i18n="navServices">Services</a></li>
+        <li><a href="contact.html" data-i18n="navContact">Contact</a></li>
+      </ul>
+      <div class="nav-right">
+        <div class="lang-switch" role="group" aria-label="Langue / اللغة">
+          <button type="button" data-lang="fr" class="active" aria-pressed="true">FR</button>
+          <button type="button" data-lang="ar" aria-pressed="false">AR</button>
+        </div>
+        <a href="tel:+213563054683" class="btn btn-primary" data-i18n="navCall"><i class="fa-solid fa-phone"></i> 0563 05 46 83</a>
+        <button class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false" aria-controls="mobileMenu"><span></span></button>
+      </div>
+    </nav>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <div class="container">
+      <ul>
+        <li><a href="index.html" data-i18n="navHome">Accueil</a></li>
+        <li><a href="about.html" data-i18n="navAbout">À propos</a></li>
+        <li><a href="services.html" class="active" data-i18n="navServices">Services</a></li>
+        <li><a href="contact.html" data-i18n="navContact">Contact</a></li>
+        <li style="margin-top:.6rem"><a href="tel:+213563054683" class="btn btn-primary" style="width:100%" data-i18n="navCall"><i class="fa-solid fa-phone"></i> 0563 05 46 83</a></li>
+      </ul>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <section class="page-hero">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Fil d'Ariane">
+        <a href="index.html" data-i18n="navHome">Accueil</a><span>/</span><span data-i18n="navServices">Services</span>
+      </nav>
+      <span class="eyebrow" data-i18n="phEyebrow">Ce que nous proposons</span>
+      <h1 data-i18n="phTitle">Services autour de la vente aux enchères de voitures</h1>
+      <p data-i18n="phLead">Notre activité s'articule autour des enchères automobiles. Retrouvez ici les grandes catégories de ce que nous proposons et la manière dont nous vous accompagnons.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="sec-head center reveal">
+        <span class="eyebrow" data-i18n="svcEyebrow">Nos domaines</span>
+        <h2 data-i18n="svcTitle">Une offre concentrée sur l'essentiel</h2>
+        <p data-i18n="svcLead">Nous décrivons ici des catégories générales, directement liées à notre activité déclarée : la vente aux enchères de voitures.</p>
+      </div>
+
+      <div class="svc-grid">
+        <article class="svc reveal">
+          <span class="ic"><i class="fa-solid fa-gavel"></i></span>
+          <h3 data-i18n="c1Title">Ventes aux enchères de véhicules</h3>
+          <p data-i18n="c1Text">L'organisation de ventes aux enchères automobiles constitue le cœur de notre activité. Nous accompagnons les participants dans la compréhension des règles et du déroulement d'une enchère.</p>
+          <span class="tagline"><i class="fa-solid fa-chevron-right"></i> <span data-i18n="c1Tag">Activité principale</span></span>
+        </article>
+
+        <article class="svc reveal">
+          <span class="ic"><i class="fa-solid fa-warehouse"></i></span>
+          <h3 data-i18n="c2Title">Accueil en showroom</h3>
+          <p data-i18n="c2Text">Notre showroom d'Ain Benian est un espace d'échange où vous pouvez venir poser vos questions sur les véhicules proposés et sur le fonctionnement des enchères.</p>
+          <span class="tagline"><i class="fa-solid fa-chevron-right"></i> <span data-i18n="c2Tag">Lieu de contact</span></span>
+        </article>
+
+        <article class="svc reveal">
+          <span class="ic"><i class="fa-solid fa-circle-question"></i></span>
+          <h3 data-i18n="c3Title">Information sur les enchères</h3>
+          <p data-i18n="c3Text">Nous expliquons les points essentiels : le principe de l'enchère, les étapes clés et les informations à vérifier avant de s'engager sur un véhicule.</p>
+          <span class="tagline"><i class="fa-solid fa-chevron-right"></i> <span data-i18n="c3Tag">Pédagogie</span></span>
+        </article>
+
+        <article class="svc reveal">
+          <span class="ic"><i class="fa-solid fa-car-side"></i></span>
+          <h3 data-i18n="c4Title">Orientation vers les véhicules</h3>
+          <p data-i18n="c4Text">Selon votre budget et votre usage, nous vous aidons à mieux cerner les véhicules qui pourraient correspondre à vos attentes. Notre rôle est d'éclairer votre choix, non de le dicter.</p>
+          <span class="tagline"><i class="fa-solid fa-chevron-right"></i> <span data-i18n="c4Tag">Conseil</span></span>
+        </article>
+
+        <article class="svc reveal">
+          <span class="ic"><i class="fa-solid fa-handshake-angle"></i></span>
+          <h3 data-i18n="c5Title">Accompagnement humain</h3>
+          <p data-i18n="c5Text">Chaque visiteur bénéficie d'un échange individualisé. Nous prenons le temps de répondre, sans jargon et sans précipitation.</p>
+          <span class="tagline"><i class="fa-solid fa-chevron-right"></i> <span data-i18n="c5Tag">Relation directe</span></span>
+        </article>
+
+        <article class="svc reveal">
+          <span class="ic"><i class="fa-solid fa-phone-volume"></i></span>
+          <h3 data-i18n="c6Title">Réponse téléphonique</h3>
+          <p data-i18n="c6Text">Pour une question rapide, notre ligne est joignable au 0563 05 46 83. Nous répondons aux demandes générales concernant les enchères et les véhicules.</p>
+          <span class="tagline"><i class="fa-solid fa-chevron-right"></i> <span data-i18n="c6Tag">Disponibilité</span></span>
+        </article>
+      </div>
+
+      <div class="notice reveal">
+        <i class="fa-solid fa-circle-info"></i>
+        <p data-i18n="svcNotice">Les descriptions ci-dessus présentent des orientations générales. Elles ne constituent pas une liste exhaustive de prestations contractualisées. Pour une demande précise, nous vous invitons à nous contacter directement.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section dark-band">
+    <div class="container">
+      <div class="split-dark">
+        <div class="reveal">
+          <span class="eyebrow" data-i18n="procEyebrow">Déroulement</span>
+          <h2 style="margin-top:1rem" data-i18n="procTitle">Comment se déroule un échange avec nous</h2>
+          <p class="lead" style="margin-top:1.2rem;color:#B8C1CE" data-i18n="procLead">De la première prise de contact à la décision finale, voici les grandes étapes que nous vous expliquons.</p>
+
+          <div class="process" style="grid-template-columns:1fr">
+            <div class="step" style="background:rgba(255,255,255,.04);border-color:rgba(255,255,255,.1)">
+              <div class="n" style="color:rgba(224,196,138,.5)">01</div>
+              <h3 style="color:#fff" data-i18n="p1Title">Premier contact</h3>
+              <p style="color:#B8C1CE" data-i18n="p1Text">Vous nous appelez ou vous passez au showroom. Nous écoutons votre demande et votre objectif.</p>
+            </div>
+            <div class="step" style="background:rgba(255,255,255,.04);border-color:rgba(255,255,255,.1)">
+              <div class="n" style="color:rgba(224,196,138,.5)">02</div>
+              <h3 style="color:#fff" data-i18n="p2Title">Compréhension du contexte</h3>
+              <p style="color:#B8C1CE" data-i18n="p2Text">Nous vous expliquons le fonctionnement général d'une vente aux enchères et les points à connaître.</p>
+            </div>
+            <div class="step" style="background:rgba(255,255,255,.04);border-color:rgba(255,255,255,.1)">
+              <div class="n" style="color:rgba(224,196,138,.5)">03</div>
+              <h3 style="color:#fff" data-i18n="p3Title">Préparation</h3>
+              <p style="color:#B8C1CE" data-i18n="p3Text">Vous rassemblez les informations utiles et posez toutes vos questions avant de décider.</p>
+            </div>
+            <div class="step" style="background:rgba(255,255,255,.04);border-color:rgba(255,255,255,.1)">
+              <div class="n" style="color:rgba(224,196,138,.5)">04</div>
+              <h3 style="color:#fff" data-i18n="p4Title">Participation</h3>
+              <p style="color:#B8C1CE" data-i18n="p4Text">Vous participez selon les modalités en vigueur, dans un cadre identifié et organisé.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="reveal">
+          <div class="visual-panel">
+            <svg viewBox="0 0 500 500" aria-hidden="true">
+              <defs>
+                <radialGradient id="pg" cx="50%" cy="42%" r="62%"><stop offset="0" stop-color="#C6A15B" stop-opacity=".42"/><stop offset="1" stop-color="#C6A15B" stop-opacity="0"/></radialGradient>
+                <linearGradient id="pgl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#C6A15B"/><stop offset="1" stop-color="#F0DCB1"/></linearGradient>
+              </defs>
+              <rect width="500" height="500" fill="#0B0E13"/>
+              <circle cx="250" cy="230" r="215" fill="url(#pg)"/>
+              <g fill="none" stroke="#C6A15B" stroke-opacity=".3">
+                <circle cx="250" cy="250" r="172"/><circle cx="250" cy="250" r="132" stroke-dasharray="7 10"/>
+              </g>
+              <path d="M250 250 L250 120" stroke="url(#pgl)" stroke-width="2"/>
+              <path d="M250 250 L372 318" stroke="url(#pgl)" stroke-width="2"/>
+              <path d="M250 250 L128 318" stroke="url(#pgl)" stroke-width="2"/>
+              <g fill="url(#pgl)">
+                <circle cx="250" cy="250" r="10"/>
+                <circle cx="250" cy="120" r="12"/><circle cx="372" cy="318" r="12"/><circle cx="128" cy="318" r="12"/>
+              </g>
+              <g fill="none" stroke="url(#pgl)" stroke-width="1.6" opacity=".7">
+                <path d="M70 90 l18-13 18 13 -18 13z"/>
+                <path d="M394 90 l18-13 18 13 -18 13z"/>
+              </g>
+              <g style="font-family:var(--ff-display);font-weight:700;fill:#F0DCB1;font-size:26px">
+                <text x="238" y="112">1</text><text x="366" y="344">2</text><text x="112" y="344">3</text>
+              </g>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="sec-head center reveal">
+        <span class="eyebrow" data-i18n="benEyebrow">Bénéfices potentiels</span>
+        <h2 data-i18n="benTitle">Ce qu'une approche claire peut vous apporter</h2>
+        <p data-i18n="benLead">Sans rien promettre, voici les bénéfices généraux que procure une participation bien comprise à une vente aux enchères.</p>
+      </div>
+
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.2rem">
+        <article class="svc reveal">
+          <span class="ic"><i class="fa-solid fa-eye"></i></span>
+          <h3 data-i18n="b1Title">Comprendre avant de décider</h3>
+          <p data-i18n="b1Text">Une meilleure lecture des règles permet d'aborder une enchère avec davantage de confiance et de recul.</p>
+        </article>
+        <article class="svc reveal">
+          <span class="ic"><i class="fa-solid fa-map-signs"></i></span>
+          <h3 data-i18n="b2Title">Un cadre organisé</h3>
+          <p data-i18n="b2Text">Un déroulement structuré facilite la comparaison des offres et la prise de décision.</p>
+        </article>
+        <article class="svc reveal">
+          <span class="ic"><i class="fa-solid fa-user-tie"></i></span>
+          <h3 data-i18n="b3Title">Un interlocuteur identifié</h3>
+          <p data-i18n="b3Text">Pouvoir poser ses questions à une personne disponible rend le processus moins impressionnant.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0">
+    <div class="container">
+      <div class="cta-band reveal">
+        <span class="eyebrow" data-i18n="ctaEyebrow">Parlons de votre projet</span>
+        <h2 style="margin-top:1rem" data-i18n="ctaTitle">Besoin d'une information ou d'un conseil ?</h2>
+        <p data-i18n="ctaText">Notre équipe est joignable par téléphone ou via la page contact. Nous répondons à vos questions sur les enchères de véhicules.</p>
+        <div class="cta-actions">
+          <a href="tel:+213563054683" class="btn btn-gold"><i class="fa-solid fa-phone"></i> 0563 05 46 83</a>
+          <a href="contact.html" class="btn btn-light" data-i18n="ctaBtn2">Nous écrire <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">
+          <svg width="40" height="40" viewBox="0 0 48 48" aria-hidden="true">
+            <rect x="1" y="1" width="46" height="46" rx="13" fill="#1A1F27"/>
+            <rect x="1" y="1" width="46" height="46" rx="13" fill="none" stroke="#C6A15B" stroke-width="1.4" opacity=".65"/>
+            <path d="M11 30h26l-2.4-7.2a3 3 0 0 0-2.85-2.05H16.25a3 3 0 0 0-2.85 2.05L11 30Z" fill="#C6A15B"/>
+            <circle cx="17.5" cy="32" r="3.1" fill="#1A1F27" stroke="#C6A15B" stroke-width="1.5"/>
+            <circle cx="30.5" cy="32" r="3.1" fill="#1A1F27" stroke="#C6A15B" stroke-width="1.5"/>
+          </svg>
+          <span class="brand-text">
+            <span class="brand-name">NESRAT AUTO SHOWROOM ALG</span>
+            <span class="brand-sub" data-i18n="brandSub">Showroom · Enchères</span>
+          </span>
+        </div>
+        <p style="font-size:.92rem;max-width:38ch" data-i18n="footAbout">Vente aux enchères de voitures à Ain Benian. Une approche claire et professionnelle de l'automobile.</p>
+      </div>
+      <div>
+        <h4 data-i18n="footNav">Navigation</h4>
+        <div class="footer-links">
+          <a href="index.html" data-i18n="navHome">Accueil</a>
+          <a href="about.html" data-i18n="navAbout">À propos</a>
+          <a href="services.html" data-i18n="navServices">Services</a>
+          <a href="contact.html" data-i18n="navContact">Contact</a>
+        </div>
+      </div>
+      <div>
+        <h4 data-i18n="footContact">Contact</h4>
+        <div class="footer-links">
+          <a href="tel:+213563054683"><i class="fa-solid fa-phone"></i> 0563 05 46 83</a>
+          <span><i class="fa-solid fa-location-dot"></i> <span data-i18n="addr">Ain Benian</span></span>
+          <span><i class="fa-solid fa-gavel"></i> <span data-i18n="footActivity">Vente aux enchères de voitures</span></span>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 NESRAT AUTO SHOWROOM ALG.</span>
+      <span data-i18n="footRights">Tous droits réservés.</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  const I18N = {
+    fr: {
+      brandSub:"Showroom · Enchères", navHome:"Accueil", navAbout:"À propos", navServices:"Services", navContact:"Contact",
+      navCall:"0563 05 46 83",
+      phEyebrow:"Ce que nous proposons",
+      phTitle:"Services autour de la vente aux enchères de voitures",
+      phLead:"Notre activité s'articule autour des enchères automobiles. Retrouvez ici les grandes catégories de ce que nous proposons et la manière dont nous vous accompagnons.",
+      svcEyebrow:"Nos domaines", svcTitle:"Une offre concentrée sur l'essentiel",
+      svcLead:"Nous décrivons ici des catégories générales, directement liées à notre activité déclarée : la vente aux enchères de voitures.",
+      c1Title:"Ventes aux enchères de véhicules",
+      c1Text:"L'organisation de ventes aux enchères automobiles constitue le cœur de notre activité. Nous accompagnons les participants dans la compréhension des règles et du déroulement d'une enchère.",
+      c1Tag:"Activité principale",
+      c2Title:"Accueil en showroom",
+      c2Text:"Notre showroom d'Ain Benian est un espace d'échange où vous pouvez venir poser vos questions sur les véhicules proposés et sur le fonctionnement des enchères.",
+      c2Tag:"Lieu de contact",
+      c3Title:"Information sur les enchères",
+      c3Text:"Nous expliquons les points essentiels : le principe de l'enchère, les étapes clés et les informations à vérifier avant de s'engager sur un véhicule.",
+      c3Tag:"Pédagogie",
+      c4Title:"Orientation vers les véhicules",
+      c4Text:"Selon votre budget et votre usage, nous vous aidons à mieux cerner les véhicules qui pourraient correspondre à vos attentes. Notre rôle est d'éclairer votre choix, non de le dicter.",
+      c4Tag:"Conseil",
+      c5Title:"Accompagnement humain",
+      c5Text:"Chaque visiteur bénéficie d'un échange individualisé. Nous prenons le temps de répondre, sans jargon et sans précipitation.",
+      c5Tag:"Relation directe",
+      c6Title:"Réponse téléphonique",
+      c6Text:"Pour une question rapide, notre ligne est joignable au 0563 05 46 83. Nous répondons aux demandes générales concernant les enchères et les véhicules.",
+      c6Tag:"Disponibilité",
+      svcNotice:"Les descriptions ci-dessus présentent des orientations générales. Elles ne constituent pas une liste exhaustive de prestations contractualisées. Pour une demande précise, nous vous invitons à nous contacter directement.",
+      procEyebrow:"Déroulement", procTitle:"Comment se déroule un échange avec nous",
+      procLead:"De la première prise de contact à la décision finale, voici les grandes étapes que nous vous expliquons.",
+      p1Title:"Premier contact", p1Text:"Vous nous appelez ou vous passez au showroom. Nous écoutons votre demande et votre objectif.",
+      p2Title:"Compréhension du contexte", p2Text:"Nous vous expliquons le fonctionnement général d'une vente aux enchères et les points à connaître.",
+      p3Title:"Préparation", p3Text:"Vous rassemblez les informations utiles et posez toutes vos questions avant de décider.",
+      p4Title:"Participation", p4Text:"Vous participez selon les modalités en vigueur, dans un cadre identifié et organisé.",
+      benEyebrow:"Bénéfices potentiels", benTitle:"Ce qu'une approche claire peut vous apporter",
+      benLead:"Sans rien promettre, voici les bénéfices généraux que procure une participation bien comprise à une vente aux enchères.",
+      b1Title:"Comprendre avant de décider", b1Text:"Une meilleure lecture des règles permet d'aborder une enchère avec davantage de confiance et de recul.",
+      b2Title:"Un cadre organisé", b2Text:"Un déroulement structuré facilite la comparaison des offres et la prise de décision.",
+      b3Title:"Un interlocuteur identifié", b3Text:"Pouvoir poser ses questions à une personne disponible rend le processus moins impressionnant.",
+      ctaEyebrow:"Parlons de votre projet", ctaTitle:"Besoin d'une information ou d'un conseil ?",
+      ctaText:"Notre équipe est joignable par téléphone ou via la page contact. Nous répondons à vos questions sur les enchères de véhicules.",
+      ctaBtn2:"Nous écrire",
+      footAbout:"Vente aux enchères de voitures à Ain Benian. Une approche claire et professionnelle de l'automobile.",
+      footNav:"Navigation", footContact:"Contact", addr:"Ain Benian",
+      footActivity:"Vente aux enchères de voitures", footRights:"Tous droits réservés."
+    },
+    ar: {
+      brandSub:"معرض · مزادات", navHome:"الرئيسية", navAbout:"من نحن", navServices:"الخدمات", navContact:"اتصل بنا",
+      navCall:"0563 05 46 83",
+      phEyebrow:"ما نقدمه",
+      phTitle:"خدمات حول مزاد السيارات",
+      phLead:"نشاطنا يتمحور حول مزادات السيارات. تجدون هنا الفئات الكبرى لما نقدمه وطريقة مرافقتنا لكم.",
+      svcEyebrow:"مجالاتنا", svcTitle:"عرض مركّز على الجوهر",
+      svcLead:"نصف هنا فئات عامة، مرتبطة مباشرة بنشاطنا المعلن: مزاد السيارات.",
+      c1Title:"مزادات السيارات",
+      c1Text:"تنظيم مزادات السيارات هو جوهر نشاطنا. نرافق المشاركين في فهم القواعد وسير المزاد.",
+      c1Tag:"النشاط الرئيسي",
+      c2Title:"الاستقبال في المعرض",
+      c2Text:"معرضنا بعين البنيان فضاء للتبادل، حيث يمكنكم المجيء لطرح أسئلتكم حول السيارات المعروضة وآلية المزاد.",
+      c2Tag:"فضاء التواصل",
+      c3Title:"الإعلام حول المزادات",
+      c3Text:"نشرح النقاط الأساسية: مبدأ المزاد، المراحل الكبرى، والمعلومات الواجب التحقق منها قبل الالتزام بسيارة.",
+      c3Tag:"تبسيط",
+      c4Title:"توجيه نحو السيارات",
+      c4Text:"حسب ميزانيتكم واستعمالكم، نساعدكم على تحديد السيارات التي قد تناسب توقعاتكم. دورنا إضاءة اختياركم، لا فرضه.",
+      c4Tag:"نصيحة",
+      c5Title:"مرافقة إنسانية",
+      c5Text:"كل زائر يستفيد من تبادل فردي. نأخذ الوقت للإجابة، دون مصطلحات معقدة ودون استعجال.",
+      c5Tag:"علاقة مباشرة",
+      c6Title:"الرد الهاتفي",
+      c6Text:"لسؤال سريع، خطنا متاح على 0563 05 46 83. نجيب على الطلبات العامة المتعلقة بالمزادات والسيارات.",
+      c6Tag:"توفر",
+      svcNotice:"الأوصاف أعلاه تعرض توجهات عامة. وهي لا تشكل قائمة شاملة للخدمات التعاقدية. لأي طلب دقيق، ندعوكم للاتصال بنا مباشرة.",
+      procEyebrow:"سير العمل", procTitle:"كيف تتم المناقشة معنا",
+      procLead:"من أول تواصل إلى القرار النهائي، هذه هي المراحل الكبرى التي نشرحها لكم.",
+      p1Title:"أول تواصل", p1Text:"تتصلون بنا أو تمرون بالمعرض. نستمع إلى طلبكم وهدفكم.",
+      p2Title:"فهم السياق", p2Text:"نشرح لكم الآلية العامة للمزاد والنقاط التي يجب معرفتها.",
+      p3Title:"التحضير", p3Text:"تجمعون المعلومات المفيدة وتطرحون كل أسئلتكم قبل القرار.",
+      p4Title:"المشاركة", p4Text:"تشاركون حسب الكيفيات المعمول بها، في إطار محدد ومنظم.",
+      benEyebrow:"فوائد محتملة", benTitle:"ما يمكن أن تجلبه المقاربة الواضحة",
+      benLead:"دون وعد بشيء، هذه هي الفوائد العامة للمشاركة المفهومة جيداً في المزاد.",
+      b1Title:"الفهم قبل القرار", b1Text:"قراءة أفضل للقواعد تتيح الدخول إلى المزاد بثقة أكبر.",
+      b2Title:"إطار منظّم", b2Text:"السير المنظّم يسهّل مقارنة العروض واتخاذ القرار.",
+      b3Title:"جهة اتصال محددة", b3Text:"إمكانية طرح الأسئلة على شخص متاح يجعل العملية أقل إرباكاً.",
+      ctaEyebrow:"لنتحدث عن مشروعكم", ctaTitle:"تحتاجون إلى معلومة أو نصيحة؟",
+      ctaText:"فريقنا متاح هاتفياً أو عبر صفحة الاتصال. نجيب على أسئلتكم حول مزادات السيارات.",
+      ctaBtn2:"راسلنا",
+      footAbout:"مزاد السيارات في عين البنيان. مقاربة واضحة ومهنية للسيارات.",
+      footNav:"التنقل", footContact:"الاتصال", addr:"عين البنيان",
+      footActivity:"مزاد السيارات", footRights:"جميع الحقوق محفوظة."
+    }
+  };
+
+  const header = document.getElementById('siteHeader');
+  window.addEventListener('scroll', () => header.classList.toggle('is-scrolled', window.scrollY > 12), {passive:true});
+
+  const ham = document.getElementById('hamburger');
+  const mm = document.getElementById('mobileMenu');
+  ham.addEventListener('click', () => {
+    const open = ham.getAttribute('aria-expanded') === 'true';
+    ham.setAttribute('aria-expanded', String(!open));
+    mm.classList.toggle('open', !open);
+  });
+
+  function setLang(lang){
+    const dict = I18N[lang];
+    const html = document.documentElement;
+    html.lang = lang;
+    html.dir = (lang === 'ar') ? 'rtl' : 'ltr';
+    document.querySelectorAll('[data-i18n]').forEach(el => {
+      const k = el.getAttribute('data-i18n');
+      if (dict[k]) el.textContent = dict[k];
+    });
+    document.querySelectorAll('.lang-switch button').forEach(b => {
+      const on = b.dataset.lang === lang;
+      b.classList.toggle('active', on);
+      b.setAttribute('aria-pressed', String(on));
+    });
+    try { localStorage.setItem('nesratLang', lang); } catch(e){}
+    document.dispatchEvent(new CustomEvent('langchange', {detail:{lang}}));
+  }
+  document.querySelectorAll('.lang-switch button').forEach(b => b.addEventListener('click', () => setLang(b.dataset.lang)));
+  let saved = 'fr';
+  try { saved = localStorage.getItem('nesratLang') || 'fr'; } catch(e){}
+  if (saved === 'ar') setLang('ar');
+
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, {threshold: 0.12, rootMargin: '0px 0px -40px 0px'});
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+})();
+</script>
+</body>
+</html>

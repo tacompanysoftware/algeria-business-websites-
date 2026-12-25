@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — Hôtel Le Beau Rivage Bleu, Ain Benian</title>
+<meta name="description" content="Contactez l'Hôtel Le Beau Rivage Bleu à Ain Benian : adresse, localisation sur la carte et formulaire de message de démonstration.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B2540'/%3E%3Cpath d='M12 42c6-6 12-6 18 0s12 6 18 0' stroke='%23D9A94E' stroke-width='3' fill='none' stroke-linecap='round'/%3E%3Ccircle cx='32' cy='24' r='7' fill='none' stroke='%23E9F2F8' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Manrope:wght@300;400;500;600;700&family=Noto+Kufi+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<style>
+:root{
+  --deep:#0B2540; --deep-2:#123456; --sea:#1E6B96; --sea-soft:#4E93B8;
+  --brass:#D9A94E; --brass-soft:#EFCB91;
+  --sand:#F7F4EE; --sand-2:#EFE9DE; --ink:#17222E; --muted:#5C6C7A;
+  --white:#FFFFFF; --line:rgba(11,37,64,.12);
+  --serif:'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --sans:'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius:4px;
+  --shadow-sm:0 1px 2px rgba(11,37,64,.05), 0 8px 24px -12px rgba(11,37,64,.18);
+  --shadow-md:0 2px 4px rgba(11,37,64,.04), 0 24px 48px -24px rgba(11,37,64,.28);
+  --max:1220px;
+}
+html[lang="ar"]{ --serif:'Noto Kufi Arabic', 'Cormorant Garamond', serif; --sans:'Noto Kufi Arabic', system-ui, sans-serif; }
+*,*::before,*::after{box-sizing:border-box;}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+body{margin:0;font-family:var(--sans);color:var(--ink);background:var(--sand);line-height:1.7;font-size:16.5px;overflow-x:hidden;}
+html[lang="ar"] body{line-height:1.95;font-size:16px;}
+svg{max-width:100%;display:block;}
+a{color:inherit;text-decoration:none;}
+button{font-family:inherit;}
+h1,h2,h3,h4{font-family:var(--serif);font-weight:500;line-height:1.15;margin:0;letter-spacing:-.01em;}
+p{margin:0;}
+ul{margin:0;padding:0;list-style:none;}
+:focus-visible{outline:2px solid var(--brass);outline-offset:3px;border-radius:2px;}
+.wrap{width:100%;max-width:var(--max);margin-inline:auto;padding-inline:24px;}
+.eyebrow{font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;font-weight:600;color:var(--sea);display:inline-flex;align-items:center;gap:.7rem;}
+html[lang="ar"] .eyebrow{letter-spacing:0;text-transform:none;font-size:.82rem;}
+.eyebrow::before{content:"";width:38px;height:1px;background:var(--brass);display:block;}
+.section{padding:clamp(68px,8vw,120px) 0;}
+.lead{color:var(--muted);font-size:1.03rem;max-width:64ch;}
+html[lang="ar"] .lead{max-width:70ch;}
+.center{text-align:center;}
+.center .lead{margin-inline:auto;}
+.center .eyebrow{justify-content:center;}
+.h-sec{font-size:clamp(2rem,4.2vw,3.1rem);}
+html[lang="ar"] .h-sec{font-size:clamp(1.7rem,3.6vw,2.55rem);}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.65rem;padding:.92rem 1.7rem;border-radius:var(--radius);font-size:.82rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;border:1px solid transparent;cursor:pointer;transition:.35s cubic-bezier(.2,.7,.3,1);font-family:var(--sans);}
+html[lang="ar"] .btn{letter-spacing:0;text-transform:none;font-size:.92rem;}
+.btn--primary{background:var(--deep);color:#fff;box-shadow:var(--shadow-sm);}
+.btn--primary:hover{background:var(--sea);transform:translateY(-2px);box-shadow:var(--shadow-md);}
+.btn--brass{background:var(--brass);color:var(--deep);}
+.btn--brass:hover{background:var(--brass-soft);transform:translateY(-2px);}
+.btn--ghost{background:transparent;color:var(--deep);border-color:rgba(11,37,64,.28);}
+.btn--ghost:hover{background:var(--deep);color:#fff;border-color:var(--deep);}
+
+.site-header{position:sticky;top:0;z-index:100;background:rgba(247,244,238,.86);backdrop-filter:blur(14px) saturate(150%);border-bottom:1px solid transparent;transition:border-color .35s, box-shadow .35s;}
+.site-header.is-stuck{border-bottom-color:var(--line);box-shadow:0 10px 30px -24px rgba(11,37,64,.5);}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1.2rem;min-height:80px;}
+.brand{display:flex;align-items:center;gap:.85rem;}
+.brand__mark{width:46px;height:46px;flex:0 0 46px;}
+.brand__text{display:flex;flex-direction:column;line-height:1.1;}
+.brand__name{font-family:var(--serif);font-size:1.16rem;font-weight:600;color:var(--deep);}
+.brand__sub{font-size:.6rem;letter-spacing:.28em;text-transform:uppercase;color:var(--muted);}
+html[lang="ar"] .brand__sub{letter-spacing:.05em;font-size:.68rem;}
+.nav{display:flex;align-items:center;gap:.3rem;}
+.nav a{position:relative;padding:.6rem .95rem;font-size:.82rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--deep);transition:color .3s;}
+html[lang="ar"] .nav a{letter-spacing:0;text-transform:none;font-size:.95rem;}
+.nav a::after{content:"";position:absolute;left:.95rem;right:.95rem;bottom:.32rem;height:1px;background:var(--brass);transform:scaleX(0);transform-origin:center;transition:transform .35s cubic-bezier(.2,.7,.3,1);}
+.nav a:hover::after,.nav a.is-active::after{transform:scaleX(1);}
+.nav a.is-active{color:var(--sea);}
+.header-tools{display:flex;align-items:center;gap:.7rem;}
+.lang-switch{display:inline-flex;align-items:center;background:rgba(11,37,64,.06);border:1px solid var(--line);border-radius:999px;padding:3px;}
+.lang-switch button{border:0;background:transparent;cursor:pointer;padding:.34rem .8rem;border-radius:999px;font-size:.75rem;font-weight:700;letter-spacing:.06em;color:var(--muted);transition:.3s;}
+.lang-switch button[aria-pressed="true"]{background:var(--deep);color:#fff;box-shadow:var(--shadow-sm);}
+.burger{display:none;border:1px solid var(--line);background:#fff;border-radius:var(--radius);width:44px;height:44px;align-items:center;justify-content:center;cursor:pointer;color:var(--deep);font-size:1.05rem;}
+@media (max-width:960px){
+  .nav{position:fixed;inset:80px 0 auto 0;flex-direction:column;align-items:stretch;gap:0;background:var(--sand);border-bottom:1px solid var(--line);box-shadow:var(--shadow-md);padding:.5rem 24px 1.4rem;transform:translateY(-140%);opacity:0;pointer-events:none;transition:.4s cubic-bezier(.2,.7,.3,1);}
+  .nav.is-open{transform:translateY(0);opacity:1;pointer-events:auto;}
+  .nav a{padding:.95rem .2rem;border-bottom:1px solid var(--line);}
+  .nav a::after{display:none;}
+  .burger{display:inline-flex;}
+}
+
+.page-hero{position:relative;overflow:hidden;color:#fff;background:radial-gradient(110% 90% at 80% 0%, #1B4E7A 0%, rgba(27,78,122,0) 60%), linear-gradient(160deg,#0B2540 0%, #103457 55%, #16456E 100%);padding:clamp(64px,7vw,104px) 0 clamp(64px,7vw,104px);}
+.page-hero::after{content:"";position:absolute;inset:auto 0 0 0;height:100px;background:linear-gradient(to top, var(--sand), rgba(247,244,238,0));}
+.page-hero .wrap{position:relative;z-index:2;}
+.page-hero h1{font-size:clamp(2.2rem,5vw,3.8rem);color:#fff;margin:1rem 0 1rem;letter-spacing:-.02em;}
+html[lang="ar"] .page-hero h1{font-size:clamp(1.9rem,4.2vw,3rem);line-height:1.35;}
+.page-hero p{color:rgba(233,242,248,.8);max-width:60ch;font-size:1.04rem;}
+.hero-deco{position:absolute;inset:0;z-index:1;pointer-events:none;opacity:.9;}
+
+/* info cards */
+.info-cards{display:grid;grid-template-columns:repeat(2,1fr);gap:26px;}
+@media (max-width:760px){.info-cards{grid-template-columns:1fr;}}
+.info-card{display:flex;gap:1.2rem;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:2rem 1.8rem;box-shadow:var(--shadow-sm);transition:transform .45s cubic-bezier(.2,.7,.3,1), box-shadow .45s, border-color .45s;align-items:flex-start;}
+.info-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-md);border-color:rgba(217,169,78,.5);}
+.info-card__icon{flex:0 0 54px;width:54px;height:54px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(150deg,var(--deep),var(--sea));color:var(--brass-soft);font-size:1.15rem;}
+.info-card h3{font-size:.76rem;font-family:var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--muted);font-weight:700;margin-bottom:.45rem;}
+html[lang="ar"] .info-card h3{letter-spacing:0;text-transform:none;font-size:.86rem;}
+.info-card p{font-size:1.05rem;color:var(--deep);font-family:var(--serif);font-weight:600;line-height:1.35;}
+html[lang="ar"] .info-card p{font-size:1rem;line-height:1.7;font-weight:500;}
+
+/* map */
+.map-shell{background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow-md);overflow:hidden;margin-top:56px;}
+.map-head{display:flex;flex-wrap:wrap;gap:1rem;align-items:center;justify-content:space-between;padding:1.4rem 1.8rem;border-bottom:1px solid var(--line);}
+.map-head h3{font-size:1.3rem;color:var(--deep);}
+.map-head p{font-size:.86rem;color:var(--muted);}
+.map-frame{position:relative;width:100%;aspect-ratio:16/9;min-height:320px;background:#E9F2F8;}
+@media (max-width:640px){.map-frame{aspect-ratio:4/5;min-height:340px;}}
+.map-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block;}
+
+/* form */
+.form-shell{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:clamp(28px,4vw,52px);box-shadow:var(--shadow-md);}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;}
+@media (max-width:680px){.form-grid{grid-template-columns:1fr;}}
+.field{display:flex;flex-direction:column;gap:.45rem;}
+.field--full{grid-column:1/-1;}
+.field label{font-size:.76rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--muted);}
+html[lang="ar"] .field label{letter-spacing:0;text-transform:none;font-size:.88rem;}
+.field input,.field textarea,.field select{
+  font-family:var(--sans);font-size:.98rem;color:var(--ink);
+  padding:.85rem 1rem;border:1px solid rgba(11,37,64,.18);border-radius:var(--radius);
+  background:var(--sand);transition:border-color .3s, box-shadow .3s, background .3s;
+  width:100%;
+}
+.field textarea{resize:vertical;min-height:140px;}
+.field input:focus,.field textarea:focus,.field select:focus{
+  outline:none;border-color:var(--sea);background:#fff;box-shadow:0 0 0 3px rgba(30,107,150,.14);
+}
+.field.is-invalid input,.field.is-invalid textarea,.field.is-invalid select{border-color:#C0392B;background:#FDF3F2;}
+.err{font-size:.78rem;color:#C0392B;min-height:1em;display:none;}
+.field.is-invalid .err{display:block;}
+.form-note{font-size:.82rem;color:var(--muted);margin-top:.4rem;}
+.form-success{
+  display:none;margin-top:1.4rem;padding:1.1rem 1.3rem;border-radius:var(--radius);
+  background:rgba(30,107,150,.08);border:1px solid rgba(30,107,150,.35);
+  color:var(--deep);font-size:.94rem;align-items:flex-start;gap:.8rem;
+}
+.form-success.is-shown{display:flex;}
+.form-success i{color:var(--sea);margin-top:.2rem;}
+
+/* layout two col */
+.two-col{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(30px,5vw,64px);align-items:start;}
+@media (max-width:960px){.two-col{grid-template-columns:1fr;}}
+
+/* footer */
+.site-footer{background:#081A2D;color:rgba(233,242,248,.72);padding:clamp(56px,7vw,88px) 0 28px;}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:48px;}
+.footer-brand{display:flex;align-items:center;gap:.85rem;margin-bottom:1.2rem;}
+.footer-brand .brand__name{color:#fff;}
+.footer-brand .brand__sub{color:rgba(233,242,248,.5);}
+.site-footer p{font-size:.9rem;line-height:1.75;}
+.foot-title{font-family:var(--sans);font-size:.74rem;letter-spacing:.2em;text-transform:uppercase;color:var(--brass);font-weight:700;margin-bottom:1.1rem;}
+html[lang="ar"] .foot-title{letter-spacing:0;text-transform:none;font-size:.86rem;}
+.foot-list{display:grid;gap:.6rem;}
+.foot-list a{font-size:.9rem;transition:color .3s;}
+.foot-list a:hover{color:var(--brass-soft);}
+.foot-contact li{display:flex;gap:.7rem;font-size:.9rem;align-items:flex-start;margin-bottom:.7rem;}
+.foot-contact i{color:var(--brass);margin-top:.32rem;font-size:.8rem;}
+.footer-bottom{margin-top:48px;padding-top:22px;border-top:1px solid rgba(255,255,255,.1);display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem;font-size:.78rem;color:rgba(233,242,248,.45);}
+@media (max-width:820px){.footer-grid{grid-template-columns:1fr;gap:34px;}}
+
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .8s cubic-bezier(.2,.7,.3,1), transform .8s cubic-bezier(.2,.7,.3,1);}
+.reveal.is-visible{opacity:1;transform:none;}
+@media (prefers-reduced-motion:reduce){*{animation-duration:.001ms !important;transition-duration:.001ms !important;}.reveal{opacity:1;transform:none;}}
+</style>
+</head>
+<body>
+
+<header class="site-header" id="siteHeader">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html" aria-label="Hôtel Le Beau Rivage Bleu">
+      <svg class="brand__mark" viewBox="0 0 64 64" aria-hidden="true">
+        <rect width="64" height="64" rx="14" fill="#0B2540"/>
+        <path d="M10 43c6.5-6 12.5-6 19 0s12.5 6 19 0" fill="none" stroke="#1E6B96" stroke-width="2.5" stroke-linecap="round"/>
+        <path d="M13 49c5.5-4.5 10.5-4.5 16 0s10.5 4.5 16 0" fill="none" stroke="#D9A94E" stroke-width="2" stroke-linecap="round" opacity=".85"/>
+        <circle cx="32" cy="23" r="7.5" fill="none" stroke="#E9F2F8" stroke-width="2"/>
+        <path d="M24.5 23a7.5 7.5 0 0 1 15 0" fill="none" stroke="#D9A94E" stroke-width="2" stroke-linecap="round"/>
+        <path d="M32 15.5V12" stroke="#E9F2F8" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+      <span class="brand__text">
+        <span class="brand__name" data-i18n="brandName">Le Beau Rivage Bleu</span>
+        <span class="brand__sub" data-i18n="brandSub">Hôtel · Ain Benian</span>
+      </span>
+    </a>
+    <nav class="nav" id="mainNav" aria-label="Navigation principale">
+      <a href="index.html" data-i18n="navHome">Accueil</a>
+      <a href="about.html" data-i18n="navAbout">À propos</a>
+      <a href="services.html" data-i18n="navServices">Services</a>
+      <a href="contact.html" class="is-active" data-i18n="navContact">Contact</a>
+    </nav>
+    <div class="header-tools">
+      <div class="lang-switch" role="group" aria-label="Langue / Language">
+        <button type="button" id="btnFr" aria-pressed="true">FR</button>
+        <button type="button" id="btnAr" aria-pressed="false">AR</button>
+      </div>
+      <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="mainNav"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <section class="page-hero">
+    <svg class="hero-deco" viewBox="0 0 1440 420" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <g stroke="rgba(233,242,248,.14)" fill="none" stroke-width="1.2">
+        <path d="M-40 320C200 260 380 380 620 320s440-110 700-40 340 90 520 40"/>
+        <path d="M-40 360C200 300 380 420 620 360s440-110 700-40 340 90 520 40"/>
+        <path d="M-40 400C200 340 380 460 620 400s440-110 700-40 340 90 520 40"/>
+      </g>
+      <circle cx="1160" cy="130" r="110" fill="none" stroke="rgba(217,169,78,.28)" stroke-width="1.2"/>
+      <circle cx="1160" cy="130" r="70" fill="rgba(217,169,78,.08)"/>
+    </svg>
+    <div class="wrap">
+      <span class="eyebrow" style="color:var(--brass-soft)"><span data-i18n="pageEyebrow">Contact</span></span>
+      <h1 data-i18n="pageTitle">Écrivez-nous, venez nous voir</h1>
+      <p data-i18n="pageSub">L'Hôtel Le Beau Rivage Bleu vous accueille à Ain Benian. Retrouvez ci-dessous l'adresse, la localisation et un moyen simple de nous contacter.</p>
+    </div>
+  </section>
+
+  <!-- INFO CARDS -->
+  <section class="section">
+    <div class="wrap">
+      <div class="center reveal" style="margin-bottom:48px">
+        <span class="eyebrow" data-i18n="infoEyebrow">Nous joindre</span>
+        <h2 class="h-sec" style="margin:1rem 0 1rem" data-i18n="infoTitle">Coordonnées de l'hôtel</h2>
+        <p class="lead" data-i18n="infoText">Les informations disponibles sont présentées clairement. Les données non fournies ne sont pas affichées.</p>
+      </div>
+
+      <div class="info-cards">
+        <article class="info-card reveal">
+          <div class="info-card__icon"><i class="fa-solid fa-location-dot" aria-hidden="true"></i></div>
+          <div>
+            <h3 data-i18n="addrLbl">Adresse</h3>
+            <p data-i18n="addrVal">QWX2+MH Ain Benian</p>
+          </div>
+        </article>
+
+        <article class="info-card reveal">
+          <div class="info-card__icon"><i class="fa-solid fa-star" aria-hidden="true"></i></div>
+          <div>
+            <h3 data-i18n="ratingLbl">Note attribuée</h3>
+            <p data-i18n="ratingVal">168</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- MAP + CTA -->
+  <section class="section" style="padding-top:0">
+    <div class="wrap">
+      <div class="map-shell reveal">
+        <div class="map-head">
+          <div>
+            <h3 data-i18n="mapTitle">Emplacement sur la carte</h3>
+            <p data-i18n="mapSub">Localisation réelle de l'hôtel à Ain Benian.</p>
+          </div>
+          <a class="btn btn--primary" target="_blank" rel="noopener noreferrer"
+             href="https://www.google.com/maps/dir/?api=1&destination=36.802104,2.913122">
+            <span data-i18n="dirBtn">Itinéraire</span>
+            <i class="fa-solid fa-diamond-turn-right" aria-hidden="true"></i>
+          </a>
+        </div>
+        <div class="map-frame">
+          <iframe
+            src="https://maps.google.com/maps?q=36.802104,2.913122&z=16&output=embed"
+            width="100%" height="100%"
+            loading="lazy" allowfullscreen
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Google Maps - Business Location">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FORM -->
+  <section class="section" style="background:#fff;border-block:1px solid var(--line);">
+    <div class="wrap two-col">
+      <div class="reveal">
+        <span class="eyebrow" data-i18n="formEyebrow">Message</span>
+        <h2 class="h-sec" style="margin:1rem 0 1rem" data-i18n="formTitle">Préparer votre demande</h2>
+        <p class="lead" data-i18n="formText">Remplissez ce formulaire de démonstration pour organiser votre message. Il ne transmet aucune donnée : il valide simplement votre saisie localement.</p>
+        <p class="form-note" data-i18n="formNote">Important : ce formulaire n'envoie, ne stocke et ne transmet aucun message.</p>
+      </div>
+
+      <div class="form-shell reveal">
+        <form id="contactForm" novalidate>
+          <div class="form-grid">
+            <div class="field">
+              <label for="fName" data-i18n="fNameLbl">Nom complet</label>
+              <input type="text" id="fName" name="name" data-i18n-ph="fNamePh" placeholder="Votre nom" required>
+              <span class="err" data-i18n="errName">Veuillez indiquer votre nom.</span>
+            </div>
+
+            <div class="field">
+              <label for="fEmail" data-i18n="fEmailLbl">Adresse e-mail</label>
+              <input type="email" id="fEmail" name="email" data-i18n-ph="fEmailPh" placeholder="vous@exemple.com" required>
+              <span class="err" data-i18n="errEmail">Veuillez saisir une adresse e-mail valide.</span>
+            </div>
+
+            <div class="field field--full">
+              <label for="fSubject" data-i18n="fSubjectLbl">Objet</label>
+              <select id="fSubject" name="subject" required>
+                <option value="" data-i18n="fOpt0">Choisissez un objet</option>
+                <option value="reservation" data-i18n="fOpt1">Demande d'information sur le séjour</option>
+                <option value="services" data-i18n="fOpt2">Question sur les services</option>
+                <option value="direction" data-i18n="fOpt3">Itinéraire et accès</option>
+                <option value="other" data-i18n="fOpt4">Autre demande</option>
+              </select>
+              <span class="err" data-i18n="errSubject">Veuillez choisir un objet.</span>
+            </div>
+
+            <div class="field field--full">
+              <label for="fMessage" data-i18n="fMessageLbl">Message</label>
+              <textarea id="fMessage" name="message" data-i18n-ph="fMessagePh" placeholder="Décrivez votre demande…" required></textarea>
+              <span class="err" data-i18n="errMessage">Votre message doit contenir au moins 10 caractères.</span>
+            </div>
+          </div>
+
+          <div style="margin-top:1.5rem">
+            <button type="submit" class="btn btn--primary"><span data-i18n="submitBtn">Valider le message</span><i class="fa-solid fa-check" aria-hidden="true"></i></button>
+          </div>
+
+          <div class="form-success" id="formSuccess" role="status" aria-live="polite">
+            <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
+            <span data-i18n="successMsg">Merci, votre saisie est valide. Ce formulaire de démonstration n'envoie aucun message.</span>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">
+          <svg class="brand__mark" viewBox="0 0 64 64" aria-hidden="true">
+            <rect width="64" height="64" rx="14" fill="#123456"/>
+            <path d="M10 43c6.5-6 12.5-6 19 0s12.5 6 19 0" fill="none" stroke="#4E93B8" stroke-width="2.5" stroke-linecap="round"/>
+            <path d="M13 49c5.5-4.5 10.5-4.5 16 0s10.5 4.5 16 0" fill="none" stroke="#D9A94E" stroke-width="2" stroke-linecap="round"/>
+            <circle cx="32" cy="23" r="7.5" fill="none" stroke="#E9F2F8" stroke-width="2"/>
+            <path d="M24.5 23a7.5 7.5 0 0 1 15 0" fill="none" stroke="#D9A94E" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+          <span class="brand__text">
+            <span class="brand__name" data-i18n="brandName">Le Beau Rivage Bleu</span>
+            <span class="brand__sub" data-i18n="brandSub">Hôtel · Ain Benian</span>
+          </span>
+        </div>
+        <p data-i18n="footerText">Un hôtel à Ain Benian, pensé autour du confort, de la sérénité et d'une hospitalité attentive.</p>
+      </div>
+      <div>
+        <div class="foot-title" data-i18n="footerNav">Navigation</div>
+        <ul class="foot-list">
+          <li><a href="index.html" data-i18n="navHome">Accueil</a></li>
+          <li><a href="about.html" data-i18n="navAbout">À propos</a></li>
+          <li><a href="services.html" data-i18n="navServices">Services</a></li>
+          <li><a href="contact.html" data-i18n="navContact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="foot-title" data-i18n="footerContact">Coordonnées</div>
+        <ul class="foot-contact">
+          <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span data-i18n="footerAddress">QWX2+MH Ain Benian</span></li>
+          <li><i class="fa-solid fa-star" aria-hidden="true"></i><span data-i18n="footerRating">Note : 168</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 <span data-i18n="brandName">Le Beau Rivage Bleu</span>. <span data-i18n="footerRights">Tous droits réservés.</span></span>
+      <span data-i18n="footerMade">Hôtel à Ain Benian</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var dict = {
+    fr:{
+      brandName:"Le Beau Rivage Bleu", brandSub:"Hôtel · Ain Benian",
+      navHome:"Accueil", navAbout:"À propos", navServices:"Services", navContact:"Contact",
+      pageEyebrow:"Contact", pageTitle:"Écrivez-nous, venez nous voir",
+      pageSub:"L'Hôtel Le Beau Rivage Bleu vous accueille à Ain Benian. Retrouvez ci-dessous l'adresse, la localisation et un moyen simple de nous contacter.",
+      infoEyebrow:"Nous joindre", infoTitle:"Coordonnées de l'hôtel",
+      infoText:"Les informations disponibles sont présentées clairement. Les données non fournies ne sont pas affichées.",
+      addrLbl:"Adresse", addrVal:"QWX2+MH Ain Benian",
+      ratingLbl:"Note attribuée", ratingVal:"168",
+      mapTitle:"Emplacement sur la carte", mapSub:"Localisation réelle de l'hôtel à Ain Benian.",
+      dirBtn:"Itinéraire",
+      formEyebrow:"Message", formTitle:"Préparer votre demande",
+      formText:"Remplissez ce formulaire de démonstration pour organiser votre message. Il ne transmet aucune donnée : il valide simplement votre saisie localement.",
+      formNote:"Important : ce formulaire n'envoie, ne stocke et ne transmet aucun message.",
+      fNameLbl:"Nom complet", fNamePh:"Votre nom",
+      fEmailLbl:"Adresse e-mail", fEmailPh:"vous@exemple.com",
+      fSubjectLbl:"Objet",
+      fOpt0:"Choisissez un objet", fOpt1:"Demande d'information sur le séjour",
+      fOpt2:"Question sur les services", fOpt3:"Itinéraire et accès", fOpt4:"Autre demande",
+      fMessageLbl:"Message", fMessagePh:"Décrivez votre demande…",
+      submitBtn:"Valider le message",
+      errName:"Veuillez indiquer votre nom.",
+      errEmail:"Veuillez saisir une adresse e-mail valide.",
+      errSubject:"Veuillez choisir un objet.",
+      errMessage:"Votre message doit contenir au moins 10 caractères.",
+      successMsg:"Merci, votre saisie est valide. Ce formulaire de démonstration n'envoie aucun message.",
+      footerText:"Un hôtel à Ain Benian, pensé autour du confort, de la sérénité et d'une hospitalité attentive.",
+      footerNav:"Navigation", footerContact:"Coordonnées",
+      footerAddress:"QWX2+MH Ain Benian", footerRating:"Note : 168",
+      footerRights:"Tous droits réservés.", footerMade:"Hôtel à Ain Benian"
+    },
+    ar:{
+      brandName:"لو بو ريفاج بلو", brandSub:"فندق · عين بنيان",
+      navHome:"الرئيسية", navAbout:"من نحن", navServices:"الخدمات", navContact:"اتصل بنا",
+      pageEyebrow:"اتصل بنا", pageTitle:"اكتب إلينا، أو مرّ لزيارتنا",
+      pageSub:"يستقبلك فندق لو بو ريفاج بلو في عين بنيان. تجد أدناه العنوان والموقع وطريقة بسيطة للتواصل معنا.",
+      infoEyebrow:"للاتصال بنا", infoTitle:"معلومات الفندق",
+      infoText:"المعلومات المتاحة معروضة بوضوح. البيانات غير المتوفرة لا تُعرض.",
+      addrLbl:"العنوان", addrVal:"QWX2+MH عين بنيان",
+      ratingLbl:"التقييم الممنوح", ratingVal:"168",
+      mapTitle:"الموقع على الخريطة", mapSub:"الموقع الحقيقي للفندق في عين بنيان.",
+      dirBtn:"الاتجاهات",
+      formEyebrow:"رسالة", formTitle:"تحضير طلبك",
+      formText:"املأ هذا النموذج التوضيحي لتنظيم رسالتك. لا يرسل أي بيانات: يقوم فقط بالتحقق من إدخالك محلياً.",
+      formNote:"ملاحظة مهمة: هذا النموذج لا يرسل ولا يخزّن ولا ينقل أي رسالة.",
+      fNameLbl:"الاسم الكامل", fNamePh:"اسمك",
+      fEmailLbl:"البريد الإلكتروني", fEmailPh:"you@example.com",
+      fSubjectLbl:"الموضوع",
+      fOpt0:"اختر موضوعاً", fOpt1:"استفسار عن الإقامة",
+      fOpt2:"سؤال عن الخدمات", fOpt3:"الوصول والاتجاهات", fOpt4:"طلب آخر",
+      fMessageLbl:"الرسالة", fMessagePh:"اشرح طلبك…",
+      submitBtn:"تأكيد الرسالة",
+      errName:"يرجى إدخال اسمك.",
+      errEmail:"يرجى إدخال بريد إلكتروني صحيح.",
+      errSubject:"يرجى اختيار موضوع.",
+      errMessage:"يجب أن تحتوي الرسالة على 10 أحرف على الأقل.",
+      successMsg:"شكراً، إدخالك صحيح. هذا النموذج توضيحي ولا يرسل أي رسالة.",
+      footerText:"فندق في عين بنيان، مصمّم حول الراحة والسكينة والضيافة الواعية.",
+      footerNav:"التنقّل", footerContact:"معلومات الاتصال",
+      footerAddress:"QWX2+MH عين بنيان", footerRating:"التقييم: 168",
+      footerRights:"جميع الحقوق محفوظة.", footerMade:"فندق في عين بنيان"
+    }
+  };
+
+  function applyLang(lang){
+    var html = document.documentElement;
+    html.setAttribute('lang', lang);
+    html.setAttribute('dir', lang === 'ar' ? 'rtl' : 'ltr');
+    var t = dict[lang];
+    document.querySelectorAll('[data-i18n]').forEach(function(el){
+      var k = el.getAttribute('data-i18n');
+      if (t[k] !== undefined) el.textContent = t[k];
+    });
+    document.querySelectorAll('[data-i18n-ph]').forEach(function(el){
+      var k = el.getAttribute('data-i18n-ph');
+      if (t[k] !== undefined) el.setAttribute('placeholder', t[k]);
+    });
+    document.getElementById('btnFr').setAttribute('aria-pressed', lang === 'fr');
+    document.getElementById('btnAr').setAttribute('aria-pressed', lang === 'ar');
+    try { localStorage.setItem('lbrb_lang', lang); } catch(e){}
+  }
+  document.getElementById('btnFr').addEventListener('click', function(){ applyLang('fr'); });
+  document.getElementById('btnAr').addEventListener('click', function(){ applyLang('ar'); });
+  var saved = null;
+  try { saved = localStorage.getItem('lbrb_lang'); } catch(e){}
+  if (saved === 'ar' || saved === 'fr') applyLang(saved);
+
+  var header = document.getElementById('siteHeader');
+  window.addEventListener('scroll', function(){ header.classList.toggle('is-stuck', window.scrollY > 12); }, {passive:true});
+
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainNav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('is-open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.innerHTML = open ? '<i class="fa-solid fa-xmark"></i>' : '<i class="fa-solid fa-bars"></i>';
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      nav.classList.remove('is-open');
+      burger.setAttribute('aria-expanded','false');
+      burger.innerHTML = '<i class="fa-solid fa-bars"></i>';
+    });
+  });
+
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if (en.isIntersecting){ en.target.classList.add('is-visible'); io.unobserve(en.target); }
+    });
+  }, {threshold:0.12, rootMargin:'0px 0px -40px 0px'});
+  document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+
+  // form validation (local only, no transmission)
+  var form = document.getElementById('contactForm');
+  var success = document.getElementById('formSuccess');
+
+  function setErr(input, bad){
+    var field = input.closest('.field');
+    if (!field) return;
+    field.classList.toggle('is-invalid', bad);
+  }
+
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('fName');
+    var email = document.getElementById('fEmail');
+    var subject = document.getElementById('fSubject');
+    var message = document.getElementById('fMessage');
+
+    var emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email.value.trim());
+    var nameOk = name.value.trim().length >= 2;
+    var subjOk = subject.value !== "";
+    var msgOk = message.value.trim().length >= 10;
+
+    setErr(name, !nameOk);
+    setErr(email, !emailOk);
+    setErr(subject, !subjOk);
+    setErr(message, !msgOk);
+
+    if (nameOk && emailOk && subjOk && msgOk){
+      success.classList.add('is-shown');
+      form.reset();
+      setTimeout(function(){ success.classList.remove('is-shown'); }, 8000);
+    } else {
+      success.classList.remove('is-shown');
+      var firstBad = form.querySelector('.is-invalid input, .is-invalid select, .is-invalid textarea');
+      if (firstBad) firstBad.focus();
+    }
+  });
+
+  ['fName','fEmail','fSubject','fMessage'].forEach(function(id){
+    var el = document.getElementById(id);
+    el.addEventListener('input', function(){ setErr(el, false); });
+    el.addEventListener('change', function(){ setErr(el, false); });
+  });
+})();
+</script>
+</body>
+</html>

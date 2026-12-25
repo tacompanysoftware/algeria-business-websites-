@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>À propos — Sarl Sapra Peugeot, Ain Benian</title>
+<meta name="description" content="Découvrez Sarl Sapra Peugeot, concessionnaire Peugeot à Ain Benian : notre approche, nos valeurs et notre expertise autour de la marque Peugeot.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@300;400;500;600;700&family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<style>
+:root{
+  --ink:#0b1220;
+  --ink-2:#131c2e;
+  --ink-3:#1c2740;
+  --paper:#f6f7fa;
+  --white:#ffffff;
+  --line:rgba(11,18,32,.10);
+  --line-dark:rgba(255,255,255,.14);
+  --muted:#5a6478;
+  --muted-2:#8b94a6;
+  --blue:#0a3ca8;
+  --blue-2:#1657d8;
+  --blue-soft:#e8efff;
+  --gold:#c9a24a;
+  --gold-2:#e3c27a;
+  --shadow-sm:0 2px 10px rgba(11,18,32,.06);
+  --shadow-md:0 14px 40px -18px rgba(11,18,32,.30);
+  --shadow-lg:0 40px 90px -40px rgba(11,18,32,.45);
+  --radius:22px;
+  --radius-sm:14px;
+  --maxw:1200px;
+  --ff-display:'Playfair Display',Georgia,serif;
+  --ff-body:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --ff-ar:'Cairo','Inter',system-ui,sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--ff-body);background:var(--paper);color:var(--ink);line-height:1.65;overflow-x:hidden;letter-spacing:.005em}
+html[lang="ar"] body{font-family:var(--ff-ar);letter-spacing:0}
+h1,h2,h3,h4{font-family:var(--ff-display);font-weight:600;line-height:1.15;margin:0;letter-spacing:-.01em}
+html[lang="ar"] h1,html[lang="ar"] h2,html[lang="ar"] h3,html[lang="ar"] h4{font-family:var(--ff-ar);letter-spacing:0;line-height:1.3}
+p{margin:0}
+a{color:inherit;text-decoration:none}
+img,svg{display:block;max-width:100%}
+button{font-family:inherit}
+::selection{background:var(--blue);color:#fff}
+
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 24px}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:.72rem;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--blue-2)}
+.eyebrow::before{content:"";width:34px;height:1px;background:linear-gradient(90deg,var(--blue-2),transparent)}
+html[lang="ar"] .eyebrow{letter-spacing:0}
+.section-head{max-width:660px;margin-bottom:52px}
+.section-head h2{font-size:clamp(1.9rem,3.6vw,2.9rem);margin:14px 0 16px}
+.section-head p{color:var(--muted);font-size:1.03rem}
+
+/* header */
+.site-header{position:sticky;top:0;z-index:200;background:rgba(255,255,255,.82);backdrop-filter:blur(18px) saturate(160%);-webkit-backdrop-filter:blur(18px) saturate(160%);border-bottom:1px solid var(--line)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:24px;height:78px}
+.brand{display:flex;align-items:center;gap:13px;flex-shrink:0}
+.brand-mark{width:44px;height:44px;flex:0 0 44px}
+.brand-text{display:flex;flex-direction:column;line-height:1.12}
+.brand-name{font-family:var(--ff-display);font-size:1.06rem;font-weight:700;letter-spacing:.01em}
+html[lang="ar"] .brand-name{font-family:var(--ff-ar)}
+.brand-sub{font-size:.63rem;letter-spacing:.22em;text-transform:uppercase;color:var(--muted-2);font-weight:600}
+html[lang="ar"] .brand-sub{letter-spacing:0}
+.nav{display:flex;align-items:center;gap:4px}
+.nav a{position:relative;padding:9px 15px;border-radius:999px;font-size:.925rem;font-weight:500;color:var(--muted);transition:color .25s ease,background .25s ease}
+.nav a:hover{color:var(--ink);background:rgba(10,60,168,.07)}
+.nav a.active{color:var(--blue);background:var(--blue-soft);font-weight:600}
+.header-actions{display:flex;align-items:center;gap:12px}
+.lang-switch{display:inline-flex;align-items:center;background:rgba(11,18,32,.05);border:1px solid var(--line);border-radius:999px;padding:3px;gap:2px}
+.lang-switch button{border:0;background:transparent;cursor:pointer;font-size:.78rem;font-weight:700;letter-spacing:.06em;padding:6px 13px;border-radius:999px;color:var(--muted);transition:all .25s ease}
+.lang-switch button.active{background:var(--ink);color:#fff;box-shadow:var(--shadow-sm)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:13px 26px;border-radius:999px;font-size:.92rem;font-weight:600;border:1px solid transparent;cursor:pointer;transition:all .3s cubic-bezier(.2,.8,.2,1);white-space:nowrap}
+.btn-primary{background:linear-gradient(135deg,var(--blue),var(--blue-2));color:#fff;box-shadow:0 12px 30px -12px rgba(10,60,168,.65)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 20px 40px -14px rgba(10,60,168,.72)}
+.btn-ghost{background:transparent;border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--ink);background:#fff}
+.btn-light{background:#fff;color:var(--ink)}
+.btn-light:hover{transform:translateY(-2px);box-shadow:var(--shadow-md)}
+.btn-outline-light{background:transparent;border-color:rgba(255,255,255,.35);color:#fff}
+.btn-outline-light:hover{background:rgba(255,255,255,.1);border-color:#fff}
+.burger{display:none;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);background:#fff;cursor:pointer;align-items:center;justify-content:center}
+.burger span{display:block;width:18px;height:1.6px;background:var(--ink);position:relative;transition:.3s}
+.burger span::before,.burger span::after{content:"";position:absolute;left:0;width:18px;height:1.6px;background:var(--ink);transition:.3s}
+.burger span::before{top:-6px}
+.burger span::after{top:6px}
+.burger.open span{background:transparent}
+.burger.open span::before{transform:translateY(6px) rotate(45deg)}
+.burger.open span::after{transform:translateY(-6px) rotate(-45deg)}
+.mobile-panel{position:fixed;inset:78px 0 auto 0;z-index:190;background:#fff;border-bottom:1px solid var(--line);transform:translateY(-120%);transition:transform .45s cubic-bezier(.2,.8,.2,1);box-shadow:var(--shadow-md);padding:18px 24px 26px}
+.mobile-panel.open{transform:translateY(0)}
+.mobile-panel a{display:flex;align-items:center;justify-content:space-between;padding:15px 4px;border-bottom:1px solid var(--line);font-weight:600;font-size:1rem;color:var(--ink)}
+.mobile-panel a:last-of-type{border-bottom:0}
+.mobile-panel a i{color:var(--muted-2);font-size:.8rem}
+.mobile-panel .btn{width:100%;margin-top:16px}
+
+/* page hero */
+.page-hero{
+  position:relative;overflow:hidden;color:#fff;padding:88px 0 96px;
+  background:
+    radial-gradient(900px 480px at 88% 0%,rgba(22,87,216,.28),transparent 62%),
+    radial-gradient(700px 420px at 6% 100%,rgba(201,162,74,.18),transparent 64%),
+    linear-gradient(160deg,#0b1220,#111c31 55%,#0a1526);
+}
+.page-hero::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);
+  background-size:64px 64px;
+  mask-image:radial-gradient(circle at 70% 30%,#000 5%,transparent 75%);
+  -webkit-mask-image:radial-gradient(circle at 70% 30%,#000 5%,transparent 75%);
+}
+.page-hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}
+.page-hero .eyebrow{color:var(--gold-2)}
+.page-hero .eyebrow::before{background:linear-gradient(90deg,var(--gold-2),transparent)}
+.page-hero h1{font-size:clamp(2.1rem,4.4vw,3.3rem);margin:20px 0 20px}
+.page-hero p{color:rgba(255,255,255,.72);max-width:540px;font-size:1.04rem}
+.page-hero-visual svg{width:100%;height:auto;filter:drop-shadow(0 30px 60px rgba(0,0,0,.4))}
+
+.pad{padding:104px 0}
+.pad-sm{padding:78px 0}
+.bg-white{background:#fff}
+.bg-dark{background:linear-gradient(160deg,#0b1220,#131c2e);color:#fff}
+.bg-dark h2,.bg-dark h3,.bg-dark h4{color:#fff}
+.bg-dark p{color:rgba(255,255,255,.68)}
+
+.split{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.prose h2{font-size:clamp(1.85rem,3.3vw,2.6rem);margin:16px 0 20px}
+.prose p{color:var(--muted);margin-bottom:16px}
+.prose p strong{color:var(--ink);font-weight:600}
+
+.visual-card{
+  position:relative;border-radius:28px;overflow:hidden;padding:34px;
+  background:linear-gradient(150deg,#eef2fb,#dde6f7 60%,#f7f9fe);
+  border:1px solid rgba(10,60,168,.10);box-shadow:var(--shadow-md);
+}
+.visual-card svg{width:100%;height:auto}
+.visual-card.dark-v{
+  background:linear-gradient(150deg,#101b30,#1a2742 60%,#0b1220);
+  border-color:rgba(255,255,255,.12);
+}
+
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:26px}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:34px 30px;transition:transform .4s cubic-bezier(.2,.8,.2,1),box-shadow .4s ease,border-color .4s ease;position:relative;overflow:hidden}
+.card::before{content:"";position:absolute;inset-inline-start:0;top:0;height:2px;width:0;background:linear-gradient(90deg,var(--blue),var(--gold));transition:width .45s cubic-bezier(.2,.8,.2,1)}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-md);border-color:rgba(10,60,168,.18)}
+.card:hover::before{width:100%}
+.card-icon{width:54px;height:54px;border-radius:15px;display:flex;align-items:center;justify-content:center;background:linear-gradient(140deg,rgba(10,60,168,.10),rgba(10,60,168,.03));color:var(--blue);font-size:1.25rem;margin-bottom:22px;border:1px solid rgba(10,60,168,.12)}
+.card h3{font-size:1.18rem;margin-bottom:11px}
+.card p{color:var(--muted);font-size:.955rem}
+.dark .card{background:rgba(255,255,255,.045);border-color:var(--line-dark)}
+.dark .card h3{color:#fff}
+.dark .card p{color:rgba(255,255,255,.64)}
+.dark .card:hover{background:rgba(255,255,255,.075);border-color:rgba(255,255,255,.24)}
+.dark .card-icon{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.14);color:var(--gold-2)}
+
+/* timeline-ish vertical list */
+.vlist{list-style:none;padding:0;margin:0}
+.vlist li{display:grid;grid-template-columns:56px 1fr;gap:20px;padding:24px 0;border-bottom:1px solid var(--line)}
+.vlist li:last-child{border-bottom:0}
+.vlist .idx{font-family:var(--ff-display);font-size:1.35rem;color:var(--blue);opacity:.5;line-height:1.1}
+.vlist h3{font-size:1.06rem;margin-bottom:6px}
+.vlist p{color:var(--muted);font-size:.94rem}
+
+/* big statement */
+.statement{
+  border-radius:32px;padding:64px 56px;color:#fff;position:relative;overflow:hidden;
+  background:linear-gradient(140deg,#0b1220,#16233d 60%,#0a1526);box-shadow:var(--shadow-lg);
+}
+.statement::after{content:"";position:absolute;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(22,87,216,.35),transparent 66%);inset-inline-end:-150px;top:-170px}
+.statement h2{position:relative;z-index:2;font-size:clamp(1.7rem,3vw,2.4rem);margin-bottom:18px}
+.statement p{position:relative;z-index:2;color:rgba(255,255,255,.7);max-width:620px}
+.statement-actions{position:relative;z-index:2;display:flex;flex-wrap:wrap;gap:14px;margin-top:32px}
+
+.values-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:2px;border-radius:24px;overflow:hidden;border:1px solid var(--line);background:var(--line)}
+.value{background:#fff;padding:38px 34px;transition:background .35s ease}
+.value:hover{background:#fbfcff}
+.value i{color:var(--blue);font-size:1.4rem;margin-bottom:16px;display:block}
+.value h3{font-size:1.12rem;margin-bottom:10px}
+.value p{color:var(--muted);font-size:.94rem}
+
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .8s cubic-bezier(.2,.8,.2,1),transform .8s cubic-bezier(.2,.8,.2,1)}
+.reveal.in{opacity:1;transform:none}
+
+/* footer */
+.site-footer{background:#080e19;color:rgba(255,255,255,.62);padding:70px 0 0;font-size:.93rem}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:44px;padding-bottom:52px}
+.footer-brand .brand-name{color:#fff}
+.footer-brand .brand-sub{color:rgba(255,255,255,.42)}
+.footer-brand p{margin-top:18px;max-width:330px;color:rgba(255,255,255,.55)}
+.footer-col h4{font-family:var(--ff-body);font-size:.76rem;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.42);font-weight:700;margin-bottom:18px}
+html[lang="ar"] .footer-col h4{letter-spacing:0;font-family:var(--ff-ar)}
+.footer-col a,.footer-col li{display:block;padding:7px 0;color:rgba(255,255,255,.7);transition:color .25s}
+.footer-col a:hover{color:#fff}
+.footer-col ul{list-style:none;padding:0;margin:0}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.09);padding:22px 0;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;font-size:.83rem;color:rgba(255,255,255,.42)}
+
+@media (max-width:1024px){
+  .page-hero-inner{grid-template-columns:1fr;gap:44px}
+  .page-hero-visual{order:-1;max-width:520px;margin:0 auto}
+  .split{grid-template-columns:1fr;gap:44px}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .values-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr;gap:36px}
+  .footer-brand{grid-column:1/-1}
+}
+@media (max-width:860px){
+  .nav{display:none}
+  .burger{display:inline-flex}
+  .header-actions .btn{display:none}
+}
+@media (max-width:640px){
+  .wrap{padding:0 18px}
+  .pad{padding:74px 0}
+  .pad-sm{padding:56px 0}
+  .page-hero{padding:60px 0 70px}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .statement{padding:40px 26px;border-radius:24px}
+  .footer-grid{grid-template-columns:1fr}
+  .card{padding:28px 24px}
+  .visual-card{padding:22px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="index.html" class="brand" aria-label="Sarl Sapra Peugeot">
+      <svg class="brand-mark" viewBox="0 0 64 64" role="img" aria-label="Logo Sarl Sapra Peugeot">
+        <defs>
+          <linearGradient id="lgBrand2" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#1657d8"/>
+            <stop offset="100%" stop-color="#0a3ca8"/>
+          </linearGradient>
+        </defs>
+        <rect x="2" y="2" width="60" height="60" rx="17" fill="url(#lgBrand2)"/>
+        <path d="M18.5 43.5h30" stroke="#e3c27a" stroke-width="2.6" stroke-linecap="round"/>
+        <path d="M22 30.5c2.6-6 8.4-10.2 15.2-10.2 5.4 0 10.1 2.4 13.2 6.2" fill="none" stroke="rgba(255,255,255,.55)" stroke-width="2" stroke-linecap="round"/>
+        <circle cx="24.5" cy="39" r="4.6" fill="#fff"/>
+        <circle cx="42.5" cy="39" r="4.6" fill="#fff"/>
+        <circle cx="24.5" cy="39" r="1.9" fill="#0a3ca8"/>
+        <circle cx="42.5" cy="39" r="1.9" fill="#0a3ca8"/>
+      </svg>
+      <span class="brand-text">
+        <span class="brand-name" data-fr="Sarl Sapra Peugeot" data-ar="سارل سابرا بيجو">Sarl Sapra Peugeot</span>
+        <span class="brand-sub" data-fr="Ain Benian" data-ar="عين البنيان">Ain Benian</span>
+      </span>
+    </a>
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="index.html" data-fr="Accueil" data-ar="الرئيسية">Accueil</a>
+      <a href="about.html" class="active" data-fr="À propos" data-ar="من نحن">À propos</a>
+      <a href="services.html" data-fr="Services" data-ar="الخدمات">Services</a>
+      <a href="contact.html" data-fr="Contact" data-ar="اتصل بنا">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <div class="lang-switch" role="group" aria-label="Language switcher">
+        <button type="button" id="btn-fr" class="active" onclick="setLang('fr')" lang="fr">FR</button>
+        <button type="button" id="btn-ar" onclick="setLang('ar')" lang="ar">AR</button>
+      </div>
+      <a href="tel:0561284427" class="btn btn-primary"><i class="fa-solid fa-phone"></i><span>0561 28 44 27</span></a>
+      <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="mobilePanel"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-panel" id="mobilePanel">
+  <a href="index.html"><span data-fr="Accueil" data-ar="الرئيسية">Accueil</span><i class="fa-solid fa-chevron-right"></i></a>
+  <a href="about.html"><span data-fr="À propos" data-ar="من نحن">À propos</span><i class="fa-solid fa-chevron-right"></i></a>
+  <a href="services.html"><span data-fr="Services" data-ar="الخدمات">Services</span><i class="fa-solid fa-chevron-right"></i></a>
+  <a href="contact.html"><span data-fr="Contact" data-ar="اتصل بنا">Contact</span><i class="fa-solid fa-chevron-right"></i></a>
+  <a href="tel:0561284427" class="btn btn-primary"><i class="fa-solid fa-phone"></i><span data-fr="Appeler maintenant" data-ar="اتصل الآن">Appeler maintenant</span></a>
+</div>
+
+<main>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <div class="wrap page-hero-inner">
+    <div>
+      <span class="eyebrow" data-fr="À propos" data-ar="من نحن">À propos</span>
+      <h1 data-fr="Sarl Sapra Peugeot, un point de vente dédié à la marque Peugeot à Ain Benian." data-ar="سارل سابرا بيجو، نقطة بيع مخصصة لعلامة بيجو في عين البنيان.">Sarl Sapra Peugeot, un point de vente dédié à la marque Peugeot à Ain Benian.</h1>
+      <p data-fr="Nous vous accueillons au 14 Rue Lounis Ahmed, avec une approche simple : comprendre votre besoin, expliquer clairement, et vous accompagner dans le temps." data-ar="نستقبلكم في 14 شارع لونيس أحمد، بمقاربة بسيطة: فهم حاجتكم، الشرح بوضوح، ومواكبتكم على المدى الطويل.">Nous vous accueillons au 14 Rue Lounis Ahmed, avec une approche simple : comprendre votre besoin, expliquer clairement, et vous accompagner dans le temps.</p>
+    </div>
+    <div class="page-hero-visual">
+      <svg viewBox="0 0 520 400" role="img" aria-label="Illustration abstraite : lion géométrique et anneaux concentriques">
+        <defs>
+          <linearGradient id="hlG1" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#e3c27a"/>
+            <stop offset="100%" stop-color="#c9a24a"/>
+          </linearGradient>
+          <linearGradient id="hlG2" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#1657d8"/>
+            <stop offset="100%" stop-color="#0a3ca8"/>
+          </linearGradient>
+          <radialGradient id="hlHalo" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#1657d8" stop-opacity=".55"/>
+            <stop offset="100%" stop-color="#1657d8" stop-opacity="0"/>
+          </radialGradient>
+        </defs>
+        <circle cx="260" cy="200" r="185" fill="url(#hlHalo)"/>
+        <g fill="none" stroke="rgba(255,255,255,.15)" stroke-width="1">
+          <circle cx="260" cy="200" r="150"/>
+          <circle cx="260" cy="200" r="112"/>
+          <circle cx="260" cy="200" r="74"/>
+        </g>
+        <g transform="translate(260,200)">
+          <circle r="60" fill="none" stroke="url(#hlG1)" stroke-width="8" stroke-dasharray="120 60" transform="rotate(-30)"/>
+          <circle r="34" fill="url(#hlG2)" opacity=".9"/>
+          <path d="M-18 -8 L18 -8 L12 12 L-12 12 Z" fill="#fff" opacity=".9"/>
+          <circle cx="0" cy="0" r="9" fill="#0a3ca8"/>
+        </g>
+        <g stroke="url(#hlG1)" stroke-width="2" stroke-linecap="round" opacity=".85">
+          <path d="M70 340 L200 300"/>
+          <path d="M450 340 L320 300"/>
+        </g>
+        <text x="260" y="374" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="rgba(255,255,255,.4)" letter-spacing="3">AIN BENIAN · ALGÉRIE</text>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- INTRO -->
+<section class="pad bg-white">
+  <div class="wrap split">
+    <div class="prose reveal">
+      <span class="eyebrow" data-fr="Notre identité" data-ar="هويتنا">Notre identité</span>
+      <h2 data-fr="Une entreprise locale, tournée vers le service." data-ar="شركة محلية، متوجهة نحو الخدمة.">Une entreprise locale, tournée vers le service.</h2>
+      <p data-fr="<strong>Sarl Sapra Peugeot</strong> est implantée à Ain Benian, au 14 Rue Lounis Ahmed. Nous exerçons une activité de concessionnaire Peugeot : accueil des clients intéressés par la marque, présentation de la gamme et accompagnement sur les besoins liés au véhicule." data-ar="<strong>سارل سابرا بيجو</strong> متواجدة في عين البنيان، في 14 شارع لونيس أحمد. نمارس نشاط وكيل علامة بيجو: استقبال العملاء المهتمين بالعلامة، عرض التشكيلة، ومواكبة الاحتياجات المرتبطة بالسيارة."><strong>Sarl Sapra Peugeot</strong> est implantée à Ain Benian, au 14 Rue Lounis Ahmed. Nous exerçons une activité de concessionnaire Peugeot : accueil des clients intéressés par la marque, présentation de la gamme et accompagnement sur les besoins liés au véhicule.</p>
+      <p data-fr="Notre ambition n'est pas de promettre davantage que ce que nous pouvons tenir. Nous préférons un échange sincère, une information vérifiée et une orientation juste, même quand la réponse demande un peu plus de temps." data-ar="طموحنا ليس أن نَعِد بأكثر مما نستطيع الوفاء به. نفضّل حواراً صادقاً، ومعلومة موثّقة، وتوجيهاً صحيحاً، حتى عندما يحتاج الجواب إلى وقت أطول قليلاً.">Notre ambition n'est pas de promettre davantage que ce que nous pouvons tenir. Nous préférons un échange sincère, une information vérifiée et une orientation juste, même quand la réponse demande un peu plus de temps.</p>
+      <p data-fr="Vous pouvez nous joindre directement par téléphone au <strong>0561 28 44 27</strong> pour toute question pratique : disponibilité, entretien ou pièces." data-ar="يمكنكم الاتصال بنا مباشرة على الهاتف <strong>0561 28 44 27</strong> لأي سؤال عملي: التوفر، الصيانة أو قطع الغيار.">Vous pouvez nous joindre directement par téléphone au <strong>0561 28 44 27</strong> pour toute question pratique : disponibilité, entretien ou pièces.</p>
+      <div style="margin-top:30px;display:flex;flex-wrap:wrap;gap:14px">
+        <a href="services.html" class="btn btn-primary"><span data-fr="Voir nos services" data-ar="انظر خدماتنا">Voir nos services</span><i class="fa-solid fa-arrow-right"></i></a>
+        <a href="contact.html" class="btn btn-ghost"><i class="fa-solid fa-location-dot"></i><span data-fr="Nous trouver" data-ar="موقعنا">Nous trouver</span></a>
+      </div>
+    </div>
+
+    <div class="visual-card reveal">
+      <svg viewBox="0 0 520 420" role="img" aria-label="Illustration abstraite : fiche d'atelier et pièces mécaniques schématisées">
+        <defs>
+          <linearGradient id="abG1" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#1657d8"/>
+            <stop offset="100%" stop-color="#0a3ca8"/>
+          </linearGradient>
+          <linearGradient id="abG2" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#e3c27a"/>
+            <stop offset="100%" stop-color="#c9a24a"/>
+          </linearGradient>
+        </defs>
+        <rect x="20" y="20" width="480" height="380" rx="26" fill="#fff" opacity=".8"/>
+        <g transform="translate(58,58)">
+          <rect x="0" y="0" width="230" height="150" rx="18" fill="rgba(10,60,168,.08)" stroke="rgba(10,60,168,.18)"/>
+          <rect x="22" y="26" width="110" height="12" rx="6" fill="rgba(11,18,32,.28)"/>
+          <rect x="22" y="52" width="164" height="10" rx="5" fill="rgba(11,18,32,.14)"/>
+          <rect x="22" y="76" width="140" height="10" rx="5" fill="rgba(11,18,32,.10)"/>
+          <rect x="22" y="100" width="88" height="10" rx="5" fill="rgba(11,18,32,.08)"/>
+          <circle cx="196" cy="118" r="17" fill="url(#abG1)"/>
+        </g>
+        <g transform="translate(310,66)">
+          <circle cx="66" cy="66" r="64" fill="none" stroke="rgba(10,60,168,.18)" stroke-width="14"/>
+          <circle cx="66" cy="66" r="64" fill="none" stroke="url(#abG1)" stroke-width="3.5" stroke-dasharray="18 12"/>
+          <circle cx="66" cy="66" r="28" fill="url(#abG1)" opacity=".85"/>
+          <circle cx="66" cy="66" r="10" fill="#fff"/>
+        </g>
+        <g transform="translate(58,252)">
+          <rect x="0" y="0" width="404" height="106" rx="18" fill="rgba(201,162,74,.12)" stroke="rgba(201,162,74,.35)"/>
+          <rect x="26" y="28" width="150" height="12" rx="6" fill="rgba(11,18,32,.24)"/>
+          <rect x="26" y="56" width="240" height="12" rx="6" fill="rgba(11,18,32,.12)"/>
+          <rect x="300" y="26" width="78" height="52" rx="16" fill="url(#abG2)"/>
+          <path d="M320 52 l10 11 l20 -22" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- VALUES -->
+<section class="pad">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow" data-fr="Nos valeurs" data-ar="قيمنا">Nos valeurs</span>
+      <h2 data-fr="Quatre principes qui structurent notre travail." data-ar="أربعة مبادئ تنظّم عملنا.">Quatre principes qui structurent notre travail.</h2>
+      <p data-fr="Ils ne sont pas des slogans : ils décrivent concrètement la manière dont nous répondons à vos questions et traitons votre véhicule." data-ar="ليست شعارات: هي تصف عملياً كيف نجيب على أسئلتكم وكيف نتعامل مع سيارتكم.">Ils ne sont pas des slogans : ils décrivent concrètement la manière dont nous répondons à vos questions et traitons votre véhicule.</p>
+    </div>
+
+    <div class="values-grid reveal">
+      <div class="value">
+        <i class="fa-solid fa-comments"></i>
+        <h3 data-fr="Transparence" data-ar="الشفافية">Transparence</h3>
+        <p data-fr="Nous vous indiquons ce que nous savons, ce que nous devons vérifier, et ce que nous ne pouvons pas garantir. La clarté évite les malentendus." data-ar="نوضّح لكم ما نعرفه، وما يجب التحقق منه، وما لا نستطيع ضمانه. الوضوح يمنع سوء الفهم.">Nous vous indiquons ce que nous savons, ce que nous devons vérifier, et ce que nous ne pouvons pas garantir. La clarté évite les malentendus.</p>
+      </div>
+      <div class="value">
+        <i class="fa-solid fa-ear-listen"></i>
+        <h3 data-fr="Écoute" data-ar="الإنصات">Écoute</h3>
+        <p data-fr="Avant toute recommandation, nous cherchons à comprendre votre usage réel et vos priorités : confort, budget, fréquence d'utilisation." data-ar="قبل أي توصية، نسعى إلى فهم استخدامكم الفعلي وأولوياتكم: الراحة، الميزانية، وتيرة الاستعمال.">Avant toute recommandation, nous cherchons à comprendre votre usage réel et vos priorités : confort, budget, fréquence d'utilisation.</p>
+      </div>
+      <div class="value">
+        <i class="fa-solid fa-screwdriver-wrench"></i>
+        <h3 data-fr="Rigueur technique" data-ar="الدقة التقنية">Rigueur technique</h3>
+        <p data-fr="Les interventions sont pensées pour respecter les spécifications de la marque et préserver durablement la mécanique de votre Peugeot." data-ar="تُفكّر التدخلات لتحترم مواصفات العلامة وتحافظ على الميكانيك الخاص بسيارة بيجو الخاصة بكم على المدى الطويل.">Les interventions sont pensées pour respecter les spécifications de la marque et préserver durablement la mécanique de votre Peugeot.</p>
+      </div>
+      <div class="value">
+        <i class="fa-solid fa-handshake"></i>
+        <h3 data-fr="Engagement local" data-ar="التزام محلي">Engagement local</h3>
+        <p data-fr="Basés à Ain Benian, nous restons facilement joignables et proches de nos clients, pour un suivi simple et humain." data-ar="متمركزون في عين البنيان، نبقى متاحين بسهولة وقريبين من عملائنا، لمتابعة بسيطة وإنسانية.">Basés à Ain Benian, nous restons facilement joignables et proches de nos clients, pour un suivi simple et humain.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- APPROACH / EXPERTISE -->
+<section class="pad bg-white">
+  <div class="wrap split">
+    <div class="visual-card dark-v reveal">
+      <svg viewBox="0 0 520 420" role="img" aria-label="Illustration abstraite : parcours client en quatre étapes">
+        <defs>
+          <linearGradient id="apG1" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#1657d8"/>
+            <stop offset="100%" stop-color="#0a3ca8"/>
+          </linearGradient>
+          <linearGradient id="apG2" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#e3c27a"/>
+            <stop offset="100%" stop-color="#c9a24a"/>
+          </linearGradient>
+        </defs>
+        <path d="M70 330 C160 300 160 200 250 190 C340 180 340 100 450 90" fill="none" stroke="rgba(255,255,255,.22)" stroke-width="3" stroke-dasharray="10 10"/>
+        <g>
+          <circle cx="70" cy="330" r="16" fill="url(#apG1)"/>
+          <circle cx="70" cy="330" r="7" fill="#fff"/>
+          <circle cx="250" cy="190" r="16" fill="url(#apG2)"/>
+          <circle cx="250" cy="190" r="7" fill="#0b1220"/>
+          <circle cx="450" cy="90" r="16" fill="url(#apG1)"/>
+          <circle cx="450" cy="90" r="7" fill="#fff"/>
+        </g>
+        <g transform="translate(96,240)">
+          <rect x="0" y="0" width="150" height="14" rx="7" fill="rgba(255,255,255,.18)"/>
+          <rect x="0" y="26" width="110" height="10" rx="5" fill="rgba(255,255,255,.10)"/>
+        </g>
+        <g transform="translate(276,110)">
+          <rect x="0" y="0" width="160" height="14" rx="7" fill="rgba(255,255,255,.18)"/>
+          <rect x="0" y="26" width="120" height="10" rx="5" fill="rgba(255,255,255,.10)"/>
+        </g>
+        <g transform="translate(58,358)">
+          <rect x="0" y="0" width="404" height="2" rx="1" fill="rgba(255,255,255,.14)"/>
+        </g>
+        <text x="260" y="400" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="rgba(255,255,255,.38)" letter-spacing="3">PARCOURS CLIENT</text>
+      </svg>
+    </div>
+
+    <div class="reveal">
+      <span class="eyebrow" data-fr="Notre approche" data-ar="مقاربتنا">Notre approche</span>
+      <h2 style="font-size:clamp(1.85rem,3.3vw,2.5rem);margin:16px 0 18px" data-fr="Un accompagnement en étapes claires." data-ar="مواكبة على مراحل واضحة.">Un accompagnement en étapes claires.</h2>
+      <ul class="vlist">
+        <li>
+          <div class="idx">01</div>
+          <div>
+            <h3 data-fr="Comprendre votre besoin" data-ar="فهم حاجتكم">Comprendre votre besoin</h3>
+            <p data-fr="Usage quotidien, longs trajets, budget, préférences de finition : nous posons les bonnes questions avant de proposer." data-ar="استخدام يومي، أسفار طويلة، ميزانية، تفضيلات التشطيب: نطرح الأسئلة الصحيحة قبل أن نقترح.">Usage quotidien, longs trajets, budget, préférences de finition : nous posons les bonnes questions avant de proposer.</p>
+          </div>
+        </li>
+        <li>
+          <div class="idx">02</div>
+          <div>
+            <h3 data-fr="Présenter les options" data-ar="عرض الخيارات">Présenter les options</h3>
+            <p data-fr="Nous vous présentons les possibilités adaptées à votre situation, avec leurs avantages et leurs limites." data-ar="نعرض لكم الاحتمالات المناسبة لوضعكم، مع مزاياها وحدودها.">Nous vous présentons les possibilités adaptées à votre situation, avec leurs avantages et leurs limites.</p>
+          </div>
+        </li>
+        <li>
+          <div class="idx">03</div>
+          <div>
+            <h3 data-fr="Assurer le suivi" data-ar="ضمان المتابعة">Assurer le suivi</h3>
+            <p data-fr="Entretien, pièces, questions techniques : nous restons votre point de contact après la remise du véhicule." data-ar="الصيانة، قطع الغيار، الأسئلة التقنية: نبقى نقطة التواصل الخاصة بكم بعد تسليم السيارة.">Entretien, pièces, questions techniques : nous restons votre point de contact après la remise du véhicule.</p>
+          </div>
+        </li>
+        <li>
+          <div class="idx">04</div>
+          <div>
+            <h3 data-fr="Rester disponible" data-ar="البقاء متوفرين">Rester disponible</h3>
+            <p data-fr="Un simple appel au 0561 28 44 27 suffit pour poser une question ou prendre une orientation." data-ar="مكالمة بسيطة على 0561 28 44 27 تكفي لطرح سؤال أو الحصول على توجيه.">Un simple appel au 0561 28 44 27 suffit pour poser une question ou prendre une orientation.</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERTISE CARDS -->
+<section class="pad">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow" data-fr="Expertise" data-ar="الخبرة">Expertise</span>
+      <h2 data-fr="Trois domaines où nous sommes attendus." data-ar="ثلاثة مجالات يُنتظر منا فيها الإتقان.">Trois domaines où nous sommes attendus.</h2>
+      <p data-fr="Dans chacun, notre rôle est de vous donner une information fiable et un accompagnement concret." data-ar="في كل واحد منها، دورنا أن نمنحكم معلومة موثوقة ومواكبة عملية.">Dans chacun, notre rôle est de vous donner une information fiable et un accompagnement concret.</p>
+    </div>
+    <div class="grid-3">
+      <article class="card reveal">
+        <div class="card-icon"><i class="fa-solid fa-magnifying-glass-chart"></i></div>
+        <h3 data-fr="Conseil au choix" data-ar="المشورة في الاختيار">Conseil au choix</h3>
+        <p data-fr="Analyse de vos besoins, comparaison des solutions et lecture honnête des compromis à faire." data-ar="تحليل حاجاتكم، مقارنة الحلول، وقراءة صادقة للتنازلات الواجب القيام بها.">Analyse de vos besoins, comparaison des solutions et lecture honnête des compromis à faire.</p>
+      </article>
+      <article class="card reveal">
+        <div class="card-icon"><i class="fa-solid fa-gauge-high"></i></div>
+        <h3 data-fr="Suivi du véhicule" data-ar="متابعة السيارة">Suivi du véhicule</h3>
+        <p data-fr="Entretien planifié, contrôle des points d'usure et conseils pour prolonger la fiabilité du véhicule." data-ar="صيانة مبرمجة، مراقبة نقاط التآكل، ونصائح لإطالة عمر السيارة وموثوقيتها.">Entretien planifié, contrôle des points d'usure et conseils pour prolonger la fiabilité du véhicule.</p>
+      </article>
+      <article class="card reveal">
+        <div class="card-icon"><i class="fa-solid fa-cubes"></i></div>
+        <h3 data-fr="Identification des pièces" data-ar="تحديد القطع">Identification des pièces</h3>
+        <p data-fr="Vérification des références selon le modèle et l'année, pour éviter les erreurs de commande coûteuses." data-ar="التحقق من المراجع حسب الطراز والسنة، لتجنب أخطاء الطلب المكلّفة.">Vérification des références selon le modèle et l'année, pour éviter les erreurs de commande coûteuses.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- STATEMENT CTA -->
+<section class="pad-sm">
+  <div class="wrap">
+    <div class="statement reveal">
+      <h2 data-fr="Venir nous voir, c'est d'abord une conversation." data-ar="المجيء إلينا هو أولاً حوار.">Venir nous voir, c'est d'abord une conversation.</h2>
+      <p data-fr="Présentez-vous au 14 Rue Lounis Ahmed à Ain Benian, ou appelez-nous au 0561 28 44 27. Nous vous répondrons avec franchise et précision." data-ar="تفضّلوا بزيارتنا في 14 شارع لونيس أحمد بعين البنيان، أو اتصلوا بنا على 0561 28 44 27. سنجيبكم بصراحة ودقة.">Présentez-vous au 14 Rue Lounis Ahmed à Ain Benian, ou appelez-nous au 0561 28 44 27. Nous vous répondrons avec franchise et précision.</p>
+      <div class="statement-actions">
+        <a href="tel:0561284427" class="btn btn-light"><i class="fa-solid fa-phone"></i><span>0561 28 44 27</span></a>
+        <a href="contact.html" class="btn btn-outline-light"><span data-fr="Page contact" data-ar="صفحة الاتصال">Page contact</span><i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="brand">
+          <svg class="brand-mark" viewBox="0 0 64 64" role="img" aria-label="Logo Sarl Sapra Peugeot">
+            <rect x="2" y="2" width="60" height="60" rx="17" fill="#1657d8"/>
+            <path d="M18.5 43.5h30" stroke="#e3c27a" stroke-width="2.6" stroke-linecap="round"/>
+            <path d="M22 30.5c2.6-6 8.4-10.2 15.2-10.2 5.4 0 10.1 2.4 13.2 6.2" fill="none" stroke="rgba(255,255,255,.55)" stroke-width="2" stroke-linecap="round"/>
+            <circle cx="24.5" cy="39" r="4.6" fill="#fff"/>
+            <circle cx="42.5" cy="39" r="4.6" fill="#fff"/>
+            <circle cx="24.5" cy="39" r="1.9" fill="#0a3ca8"/>
+            <circle cx="42.5" cy="39" r="1.9" fill="#0a3ca8"/>
+          </svg>
+          <span class="brand-text">
+            <span class="brand-name" data-fr="Sarl Sapra Peugeot" data-ar="سارل سابرا بيجو">Sarl Sapra Peugeot</span>
+            <span class="brand-sub" data-fr="Ain Benian" data-ar="عين البنيان">Ain Benian</span>
+          </span>
+        </div>
+        <p data-fr="Concessionnaire Peugeot à Ain Benian. Véhicules, entretien, pièces et conseils — avec l'exigence du travail bien fait." data-ar="وكيل بيجو في عين البنيان. سيارات، صيانة، قطع غيار ونصائح — بتفانٍ للعمل المُتقَن.">Concessionnaire Peugeot à Ain Benian. Véhicules, entretien, pièces et conseils — avec l'exigence du travail bien fait.</p>
+      </div>
+      <div class="footer-col">
+        <h4 data-fr="Navigation" data-ar="تنقّل">Navigation</h4>
+        <ul>
+          <li><a href="index.html" data-fr="Accueil" data-ar="الرئيسية">Accueil</a></li>
+          <li><a href="about.html" data-fr="À propos" data-ar="من نحن">À propos</a></li>
+          <li><a href="services.html" data-fr="Services" data-ar="الخدمات">Services</a></li>
+          <li><a href="contact.html" data-fr="Contact" data-ar="اتصل بنا">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4 data-fr="Contact" data-ar="الاتصال">Contact</h4>
+        <ul>
+          <li><a href="tel:0561284427"><i class="fa-solid fa-phone" style="margin-inline-end:8px;opacity:.6"></i>0561 28 44 27</a></li>
+          <li><span data-fr="14 Rue Lounis Ahmed, Ain Benian 16018" data-ar="14 شارع لونيس أحمد، عين البنيان 16018">14 Rue Lounis Ahmed, Ain Benian 16018</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Sarl Sapra Peugeot</span>
+      <span data-fr="Concessionnaire Peugeot · Ain Benian, Algérie" data-ar="وكيل بيجو · عين البنيان، الجزائر">Concessionnaire Peugeot · Ain Benian, Algérie</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+function setLang(lang){
+  const isAr = lang === 'ar';
+  document.documentElement.lang = isAr ? 'ar' : 'fr';
+  document.documentElement.dir = isAr ? 'rtl' : 'ltr';
+  document.querySelectorAll('[data-fr], [data-ar]').forEach(el => {
+    const val = el.getAttribute(isAr ? 'data-ar' : 'data-fr');
+    if(val !== null) el.innerHTML = val;
+  });
+  const bf = document.getElementById('btn-fr');
+  const ba = document.getElementById('btn-ar');
+  if(bf && ba){ bf.classList.toggle('active', !isAr); ba.classList.toggle('active', isAr); }
+  try { localStorage.setItem('sapra_lang', lang); } catch(e){}
+}
+const burger = document.getElementById('burger');
+const panel = document.getElementById('mobilePanel');
+if(burger && panel){
+  burger.addEventListener('click', () => {
+    const open = panel.classList.toggle('open');
+    burger.classList.toggle('open', open);
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  panel.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+    panel.classList.remove('open'); burger.classList.remove('open'); burger.setAttribute('aria-expanded','false');
+  }));
+  window.addEventListener('resize', () => {
+    if(window.innerWidth > 860){ panel.classList.remove('open'); burger.classList.remove('open'); burger.setAttribute('aria-expanded','false'); }
+  });
+}
+const io = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if(entry.isIntersecting){ entry.target.classList.add('in'); io.unobserve(entry.target); }
+  });
+}, {threshold:.12, rootMargin:'0px 0px -40px 0px'});
+document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+(function(){
+  let saved = 'fr';
+  try { saved = localStorage.getItem('sapra_lang') || 'fr'; } catch(e){}
+  if(saved === 'ar') setLang('ar');
+})();
+</script>
+</body>
+</html>

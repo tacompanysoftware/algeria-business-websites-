@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Services — Waffle Spot · Café et gaufres à Ain Benian</title>
+<meta name="description" content="Les services de Waffle Spot à Ain Benian : gaufres préparées sur place, café et boissons, service attentionné en salle.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Jost:wght@300;400;500;600&family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<style>
+:root{
+  --cream:#FFF9F2; --cream-2:#FDF2E4; --card:#FFFFFF;
+  --ink:#2B1B12; --ink-soft:#6B5346; --line:#F0E1CF;
+  --caramel:#C97A2B; --caramel-dark:#A95F18; --caramel-light:#F3D9B8;
+  --berry:#B23A55; --olive:#3F5B45;
+  --shadow-sm:0 2px 10px rgba(43,27,18,.05);
+  --shadow-md:0 12px 34px rgba(43,27,18,.09);
+  --radius:22px; --maxw:1200px;
+  --ff-display:'Playfair Display',Georgia,serif;
+  --ff-body:'Jost','Helvetica Neue',Arial,sans-serif;
+}
+html[lang="ar"]{--ff-display:'Cairo','Segoe UI',sans-serif;--ff-body:'Cairo','Segoe UI',sans-serif}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--ff-body);font-size:17px;line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+h1,h2,h3,h4{font-family:var(--ff-display);font-weight:600;line-height:1.18;margin:0 0 .55em;letter-spacing:-.4px}
+h1{font-size:clamp(2.1rem,5vw,3.5rem)}
+h2{font-size:clamp(1.8rem,3.5vw,2.6rem)}
+h3{font-size:clamp(1.15rem,1.9vw,1.4rem)}
+p{margin:0 0 1.1em}
+a{color:inherit;text-decoration:none}
+svg{max-width:100%;display:block}
+ul{margin:0;padding:0;list-style:none}
+.container{width:100%;max-width:var(--maxw);margin-inline:auto;padding-inline:24px}
+.eyebrow{font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;color:var(--caramel-dark);font-weight:600;margin-bottom:1rem;display:inline-flex;align-items:center;gap:.6rem}
+html[lang="ar"] .eyebrow{letter-spacing:0}
+.eyebrow::before{content:"";width:28px;height:1px;background:var(--caramel);display:inline-block}
+html[dir="rtl"] .eyebrow::before{display:none}
+html[dir="rtl"] .eyebrow::after{content:"";width:28px;height:1px;background:var(--caramel);display:inline-block}
+.section{padding:clamp(64px,8vw,110px) 0}
+.section-head{max-width:700px;margin-bottom:clamp(34px,5vw,56px)}
+.section-head p{color:var(--ink-soft);font-size:1.05rem}
+.center{text-align:center;margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;padding:15px 30px;border-radius:999px;font-weight:500;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:transform .25s,box-shadow .25s,background .25s,color .25s;font-family:var(--ff-body)}
+.btn-primary{background:var(--ink);color:var(--cream)}
+.btn-primary:hover{background:var(--caramel-dark);transform:translateY(-2px);box-shadow:0 14px 30px rgba(169,95,24,.28)}
+.btn-ghost{background:transparent;border-color:rgba(43,27,18,.22);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--caramel);color:var(--caramel-dark);transform:translateY(-2px)}
+.btn-light{background:var(--cream);color:var(--ink)}
+.btn-light:hover{background:#fff;transform:translateY(-2px);box-shadow:var(--shadow-md)}
+:focus-visible{outline:3px solid var(--caramel);outline-offset:3px;border-radius:6px}
+
+/* Header */
+.header{position:sticky;top:0;z-index:80;background:rgba(255,249,242,.86);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1.5rem;height:82px}
+.brand{display:flex;align-items:center;gap:.7rem}
+.brand svg{width:42px;height:42px;flex:none}
+.brand-txt{display:flex;flex-direction:column;line-height:1.05}
+.brand-txt b{font-family:var(--ff-display);font-size:1.28rem;font-weight:700}
+.brand-txt span{font-size:.62rem;letter-spacing:.24em;text-transform:uppercase;color:var(--caramel-dark);font-weight:500}
+html[lang="ar"] .brand-txt span{letter-spacing:0;font-size:.72rem}
+.nav-links{display:flex;align-items:center;gap:.35rem}
+.nav-links a{padding:9px 16px;border-radius:999px;font-size:.94rem;color:var(--ink-soft);transition:.2s}
+.nav-links a:hover{color:var(--ink);background:var(--cream-2)}
+.nav-links a.active{color:var(--ink);background:var(--cream-2);font-weight:500}
+.nav-right{display:flex;align-items:center;gap:.7rem}
+.lang{display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);border-radius:999px;padding:5px;background:var(--card)}
+.lang button{border:0;background:transparent;padding:6px 13px;border-radius:999px;cursor:pointer;font-family:var(--ff-body);font-size:.82rem;font-weight:500;color:var(--ink-soft);transition:.2s}
+.lang button.active{background:var(--ink);color:var(--cream)}
+.nav-cta{padding:11px 22px;font-size:.88rem}
+.burger{display:none;border:1px solid var(--line);background:var(--card);border-radius:12px;width:44px;height:44px;align-items:center;justify-content:center;cursor:pointer;color:var(--ink)}
+@media(max-width:960px){
+  .nav-links{position:absolute;top:82px;inset-inline:0;flex-direction:column;align-items:stretch;background:var(--cream);border-bottom:1px solid var(--line);padding:14px 24px 22px;display:none;box-shadow:var(--shadow-md)}
+  .nav-links.open{display:flex}
+  .nav-links a{padding:13px 14px;font-size:1rem}
+  .burger{display:inline-flex}
+  .nav-cta{display:none}
+}
+
+/* Hero */
+.page-hero{position:relative;overflow:hidden;background:radial-gradient(120% 100% at 80% 0%, #FFF3E2 0%, var(--cream) 60%);padding:clamp(56px,7vw,92px) 0 clamp(56px,7vw,86px)}
+.page-hero .container{position:relative;z-index:2;display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(30px,5vw,60px);align-items:center}
+@media(max-width:900px){.page-hero .container{grid-template-columns:1fr}}
+.page-hero p{color:var(--ink-soft);max-width:54ch;font-size:1.08rem}
+.deco-dot{position:absolute;border-radius:50%;pointer-events:none}
+.deco-dot.d1{width:340px;height:340px;inset-inline-end:-90px;top:-110px;background:radial-gradient(circle,rgba(243,217,184,.85),transparent 70%)}
+.deco-dot.d2{width:240px;height:240px;inset-inline-start:-80px;bottom:-100px;background:radial-gradient(circle,rgba(178,58,85,.16),transparent 70%)}
+.hero-svg-wrap svg{width:100%;height:auto;filter:drop-shadow(0 20px 40px rgba(43,27,18,.12))}
+
+/* Service cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:26px}
+@media(max-width:940px){.grid-3{grid-template-columns:1fr 1fr}}
+@media(max-width:700px){.grid-3,.grid-2{grid-template-columns:1fr}}
+.svc{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:34px 30px;box-shadow:var(--shadow-sm);position:relative;overflow:hidden;
+  transition:transform .35s,box-shadow .35s,border-color .35s;height:100%;
+  display:flex;flex-direction:column;
+}
+.svc:hover{transform:translateY(-6px);box-shadow:var(--shadow-md);border-color:var(--caramel-light)}
+.svc::before{
+  content:"";position:absolute;inset-inline-end:-40px;top:-40px;width:140px;height:140px;border-radius:50%;
+  background:radial-gradient(circle,rgba(243,217,184,.75),transparent 70%);transition:transform .4s;
+}
+.svc:hover::before{transform:scale(1.25)}
+.svc .num{
+  font-family:var(--ff-display);font-size:.9rem;color:var(--caramel-dark);font-weight:600;
+  letter-spacing:.1em;margin-bottom:1rem;position:relative;z-index:1;
+}
+.svc .icon{
+  width:56px;height:56px;border-radius:16px;display:grid;place-items:center;
+  background:linear-gradient(140deg,var(--cream-2),#F9E7D1);color:var(--caramel-dark);
+  font-size:1.3rem;margin-bottom:1.2rem;position:relative;z-index:1;
+}
+.svc h3{position:relative;z-index:1}
+.svc p{color:var(--ink-soft);font-size:.97rem;position:relative;z-index:1}
+.svc ul{margin-top:auto;padding-top:1rem;border-top:1px dashed var(--line);display:grid;gap:.5rem}
+.svc ul li{font-size:.9rem;color:var(--ink-soft);display:flex;gap:.6rem;align-items:flex-start}
+.svc ul li i{color:var(--caramel);font-size:.75rem;margin-top:.45rem}
+
+/* Steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;counter-reset:step}
+@media(max-width:800px){.steps{grid-template-columns:1fr}}
+.step{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:30px 26px;box-shadow:var(--shadow-sm);position:relative}
+.step .n{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--ink);color:var(--cream);font-family:var(--ff-display);font-size:1.05rem;margin-bottom:1.1rem}
+.step h3{font-size:1.15rem}
+.step p{color:var(--ink-soft);font-size:.95rem;margin:0}
+
+/* Note block */
+.note{
+  background:linear-gradient(160deg,#FFF7EC,#FBE8D3);border:1px solid var(--line);
+  border-radius:26px;padding:clamp(26px,4vw,42px);display:grid;grid-template-columns:64px 1fr;gap:22px;align-items:start;
+}
+@media(max-width:640px){.note{grid-template-columns:1fr}}
+.note .ic{width:64px;height:64px;border-radius:20px;display:grid;place-items:center;background:#fff;border:1px solid var(--line);color:var(--caramel-dark);font-size:1.5rem}
+.note h3{margin-bottom:.5em}
+.note p{color:var(--ink-soft);margin-bottom:.6em}
+
+/* Band */
+.band{background:linear-gradient(135deg,#2B1B12 0%,#3E2A1D 55%,#55381F 100%);color:var(--cream);border-radius:32px;padding:clamp(36px,6vw,66px);position:relative;overflow:hidden}
+.band::after{content:"";position:absolute;inset-inline-end:-70px;top:-70px;width:300px;height:300px;border-radius:50%;background:radial-gradient(circle,rgba(201,122,43,.45),transparent 68%)}
+.band-inner{position:relative;z-index:1;display:grid;grid-template-columns:1.2fr .8fr;gap:36px;align-items:center}
+@media(max-width:820px){.band-inner{grid-template-columns:1fr}}
+.band h2{color:var(--cream)}
+.band p{color:rgba(255,249,242,.78);max-width:56ch}
+
+/* Footer */
+.footer{background:var(--ink);color:rgba(255,249,242,.72);padding:clamp(48px,6vw,72px) 0 26px;margin-top:clamp(56px,8vw,104px)}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px}
+@media(max-width:820px){.footer-grid{grid-template-columns:1fr;gap:30px}}
+.footer h4{color:var(--cream);font-size:1.05rem;margin-bottom:1.1rem;font-family:var(--ff-display)}
+.footer p{font-size:.93rem}
+.footer a{color:rgba(255,249,242,.72);transition:.2s}
+.footer a:hover{color:var(--caramel-light)}
+.footer-brand{display:flex;align-items:center;gap:.7rem;margin-bottom:1rem}
+.footer-brand svg{width:40px;height:40px}
+.footer-brand b{color:var(--cream);font-family:var(--ff-display);font-size:1.25rem}
+.footer-list li{margin-bottom:.6rem;font-size:.93rem;display:flex;gap:.6rem;align-items:flex-start}
+.footer-list i{color:var(--caramel);font-size:.85rem;margin-top:.3rem}
+.footer-bottom{margin-top:40px;padding-top:22px;border-top:1px solid rgba(255,249,242,.14);display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.85rem}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s cubic-bezier(.2,.7,.3,1),transform .7s cubic-bezier(.2,.7,.3,1)}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
+</style>
+</head>
+<body>
+
+<header class="header">
+  <div class="container nav">
+    <a href="index.html" class="brand" aria-label="Waffle Spot">
+      <svg viewBox="0 0 64 64" aria-hidden="true">
+        <defs><linearGradient id="lg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F2C98F"/><stop offset="1" stop-color="#C97A2B"/></linearGradient></defs>
+        <circle cx="32" cy="32" r="30" fill="#FDF2E4"/>
+        <circle cx="32" cy="32" r="30" fill="none" stroke="#EBD7BE" stroke-width="1.5"/>
+        <g fill="none" stroke="url(#lg1)" stroke-width="3.2" stroke-linecap="round">
+          <path d="M18 22c4 6 4 14 0 20"/><path d="M26 20c4 7 4 17 0 24"/>
+          <path d="M34 18c5 8 5 20 0 28"/><path d="M42 20c4 7 4 17 0 24"/><path d="M50 22c4 6 4 14 0 20"/>
+        </g>
+        <path d="M14 21c6-4 14-4 20 0" stroke="#B23A55" stroke-width="3" fill="none" stroke-linecap="round"/>
+      </svg>
+      <span class="brand-txt"><b>Waffle Spot</b><span data-i18n="brandTag">Café · Gaufres</span></span>
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="Navigation principale">
+      <a href="index.html" data-i18n="navHome">Accueil</a>
+      <a href="about.html" data-i18n="navAbout">À propos</a>
+      <a href="services.html" class="active" data-i18n="navServices">Services</a>
+      <a href="contact.html" data-i18n="navContact">Contact</a>
+    </nav>
+    <div class="nav-right">
+      <div class="lang" role="group" aria-label="Langue">
+        <button type="button" id="btnFr" class="active" aria-pressed="true">FR</button>
+        <button type="button" id="btnAr" aria-pressed="false">AR</button>
+      </div>
+      <a href="contact.html" class="btn btn-primary nav-cta" data-i18n="navCta">Nous contacter</a>
+      <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="navLinks"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<section class="page-hero">
+  <div class="deco-dot d1"></div>
+  <div class="deco-dot d2"></div>
+  <div class="container">
+    <div>
+      <span class="eyebrow" data-i18n="shEyebrow">Services</span>
+      <h1 data-i18n="shTitle">Ce que Waffle Spot vous propose</h1>
+      <p data-i18n="shLead">Un café de gaufres, pensé pour les envies simples : une gaufre chaude, une boisson, un moment agréable à partager.</p>
+      <div style="display:flex;gap:.9rem;flex-wrap:wrap;margin-top:1.6rem">
+        <a href="contact.html" class="btn btn-primary" data-i18n="shBtn1">Nous contacter</a>
+        <a href="index.html" class="btn btn-ghost" data-i18n="shBtn2">Retour à l'accueil</a>
+      </div>
+    </div>
+    <div class="hero-svg-wrap">
+      <svg viewBox="0 0 480 400" role="img" aria-label="Illustration décorative : plateau de gaufres et boissons">
+        <defs>
+          <linearGradient id="sv1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7D7A5"/><stop offset="1" stop-color="#C97A2B"/></linearGradient>
+        </defs>
+        <circle cx="240" cy="200" r="172" fill="#FDF2E4"/>
+        <circle cx="240" cy="200" r="172" fill="none" stroke="#F0E1CF" stroke-width="2"/>
+        <!-- plate -->
+        <ellipse cx="240" cy="300" rx="150" ry="36" fill="#F3E4D2"/>
+        <ellipse cx="240" cy="296" rx="124" ry="27" fill="#FFF9F2"/>
+        <!-- two waffles -->
+        <g transform="translate(120 150)">
+          <rect x="0" y="0" width="104" height="30" rx="9" fill="url(#sv1)"/>
+          <rect x="0" y="36" width="104" height="30" rx="9" fill="#E29E45"/>
+          <rect x="0" y="72" width="104" height="30" rx="9" fill="#D88C36"/>
+          <g stroke="#8E5518" stroke-width="2.2" opacity=".3">
+            <path d="M26 0v30M52 0v30M78 0v30"/>
+            <path d="M26 36v30M52 36v30M78 36v30"/>
+            <path d="M26 72v30M52 72v30M78 72v30"/>
+            <path d="M0 15h104M0 51h104M0 87h104"/>
+          </g>
+          <circle cx="26" cy="-8" r="8" fill="#B23A55"/>
+        </g>
+        <g transform="translate(252 168)">
+          <rect x="0" y="0" width="104" height="30" rx="9" fill="url(#sv1)"/>
+          <rect x="0" y="36" width="104" height="30" rx="9" fill="#E29E45"/>
+          <rect x="0" y="72" width="104" height="30" rx="9" fill="#D88C36"/>
+          <g stroke="#8E5518" stroke-width="2.2" opacity=".3">
+            <path d="M26 0v30M52 0v30M78 0v30"/>
+            <path d="M26 36v30M52 36v30M78 36v30"/>
+            <path d="M26 72v30M52 72v30M78 72v30"/>
+            <path d="M0 15h104M0 51h104M0 87h104"/>
+          </g>
+          <circle cx="78" cy="-8" r="8" fill="#8E2C45"/>
+        </g>
+        <!-- cup top-right -->
+        <g transform="translate(316 60)">
+          <path d="M6 26h72v30c0 17-14 28-32 28h-8C20 84 6 73 6 56V26z" fill="#FFFFFF" stroke="#E4D2BC" stroke-width="2"/>
+          <path d="M78 34c20 0 25 13 22 25-3 11-14 18-24 16" stroke="#E4D2BC" stroke-width="6" fill="none"/>
+          <ellipse cx="42" cy="26" rx="36" ry="10" fill="#6B4226"/>
+          <path d="M30 12c-5-8 6-12 2-20" stroke="#E9D8C4" stroke-width="3" fill="none" stroke-linecap="round"/>
+        </g>
+        <!-- berries -->
+        <circle cx="92" cy="322" r="12" fill="#B23A55"/>
+        <circle cx="392" cy="316" r="10" fill="#C94C68"/>
+        <path d="M92 296c7-10 18-10 23-3" stroke="#3F5B45" stroke-width="4" fill="none" stroke-linecap="round"/>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="eyebrow" data-i18n="catEyebrow">Catégories</span>
+      <h2 data-i18n="catTitle">Des services simples, centrés sur l'essentiel</h2>
+      <p data-i18n="catLead">Nous restons fidèles à notre activité : la gaufre préparée sur place, accompagnée de boissons.</p>
+    </div>
+
+    <div class="grid-3">
+      <article class="svc reveal">
+        <span class="num">01</span>
+        <div class="icon"><i class="fa-solid fa-utensils"></i></div>
+        <h3 data-i18n="s1Title">Gaufres préparées sur place</h3>
+        <p data-i18n="s1Desc">Des gaufres croustillantes préparées au moment de votre commande et servies chaudes.</p>
+        <ul>
+          <li><i class="fa-solid fa-circle"></i><span data-i18n="s1L1">Cuisson à la commande</span></li>
+          <li><i class="fa-solid fa-circle"></i><span data-i18n="s1L2">Garnitures selon votre envie</span></li>
+          <li><i class="fa-solid fa-circle"></i><span data-i18n="s1L3">Service à table</span></li>
+        </ul>
+      </article>
+
+      <article class="svc reveal">
+        <span class="num">02</span>
+        <div class="icon"><i class="fa-solid fa-mug-hot"></i></div>
+        <h3 data-i18n="s2Title">Café &amp; boissons</h3>
+        <p data-i18n="s2Desc">Un café chaud pour accompagner la gaufre, ou une boisson fraîche pour une pause plus légère.</p>
+        <ul>
+          <li><i class="fa-solid fa-circle"></i><span data-i18n="s2L1">Café servi à la commande</span></li>
+          <li><i class="fa-solid fa-circle"></i><span data-i18n="s2L2">Boissons fraîches disponibles</span></li>
+          <li><i class="fa-solid fa-circle"></i><span data-i18n="s2L3">Accord parfait avec la gaufre</span></li>
+        </ul>
+      </article>
+
+      <article class="svc reveal">
+        <span class="num">03</span>
+        <div class="icon"><i class="fa-solid fa-people-roof"></i></div>
+        <h3 data-i18n="s3Title">Pause sur place</h3>
+        <p data-i18n="s3Desc">Un espace simple et accueillant pour s'asseoir, discuter et profiter du moment sans se presser.</p>
+        <ul>
+          <li><i class="fa-solid fa-circle"></i><span data-i18n="s3L1">Seul, entre amis ou en famille</span></li>
+          <li><i class="fa-solid fa-circle"></i><span data-i18n="s3L2">Ambiance calme et chaleureuse</span></li>
+          <li><i class="fa-solid fa-circle"></i><span data-i18n="s3L3">À Ain Benian, rue Sissaoui Salah</span></li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="background:linear-gradient(180deg,var(--cream),#FDF5EA);padding-top:clamp(40px,5vw,70px)">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow" data-i18n="howEyebrow">Comment ça se passe</span>
+      <h2 data-i18n="howTitle">Votre commande, en trois temps</h2>
+      <p data-i18n="howLead">Un fonctionnement simple, pensé pour que vous soyez servi rapidement et comme vous l'aimez.</p>
+    </div>
+    <div class="steps">
+      <div class="step reveal">
+        <div class="n">1</div>
+        <h3 data-i18n="st1Title">Vous choisissez</h3>
+        <p data-i18n="st1Desc">Vous arrivez, vous regardez la carte et vous indiquez votre envie : gaufre, boisson, garniture.</p>
+      </div>
+      <div class="step reveal">
+        <div class="n">2</div>
+        <h3 data-i18n="st2Title">Nous préparons</h3>
+        <p data-i18n="st2Desc">La gaufre est préparée sur place à la commande, puis accompagnée de votre boisson.</p>
+      </div>
+      <div class="step reveal">
+        <div class="n">3</div>
+        <h3 data-i18n="st3Title">Vous savourez</h3>
+        <p data-i18n="st3Desc">Vous prenez place et profitez de votre pause sucrée, chaude et croustillante.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0">
+  <div class="container">
+    <div class="note reveal">
+      <div class="ic"><i class="fa-solid fa-circle-info"></i></div>
+      <div>
+        <h3 data-i18n="noteTitle">Une question sur une commande particulière ?</h3>
+        <p data-i18n="noteP1">Notre carte reste volontairement simple. Pour toute demande spécifique — préférence de garniture, allergie ou besoin particulier — le plus simple est de nous appeler avant votre visite.</p>
+        <p data-i18n="noteP2">Nous vous répondrons directement et vous indiquerons ce qui est possible.</p>
+        <a href="tel:0540037741" class="btn btn-primary" dir="ltr" style="margin-top:.4rem"><i class="fa-solid fa-phone"></i> 0540 03 77 41</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0">
+  <div class="container">
+    <div class="band reveal">
+      <div class="band-inner">
+        <div>
+          <span class="eyebrow" style="color:var(--caramel-light)" data-i18n="bEyebrow">Prêt à passer ?</span>
+          <h2 data-i18n="bTitle">Une gaufre vous attend à Ain Benian</h2>
+          <p data-i18n="bText">Rendez-nous visite rue Sissaoui Salah, ou contactez-nous pour la moindre question.</p>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:.9rem">
+          <a href="contact.html" class="btn btn-light" style="justify-content:center" data-i18n="bBtn1">Nous écrire</a>
+          <a href="tel:0540037741" class="btn btn-ghost" style="justify-content:center;border-color:rgba(255,249,242,.35);color:var(--cream)" dir="ltr"><i class="fa-solid fa-phone"></i> 0540 03 77 41</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">
+          <svg viewBox="0 0 64 64" aria-hidden="true">
+            <circle cx="32" cy="32" r="30" fill="#3B291D"/>
+            <g fill="none" stroke="#F2C98F" stroke-width="3.2" stroke-linecap="round">
+              <path d="M18 22c4 6 4 14 0 20"/><path d="M26 20c4 7 4 17 0 24"/>
+              <path d="M34 18c5 8 5 20 0 28"/><path d="M42 20c4 7 4 17 0 24"/><path d="M50 22c4 6 4 14 0 20"/>
+            </g>
+          </svg>
+          <b>Waffle Spot</b>
+        </div>
+        <p data-i18n="footAbout">Café et gaufres préparées sur place, à Ain Benian. Une pause sucrée, simple et chaleureuse.</p>
+      </div>
+      <div>
+        <h4 data-i18n="footNav">Navigation</h4>
+        <ul>
+          <li><a href="index.html" data-i18n="navHome">Accueil</a></li>
+          <li><a href="about.html" data-i18n="navAbout">À propos</a></li>
+          <li><a href="services.html" data-i18n="navServices">Services</a></li>
+          <li><a href="contact.html" data-i18n="navContact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-i18n="footContact">Coordonnées</h4>
+        <ul class="footer-list">
+          <li><i class="fa-solid fa-location-dot"></i><span>16018 02 rue haddadi, Rue Sissaoui Salah, Ain Benian 16018</span></li>
+          <li><i class="fa-solid fa-phone"></i><a href="tel:0540037741" dir="ltr">0540 03 77 41</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span data-i18n="footRights">© 2026 Waffle Spot. Tous droits réservés.</span>
+      <span data-i18n="footMade">Café · Gaufres · Ain Benian</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  const DICT = {
+    fr: {
+      brandTag:"Café · Gaufres",
+      navHome:"Accueil", navAbout:"À propos", navServices:"Services", navContact:"Contact", navCta:"Nous contacter",
+      shEyebrow:"Services", shTitle:"Ce que Waffle Spot vous propose",
+      shLead:"Un café de gaufres, pensé pour les envies simples : une gaufre chaude, une boisson, un moment agréable à partager.",
+      shBtn1:"Nous contacter", shBtn2:"Retour à l'accueil",
+      catEyebrow:"Catégories", catTitle:"Des services simples, centrés sur l'essentiel",
+      catLead:"Nous restons fidèles à notre activité : la gaufre préparée sur place, accompagnée de boissons.",
+      s1Title:"Gaufres préparées sur place",
+      s1Desc:"Des gaufres croustillantes préparées au moment de votre commande et servies chaudes.",
+      s1L1:"Cuisson à la commande", s1L2:"Garnitures selon votre envie", s1L3:"Service à table",
+      s2Title:"Café & boissons",
+      s2Desc:"Un café chaud pour accompagner la gaufre, ou une boisson fraîche pour une pause plus légère.",
+      s2L1:"Café servi à la commande", s2L2:"Boissons fraîches disponibles", s2L3:"Accord parfait avec la gaufre",
+      s3Title:"Pause sur place",
+      s3Desc:"Un espace simple et accueillant pour s'asseoir, discuter et profiter du moment sans se presser.",
+      s3L1:"Seul, entre amis ou en famille", s3L2:"Ambiance calme et chaleureuse", s3L3:"À Ain Benian, rue Sissaoui Salah",
+      howEyebrow:"Comment ça se passe", howTitle:"Votre commande, en trois temps",
+      howLead:"Un fonctionnement simple, pensé pour que vous soyez servi rapidement et comme vous l'aimez.",
+      st1Title:"Vous choisissez", st1Desc:"Vous arrivez, vous regardez la carte et vous indiquez votre envie : gaufre, boisson, garniture.",
+      st2Title:"Nous préparons", st2Desc:"La gaufre est préparée sur place à la commande, puis accompagnée de votre boisson.",
+      st3Title:"Vous savourez", st3Desc:"Vous prenez place et profitez de votre pause sucrée, chaude et croustillante.",
+      noteTitle:"Une question sur une commande particulière ?",
+      noteP1:"Notre carte reste volontairement simple. Pour toute demande spécifique — préférence de garniture, allergie ou besoin particulier — le plus simple est de nous appeler avant votre visite.",
+      noteP2:"Nous vous répondrons directement et vous indiquerons ce qui est possible.",
+      bEyebrow:"Prêt à passer ?", bTitle:"Une gaufre vous attend à Ain Benian",
+      bText:"Rendez-nous visite rue Sissaoui Salah, ou contactez-nous pour la moindre question.",
+      bBtn1:"Nous écrire",
+      footAbout:"Café et gaufres préparées sur place, à Ain Benian. Une pause sucrée, simple et chaleureuse.",
+      footNav:"Navigation", footContact:"Coordonnées",
+      footRights:"© 2026 Waffle Spot. Tous droits réservés.", footMade:"Café · Gaufres · Ain Benian"
+    },
+    ar: {
+      brandTag:"مقهى · وافل",
+      navHome:"الرئيسية", navAbout:"من نحن", navServices:"خدماتنا", navContact:"اتصل بنا", navCta:"تواصل معنا",
+      shEyebrow:"خدماتنا", shTitle:"ما تقدّمه Waffle Spot",
+      shLead:"مقهى وافل، مصمّم للرغبات البسيطة: وافل ساخن، مشروب، ولحظة جميلة تشاركها.",
+      shBtn1:"تواصل معنا", shBtn2:"العودة للرئيسية",
+      catEyebrow:"الفئات", catTitle:"خدمات بسيطة تركّز على الجوهري",
+      catLead:"نحافظ على نشاطنا: الوافل يُحضّر في المكان ويُقدّم مع المشروبات.",
+      s1Title:"وافل يُحضّر في المكان",
+      s1Desc:"وافل مقرمش يُحضّر عند طلبك ويُقدّم ساخناً.",
+      s1L1:"الطهي عند الطلب", s1L2:"إضافات حسب رغبتك", s1L3:"خدمة على الطاولة",
+      s2Title:"قهوة ومشروبات",
+      s2Desc:"قهوة ساخنة ترافق الوافل، أو مشروب منعش لاستراحة أخف.",
+      s2L1:"قهوة تُقدّم عند الطلب", s2L2:"مشروبات منعشة متوفرة", s2L3:"تناسب الوافل تماماً",
+      s3Title:"استراحة في المكان",
+      s3Desc:"فضاء بسيط ومريح للجلوس والتحدث والاستمتاع بالوقت دون استعجال.",
+      s3L1:"وحدك أو مع الأصدقاء أو العائلة", s3L2:"جو هادئ ودافئ", s3L3:"في عين البنيان، شارع سيساوي صالح",
+      howEyebrow:"كيف تسير الأمور", howTitle:"طلبك في ثلاث خطوات",
+      howLead:"طريقة بسيطة، لتحصل على طلبك بسرعة وكما تحبّه.",
+      st1Title:"تختار", st1Desc:"تصل، تطّلع على القائمة، وتخبرنا برغبتك: وافل، مشروب، إضافات.",
+      st2Title:"نحضّر", st2Desc:"يُحضّر الوافل في المكان عند الطلب، ثم يُقدّم مع مشروبك.",
+      st3Title:"تستمتع", st3Desc:"تجلس وتستمتع باستراحتك الحلوة، ساخنة ومقرمشة.",
+      noteTitle:"سؤال بخصوص طلب خاص؟",
+      noteP1:"قائمتنا بسيطة عن قصد. لأي طلب خاص — تفضيل الإضافات، حساسية أو حاجة معيّنة — الأفضل أن تتصل بنا قبل زيارتك.",
+      noteP2:"سنجيبك مباشرة ونوضّح لك ما هو ممكن.",
+      bEyebrow:"مستعد للمرور؟", bTitle:"وافل ينتظرك في عين البنيان",
+      bText:"زُرنا في شارع سيساوي صالح، أو تواصل معنا لأي سؤال.",
+      bBtn1:"اكتب لنا",
+      footAbout:"مقهى ووافل يُحضّر في المكان، في عين البنيان. استراحة حلوة بسيطة ودافئة.",
+      footNav:"التنقل", footContact:"معلومات الاتصال",
+      footRights:"© 2026 Waffle Spot. جميع الحقوق محفوظة.", footMade:"مقهى · وافل · عين البنيان"
+    }
+  };
+  function applyLang(lang){
+    const html = document.documentElement;
+    html.setAttribute('lang', lang);
+    html.setAttribute('dir', lang === 'ar' ? 'rtl' : 'ltr');
+    document.querySelectorAll('[data-i18n]').forEach(el => {
+      const k = el.getAttribute('data-i18n');
+      if (DICT[lang] && typeof DICT[lang][k] === 'string') el.textContent = DICT[lang][k];
+    });
+    document.getElementById('btnFr').classList.toggle('active', lang === 'fr');
+    document.getElementById('btnAr').classList.toggle('active', lang === 'ar');
+    document.getElementById('btnFr').setAttribute('aria-pressed', lang === 'fr');
+    document.getElementById('btnAr').setAttribute('aria-pressed', lang === 'ar');
+  }
+  document.getElementById('btnFr').addEventListener('click', () => applyLang('fr'));
+  document.getElementById('btnAr').addEventListener('click', () => applyLang('ar'));
+
+  const burger = document.getElementById('burger');
+  const navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', () => {
+    const open = navLinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open);
+    burger.innerHTML = open ? '<i class="fa-solid fa-xmark"></i>' : '<i class="fa-solid fa-bars"></i>';
+  });
+  navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+    navLinks.classList.remove('open');
+    burger.setAttribute('aria-expanded','false');
+    burger.innerHTML = '<i class="fa-solid fa-bars"></i>';
+  }));
+
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => { if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} });
+  }, {threshold:.13});
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+})();
+</script>
+</body>
+</html>

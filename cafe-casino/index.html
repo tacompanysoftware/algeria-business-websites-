@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Café Casino — L'art du café à Ain Benian</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    :root{
+      --bg:#0d0b09;
+      --bg-2:#15110d;
+      --surface:#1b1610;
+      --gold:#c9a227;
+      --gold-light:#e6c55c;
+      --gold-soft:rgba(201,162,39,.15);
+      --cream:#f4ede1;
+      --muted:#b9ac97;
+      --line:rgba(201,162,39,.24);
+      --shadow:0 22px 60px rgba(0,0,0,.55);
+      --radius:18px;
+      --font-serif:'Cormorant Garamond',Georgia,serif;
+      --font-sans:'Inter',system-ui,sans-serif;
+    }
+    *{margin:0;padding:0;box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      background:var(--bg);
+      color:var(--cream);
+      font-family:var(--font-sans);
+      line-height:1.7;
+      font-weight:300;
+      overflow-x:hidden;
+      -webkit-font-smoothing:antialiased;
+    }
+    body::before{
+      content:"";position:fixed;inset:0;pointer-events:none;z-index:0;
+      background:radial-gradient(900px 500px at 80% -10%,rgba(201,162,39,.10),transparent 60%),
+                 radial-gradient(700px 500px at 0% 100%,rgba(201,162,39,.06),transparent 60%);
+    }
+    .wrap{width:min(1180px,92vw);margin-inline:auto;position:relative;z-index:1}
+    a{color:inherit;text-decoration:none}
+    img,svg{display:block;max-width:100%}
+    h1,h2,h3,h4{font-family:var(--font-serif);font-weight:500;line-height:1.15;letter-spacing:.01em}
+    .eyebrow{
+      font-family:var(--font-sans);font-size:.72rem;letter-spacing:.32em;text-transform:uppercase;
+      color:var(--gold);font-weight:500;display:inline-flex;align-items:center;gap:.7rem;
+    }
+    .eyebrow::before{content:"";width:38px;height:1px;background:var(--gold);opacity:.7}
+    [dir="rtl"] .eyebrow::before{display:none}
+    [dir="rtl"] .eyebrow::after{content:"";width:38px;height:1px;background:var(--gold);opacity:.7}
+    [dir="rtl"] body{font-family:'Inter','Segoe UI',Tahoma,sans-serif}
+    [dir="rtl"] h1,[dir="rtl"] h2,[dir="rtl"] h3,[dir="rtl"] h4{font-family:'Cormorant Garamond','Segoe UI',serif}
+
+    /* HEADER */
+    header.site{
+      position:sticky;top:0;z-index:60;
+      background:rgba(13,11,9,.82);
+      backdrop-filter:blur(16px);
+      border-bottom:1px solid var(--line);
+      transition:padding .3s ease,background .3s ease;
+    }
+    header.site.scrolled{background:rgba(13,11,9,.96)}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1rem 0}
+    .brand{display:flex;align-items:center;gap:.85rem}
+    .brand-mark{width:46px;height:46px;flex:0 0 46px}
+    .brand-text{display:flex;flex-direction:column;line-height:1.05}
+    .brand-text b{font-family:var(--font-serif);font-size:1.32rem;font-weight:600;color:var(--cream);letter-spacing:.02em}
+    .brand-text span{font-size:.6rem;letter-spacing:.34em;text-transform:uppercase;color:var(--gold)}
+    nav.links{display:flex;align-items:center;gap:2rem}
+    nav.links a{
+      font-size:.83rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);
+      position:relative;padding:.35rem 0;transition:color .3s ease;
+    }
+    nav.links a::after{
+      content:"";position:absolute;left:0;bottom:0;width:0;height:1px;background:var(--gold);
+      transition:width .35s cubic-bezier(.2,.7,.3,1);
+    }
+    nav.links a:hover,nav.links a.active{color:var(--cream)}
+    nav.links a:hover::after,nav.links a.active::after{width:100%}
+    .nav-right{display:flex;align-items:center;gap:1rem}
+    .lang{
+      display:flex;align-items:center;background:var(--surface);
+      border:1px solid var(--line);border-radius:999px;padding:3px;gap:2px;
+    }
+    .lang button{
+      background:transparent;border:0;color:var(--muted);font-family:var(--font-sans);
+      font-size:.72rem;letter-spacing:.12em;padding:.42rem .78rem;border-radius:999px;
+      cursor:pointer;transition:.3s ease;font-weight:500;
+    }
+    .lang button.active{background:var(--gold);color:#141008}
+    .lang button:focus-visible{outline:2px solid var(--gold-light);outline-offset:2px}
+    .burger{
+      display:none;background:transparent;border:1px solid var(--line);color:var(--cream);
+      width:44px;height:44px;border-radius:12px;cursor:pointer;font-size:1.05rem;
+    }
+    .mobile-menu{
+      display:none;border-top:1px solid var(--line);background:var(--bg-2);
+      padding:1rem 0 1.4rem;
+    }
+    .mobile-menu.open{display:block}
+    .mobile-menu a{
+      display:block;padding:.9rem 0;border-bottom:1px solid rgba(201,162,39,.12);
+      font-size:.86rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);
+    }
+    .mobile-menu a.active,.mobile-menu a:hover{color:var(--gold)}
+
+    /* HERO */
+    .hero{position:relative;padding:clamp(3.5rem,9vw,7.5rem) 0 clamp(3rem,7vw,6rem);overflow:hidden}
+    .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(2rem,5vw,4rem);align-items:center}
+    .hero h1{font-size:clamp(2.7rem,6.2vw,5rem);margin:1.3rem 0 1.2rem;color:#fff}
+    .hero h1 em{font-style:italic;color:var(--gold-light)}
+    .hero p.lead{color:var(--muted);font-size:clamp(1rem,1.5vw,1.12rem);max-width:52ch;margin-bottom:2.2rem}
+    .cta-row{display:flex;flex-wrap:wrap;gap:.9rem}
+    .btn{
+      display:inline-flex;align-items:center;gap:.7rem;padding:.95rem 1.9rem;border-radius:999px;
+      font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;font-weight:500;
+      transition:transform .3s ease,box-shadow .3s ease,background .3s ease,color .3s ease;
+      cursor:pointer;border:1px solid transparent;font-family:var(--font-sans);
+    }
+    .btn-primary{background:var(--gold);color:#141008;box-shadow:0 12px 30px rgba(201,162,39,.22)}
+    .btn-primary:hover{transform:translateY(-3px);box-shadow:0 18px 40px rgba(201,162,39,.34);background:var(--gold-light)}
+    .btn-ghost{border-color:var(--line);color:var(--cream);background:transparent}
+    .btn-ghost:hover{border-color:var(--gold);color:var(--gold);transform:translateY(-3px)}
+    .hero-art{position:relative;display:flex;justify-content:center}
+    .hero-art svg{width:100%;max-width:520px;filter:drop-shadow(0 30px 60px rgba(0,0,0,.6))}
+    .float-badge{
+      position:absolute;background:var(--surface);border:1px solid var(--line);
+      border-radius:14px;padding:.7rem 1rem;display:flex;align-items:center;gap:.65rem;
+      box-shadow:var(--shadow);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;
+      color:var(--cream);animation:float 6s ease-in-out infinite;
+    }
+    .float-badge i{color:var(--gold)}
+    .fb-1{top:8%;inset-inline-start:-6%}
+    .fb-2{bottom:10%;inset-inline-end:-4%;animation-delay:1.5s}
+    @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+
+    /* SECTIONS */
+    section{padding:clamp(3.5rem,7vw,6.5rem) 0;position:relative;z-index:1}
+    .section-head{max-width:680px;margin-bottom:3rem}
+    .section-head h2{font-size:clamp(2rem,4vw,3.1rem);margin:1rem 0 .9rem;color:#fff}
+    .section-head p{color:var(--muted)}
+    .divider{height:1px;background:linear-gradient(90deg,transparent,var(--line),transparent)}
+
+    .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+    .grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem}
+    .card{
+      background:linear-gradient(160deg,var(--surface),var(--bg-2));
+      border:1px solid var(--line);border-radius:var(--radius);padding:2rem 1.8rem;
+      transition:transform .4s cubic-bezier(.2,.7,.3,1),border-color .4s ease,box-shadow .4s ease;
+      position:relative;overflow:hidden;
+    }
+    .card::after{
+      content:"";position:absolute;inset:0;border-radius:var(--radius);pointer-events:none;
+      background:radial-gradient(400px 200px at 100% 0%,var(--gold-soft),transparent 70%);
+      opacity:0;transition:opacity .4s ease;
+    }
+    .card:hover{transform:translateY(-7px);border-color:rgba(201,162,39,.5);box-shadow:var(--shadow)}
+    .card:hover::after{opacity:1}
+    .card .ico{
+      width:54px;height:54px;border-radius:14px;display:grid;place-items:center;
+      background:var(--gold-soft);border:1px solid var(--line);color:var(--gold);
+      font-size:1.25rem;margin-bottom:1.3rem;
+    }
+    .card h3{font-size:1.5rem;margin-bottom:.65rem;color:#fff}
+    .card p{color:var(--muted);font-size:.95rem}
+
+    /* FEATURE SPLIT */
+    .split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,4.5rem);align-items:center}
+    .split h2{font-size:clamp(1.9rem,3.6vw,2.9rem);margin:1rem 0 1.2rem;color:#fff}
+    .split p{color:var(--muted);margin-bottom:1.1rem}
+    .check-list{list-style:none;display:grid;gap:.9rem;margin-top:1.6rem}
+    .check-list li{display:flex;gap:.85rem;align-items:flex-start;color:var(--cream);font-size:.95rem}
+    .check-list i{color:var(--gold);margin-top:.35rem;font-size:.85rem}
+
+    .stat-strip{
+      display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);
+      border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;margin-top:3rem;
+    }
+    .stat-strip div{background:var(--bg-2);padding:2rem 1.4rem;text-align:center}
+    .stat-strip b{display:block;font-family:var(--font-serif);font-size:2.1rem;color:var(--gold-light)}
+    .stat-strip span{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+
+    /* CTA BAND */
+    .cta-band{
+      background:linear-gradient(135deg,var(--surface),var(--bg-2));
+      border:1px solid var(--line);border-radius:26px;padding:clamp(2.2rem,5vw,4rem);
+      display:flex;flex-wrap:wrap;gap:2rem;align-items:center;justify-content:space-between;
+      position:relative;overflow:hidden;
+    }
+    .cta-band::before{
+      content:"";position:absolute;inset-inline-end:-80px;top:-80px;width:280px;height:280px;
+      border-radius:50%;background:radial-gradient(circle,rgba(201,162,39,.18),transparent 70%);
+    }
+    .cta-band h2{font-size:clamp(1.9rem,3.4vw,2.8rem);color:#fff;max-width:22ch}
+    .cta-band p{color:var(--muted);max-width:46ch;margin-top:.7rem}
+
+    /* FOOTER */
+    footer.site{border-top:1px solid var(--line);background:var(--bg-2);padding:3.5rem 0 2rem;position:relative;z-index:1}
+    .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2.5rem}
+    footer h4{font-size:.78rem;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);font-family:var(--font-sans);font-weight:600;margin-bottom:1.1rem}
+    footer p,footer a{color:var(--muted);font-size:.92rem}
+    footer a:hover{color:var(--gold)}
+    .foot-links{display:grid;gap:.6rem}
+    .foot-bottom{
+      margin-top:2.8rem;padding-top:1.5rem;border-top:1px solid rgba(201,162,39,.14);
+      display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem;font-size:.8rem;color:var(--muted);
+    }
+
+    /* REVEAL */
+    .reveal{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.3,1)}
+    .reveal.in{opacity:1;transform:none}
+
+    /* RESPONSIVE */
+    @media(max-width:980px){
+      .hero-grid,.split{grid-template-columns:1fr}
+      .hero-art{order:-1}
+      .grid-3{grid-template-columns:1fr 1fr}
+      .foot-grid{grid-template-columns:1fr 1fr}
+      nav.links{display:none}
+      .burger{display:block}
+    }
+    @media(max-width:680px){
+      .grid-3,.grid-2,.stat-strip,.foot-grid{grid-template-columns:1fr}
+      .float-badge{display:none}
+      .brand-text b{font-size:1.1rem}
+      .cta-band{flex-direction:column;align-items:flex-start}
+    }
+    @media(prefers-reduced-motion:reduce){
+      *{animation:none!important;transition:none!important}
+      .reveal{opacity:1;transform:none}
+    }
+  </style>
+</head>
+<body>
+<header class="site" id="siteHeader">
+  <div class="wrap">
+    <div class="nav">
+      <a href="index.html" class="brand" aria-label="Café Casino">
+        <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
+          <defs>
+            <linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#e6c55c"/><stop offset="1" stop-color="#c9a227"/>
+            </linearGradient>
+          </defs>
+          <circle cx="32" cy="32" r="30" fill="none" stroke="url(#bg1)" stroke-width="1.5"/>
+          <path d="M20 26h18a6 6 0 0 1 6 6v2a6 6 0 0 1-6 6H20z" fill="none" stroke="url(#bg1)" stroke-width="2"/>
+          <path d="M44 30h4a4 4 0 0 1 0 8h-4" fill="none" stroke="url(#bg1)" stroke-width="2"/>
+          <path d="M18 44h28" stroke="url(#bg1)" stroke-width="2" stroke-linecap="round"/>
+          <path d="M27 20c0-3 3-3 3-6M34 20c0-3 3-3 3-6" stroke="url(#bg1)" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+        </svg>
+        <span class="brand-text">
+          <b data-i18n="brand">Café Casino</b>
+          <span data-i18n="brandSub">Ain Benian</span>
+        </span>
+      </a>
+
+      <nav class="links" aria-label="Navigation principale">
+        <a href="index.html" class="active" data-i18n="navHome">Accueil</a>
+        <a href="about.html" data-i18n="navAbout">À propos</a>
+        <a href="services.html" data-i18n="navServices">Services</a>
+        <a href="contact.html" data-i18n="navContact">Contact</a>
+      </nav>
+
+      <div class="nav-right">
+        <div class="lang" role="group" aria-label="Langue / اللغة">
+          <button type="button" class="active" id="btnFr" onclick="setLang('fr')">FR</button>
+          <button type="button" id="btnAr" onclick="setLang('ar')">AR</button>
+        </div>
+        <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" onclick="toggleMenu()">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <div class="wrap">
+      <a href="index.html" class="active" data-i18n="navHome">Accueil</a>
+      <a href="about.html" data-i18n="navAbout">À propos</a>
+      <a href="services.html" data-i18n="navServices">Services</a>
+      <a href="contact.html" data-i18n="navContact">Contact</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="reveal">
+        <span class="eyebrow" data-i18n="heroEyebrow">Café • Ain Benian</span>
+        <h1 data-i18n="heroTitle">L'art du café, <em>au cœur</em> d'Ain Benian</h1>
+        <p class="lead" data-i18n="heroLead">Un lieu chaleureux dédié au café de qualité, où chaque tasse est préparée avec soin pour offrir une pause agréable et raffinée.</p>
+        <div class="cta-row">
+          <a href="services.html" class="btn btn-primary"><i class="fa-solid fa-mug-hot"></i><span data-i18n="btnServices">Découvrir nos services</span></a>
+          <a href="contact.html" class="btn btn-ghost"><i class="fa-solid fa-location-dot"></i><span data-i18n="btnContact">Nous trouver</span></a>
+        </div>
+      </div>
+
+      <div class="hero-art reveal" aria-hidden="true">
+        <svg viewBox="0 0 520 460" role="img">
+          <defs>
+            <linearGradient id="goldGrad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#f0d47a"/><stop offset="1" stop-color="#b8891d"/>
+            </linearGradient>
+            <radialGradient id="halo" cx="50%" cy="45%" r="55%">
+              <stop offset="0" stop-color="#c9a227" stop-opacity=".28"/>
+              <stop offset="1" stop-color="#c9a227" stop-opacity="0"/>
+            </radialGradient>
+            <linearGradient id="cupGrad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#2a2118"/><stop offset="1" stop-color="#15110d"/>
+            </linearGradient>
+          </defs>
+          <circle cx="260" cy="210" r="190" fill="url(#halo)"/>
+          <circle cx="260" cy="210" r="150" fill="none" stroke="#c9a227" stroke-opacity=".25" stroke-width="1"/>
+          <circle cx="260" cy="210" r="118" fill="none" stroke="#c9a227" stroke-opacity=".14" stroke-width="1" stroke-dasharray="4 8"/>
+          <!-- Steam -->
+          <path d="M232 132c14-16 0-30 12-46" fill="none" stroke="url(#goldGrad)" stroke-width="2.4" stroke-linecap="round" opacity=".85"/>
+          <path d="M262 126c14-18 0-32 12-48" fill="none" stroke="url(#goldGrad)" stroke-width="2.4" stroke-linecap="round" opacity=".65"/>
+          <path d="M292 134c14-16 0-30 12-46" fill="none" stroke="url(#goldGrad)" stroke-width="2.4" stroke-linecap="round" opacity=".45"/>
+          <!-- Saucer -->
+          <ellipse cx="260" cy="352" rx="150" ry="26" fill="url(#cupGrad)" stroke="#c9a227" stroke-opacity=".4"/>
+          <ellipse cx="260" cy="348" rx="118" ry="18" fill="none" stroke="#c9a227" stroke-opacity=".28"/>
+          <!-- Cup body -->
+          <path d="M170 200h180v78c0 32-26 58-58 58h-64c-32 0-58-26-58-58z" fill="url(#cupGrad)" stroke="url(#goldGrad)" stroke-width="2"/>
+          <!-- Coffee surface -->
+          <ellipse cx="260" cy="200" rx="90" ry="18" fill="#3a2a18" stroke="url(#goldGrad)" stroke-width="1.5"/>
+          <ellipse cx="260" cy="200" rx="70" ry="12" fill="none" stroke="#c9a227" stroke-opacity=".35" stroke-dasharray="2 6"/>
+          <!-- Handle -->
+          <path d="M350 228c34 0 54 20 54 44s-20 42-50 42" fill="none" stroke="url(#goldGrad)" stroke-width="4" stroke-linecap="round"/>
+          <!-- Beans -->
+          <g fill="none" stroke="url(#goldGrad)" stroke-width="2" stroke-linecap="round" opacity=".9">
+            <ellipse cx="92" cy="384" rx="16" ry="11" transform="rotate(-25 92 384)"/>
+            <path d="M84 378c6 5 10 10 16 14" transform="rotate(-25 92 384)"/>
+            <ellipse cx="428" cy="392" rx="14" ry="10" transform="rotate(20 428 392)"/>
+            <path d="M421 386c5 5 9 9 14 12" transform="rotate(20 428 392)"/>
+            <ellipse cx="640" cy="0" rx="0" ry="0"/>
+          </g>
+        </svg>
+        <div class="float-badge fb-1"><i class="fa-solid fa-mug-saucer"></i><span data-i18n="badge1">Café préparé avec soin</span></div>
+        <div class="float-badge fb-2"><i class="fa-solid fa-star"></i><span data-i18n="badge2">4,4 / 5 · Avis clients</span></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap"><div class="divider"></div></div>
+
+  <section>
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow" data-i18n="introEyebrow">Bienvenue</span>
+        <h2 data-i18n="introTitle">Une adresse de café à Ain Benian</h2>
+        <p data-i18n="introText">Café Casino est un café situé à Ain Benian, pensé comme un espace de pause où l'on vient savourer un bon café dans une ambiance soignée, chaleureuse et conviviale.</p>
+      </div>
+
+      <div class="grid-3">
+        <article class="card reveal">
+          <div class="ico"><i class="fa-solid fa-mug-hot"></i></div>
+          <h3 data-i18n="c1Title">Cafés</h3>
+          <p data-i18n="c1Text">Une sélection de cafés préparés avec attention pour révéler leurs arômes et offrir une tasse équilibrée à chaque moment de la journée.</p>
+        </article>
+        <article class="card reveal">
+          <div class="ico"><i class="fa-solid fa-seedling"></i></div>
+          <h3 data-i18n="c2Title">Boissons chaudes et froides</h3>
+          <p data-i18n="c2Text">Des boissons variées adaptées à toutes les envies, qu'il s'agisse d'une pause chaude réconfortante ou d'une boisson rafraîchissante.</p>
+        </article>
+        <article class="card reveal">
+          <div class="ico"><i class="fa-solid fa-couch"></i></div>
+          <h3 data-i18n="c3Title">Cadre convivial</h3>
+          <p data-i18n="c3Text">Un espace accueillant pour se retrouver, échanger ou simplement prendre un moment de calme autour d'une boisson.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap split">
+      <div class="reveal">
+        <span class="eyebrow" data-i18n="whyEyebrow">Pourquoi nous choisir</span>
+        <h2 data-i18n="whyTitle">Le goût du détail, à chaque tasse</h2>
+        <p data-i18n="whyText">Nous croyons qu'un bon café se construit dans les détails : la qualité du produit, la préparation soignée et l'attention portée à celles et ceux qui nous rendent visite.</p>
+        <ul class="check-list">
+          <li><i class="fa-solid fa-check"></i><span data-i18n="chk1">Préparation attentive et régulière</span></li>
+          <li><i class="fa-solid fa-check"></i><span data-i18n="chk2">Accueil chaleureux et service courtois</span></li>
+          <li><i class="fa-solid fa-check"></i><span data-i18n="chk3">Un cadre agréable pour toute la famille</span></li>
+          <li><i class="fa-solid fa-check"></i><span data-i18n="chk4">Emplacement à Ain Benian, facile d'accès</span></li>
+        </ul>
+      </div>
+      <div class="reveal" aria-hidden="true">
+        <svg viewBox="0 0 480 420" role="img">
+          <defs>
+            <linearGradient id="g2" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#e6c55c"/><stop offset="1" stop-color="#a97d16"/>
+            </linearGradient>
+          </defs>
+          <rect x="20" y="20" width="440" height="380" rx="24" fill="#15110d" stroke="#c9a227" stroke-opacity=".25"/>
+          <g stroke="url(#g2)" stroke-width="2" fill="none">
+            <path d="M70 300h340"/>
+            <path d="M110 300V180a50 50 0 0 1 50-50h60"/>
+            <rect x="110" y="300" width="240" height="14" rx="7" fill="#1b1610"/>
+          </g>
+          <!-- Menu board -->
+          <rect x="150" y="80" width="180" height="110" rx="12" fill="#1b1610" stroke="#c9a227" stroke-opacity=".35"/>
+          <g stroke="url(#g2)" stroke-width="2" stroke-linecap="round">
+            <path d="M175 110h60"/><path d="M175 132h130"/><path d="M175 154h100"/>
+          </g>
+          <circle cx="300" cy="110" r="6" fill="url(#g2)"/>
+          <!-- Lamp -->
+          <g stroke="url(#g2)" stroke-width="2" fill="none">
+            <path d="M240 40v40"/>
+            <path d="M214 80h52l-10 22h-32z" fill="#1b1610"/>
+          </g>
+          <!-- Cup on table -->
+          <path d="M210 240h60a8 8 0 0 1 8 8v14a20 20 0 0 1-20 20h-36a20 20 0 0 1-20-20v-14a8 8 0 0 1 8-8z" fill="#0d0b09" stroke="url(#g2)" stroke-width="2"/>
+          <path d="M278 250h10a10 10 0 0 1 0 20h-8" fill="none" stroke="url(#g2)" stroke-width="2"/>
+          <path d="M228 222c6-7 0-14 5-21M254 222c6-7 0-14 5-21" stroke="url(#g2)" stroke-width="2" stroke-linecap="round" opacity=".7" fill="none"/>
+          <ellipse cx="240" cy="314" rx="90" ry="10" fill="none" stroke="#c9a227" stroke-opacity=".18"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="section-head reveal" style="margin-bottom:2rem">
+        <span class="eyebrow" data-i18n="overviewEyebrow">Notre activité</span>
+        <h2 data-i18n="overviewTitle">Un café, une expérience</h2>
+      </div>
+      <div class="stat-strip reveal">
+        <div>
+          <b>Café</b>
+          <span data-i18n="s1">Activité principale</span>
+        </div>
+        <div>
+          <b>Ain Benian</b>
+          <span data-i18n="s2">Localisation</span>
+        </div>
+        <div>
+          <b>4,4 / 5</b>
+          <span data-i18n="s3">Note des clients</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cta-band reveal">
+        <div>
+          <h2 data-i18n="ctaTitle">Une pause café vous attend</h2>
+          <p data-i18n="ctaText">Venez découvrir Café Casino à Ain Benian ou contactez-nous pour toute question.</p>
+        </div>
+        <div class="cta-row">
+          <a href="contact.html" class="btn btn-primary"><i class="fa-solid fa-phone"></i><span data-i18n="ctaBtn">Nous contacter</span></a>
+          <a href="about.html" class="btn btn-ghost"><i class="fa-solid fa-circle-info"></i><span data-i18n="ctaBtn2">En savoir plus</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a href="index.html" class="brand" style="margin-bottom:1rem">
+          <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
+            <circle cx="32" cy="32" r="30" fill="none" stroke="#c9a227" stroke-width="1.5"/>
+            <path d="M20 26h18a6 6 0 0 1 6 6v2a6 6 0 0 1-6 6H20z" fill="none" stroke="#c9a227" stroke-width="2"/>
+            <path d="M44 30h4a4 4 0 0 1 0 8h-4" fill="none" stroke="#c9a227" stroke-width="2"/>
+            <path d="M18 44h28" stroke="#c9a227" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+          <span class="brand-text"><b>Café Casino</b><span data-i18n="brandSub">Ain Benian</span></span>
+        </a>
+        <p data-i18n="footDesc">Un café à Ain Benian, dédié au plaisir d'une bonne tasse dans une ambiance chaleureuse.</p>
+      </div>
+      <div>
+        <h4 data-i18n="footNav">Navigation</h4>
+        <div class="foot-links">
+          <a href="index.html" data-i18n="navHome">Accueil</a>
+          <a href="about.html" data-i18n="navAbout">À propos</a>
+          <a href="services.html" data-i18n="navServices">Services</a>
+          <a href="contact.html" data-i18n="navContact">Contact</a>
+        </div>
+      </div>
+      <div>
+        <h4 data-i18n="footContact">Contact</h4>
+        <div class="foot-links">
+          <a href="tel:0550339529"><i class="fa-solid fa-phone" style="margin-inline-end:.5rem;color:#c9a227"></i>0550 33 95 29</a>
+          <span style="color:var(--muted)"><i class="fa-solid fa-location-dot" style="margin-inline-end:.5rem;color:#c9a227"></i>RW37+6MR, Ain Benian</span>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Café Casino</span>
+      <span data-i18n="footRights">Tous droits réservés</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const translations = {
+    fr: {
+      brand:"Café Casino", brandSub:"Ain Benian",
+      navHome:"Accueil", navAbout:"À propos", navServices:"Services", navContact:"Contact",
+      heroEyebrow:"Café • Ain Benian",
+      heroTitle:"L'art du café, <em>au cœur</em> d'Ain Benian",
+      heroLead:"Un lieu chaleureux dédié au café de qualité, où chaque tasse est préparée avec soin pour offrir une pause agréable et raffinée.",
+      btnServices:"Découvrir nos services", btnContact:"Nous trouver",
+      badge1:"Café préparé avec soin", badge2:"4,4 / 5 · Avis clients",
+      introEyebrow:"Bienvenue",
+      introTitle:"Une adresse de café à Ain Benian",
+      introText:"Café Casino est un café situé à Ain Benian, pensé comme un espace de pause où l'on vient savourer un bon café dans une ambiance soignée, chaleureuse et conviviale.",
+      c1Title:"Cafés",
+      c1Text:"Une sélection de cafés préparés avec attention pour révéler leurs arômes et offrir une tasse équilibrée à chaque moment de la journée.",
+      c2Title:"Boissons chaudes et froides",
+      c2Text:"Des boissons variées adaptées à toutes les envies, qu'il s'agisse d'une pause chaude réconfortante ou d'une boisson rafraîchissante.",
+      c3Title:"Cadre convivial",
+      c3Text:"Un espace accueillant pour se retrouver, échanger ou simplement prendre un moment de calme autour d'une boisson.",
+      whyEyebrow:"Pourquoi nous choisir",
+      whyTitle:"Le goût du détail, à chaque tasse",
+      whyText:"Nous croyons qu'un bon café se construit dans les détails : la qualité du produit, la préparation soignée et l'attention portée à celles et ceux qui nous rendent visite.",
+      chk1:"Préparation attentive et régulière",
+      chk2:"Accueil chaleureux et service courtois",
+      chk3:"Un cadre agréable pour toute la famille",
+      chk4:"Emplacement à Ain Benian, facile d'accès",
+      overviewEyebrow:"Notre activité", overviewTitle:"Un café, une expérience",
+      s1:"Activité principale", s2:"Localisation", s3:"Note des clients",
+      ctaTitle:"Une pause café vous attend",
+      ctaText:"Venez découvrir Café Casino à Ain Benian ou contactez-nous pour toute question.",
+      ctaBtn:"Nous contacter", ctaBtn2:"En savoir plus",
+      footDesc:"Un café à Ain Benian, dédié au plaisir d'une bonne tasse dans une ambiance chaleureuse.",
+      footNav:"Navigation", footContact:"Contact", footRights:"Tous droits réservés"
+    },
+    ar: {
+      brand:"كافيه كازينو", brandSub:"عين بنيان",
+      navHome:"الرئيسية", navAbout:"من نحن", navServices:"الخدمات", navContact:"اتصل بنا",
+      heroEyebrow:"مقهى • عين بنيان",
+      heroTitle:"فن القهوة، <em>في قلب</em> عين بنيان",
+      heroLead:"مكان دافئ مخصص للقهوة عالية الجودة، حيث يتم تحضير كل كوب بعناية ليمنحك استراحة ممتعة وراقية.",
+      btnServices:"اكتشف خدماتنا", btnContact:"موقعنا",
+      badge1:"قهوة محضّرة بعناية", badge2:"4,4 / 5 · تقييم العملاء",
+      introEyebrow:"مرحباً بكم",
+      introTitle:"عنوان للقهوة في عين بنيان",
+      introText:"كافيه كازينو هو مقهى يقع في عين بنيان، مصمم كمساحة استراحة للاستمتاع بقهوة جيدة في أجواء أنيقة ودافئة وودية.",
+      c1Title:"القهوة",
+      c1Text:"تشكيلة من القهوة المحضّرة بعناية لإبراز نكهاتها وتقديم كوب متوازن في أي وقت من اليوم.",
+      c2Title:"مشروبات ساخنة وباردة",
+      c2Text:"مشروبات متنوعة تناسب جميع الأذواق، سواء كانت استراحة دافئة أو مشروباً منعشاً.",
+      c3Title:"أجواء ودية",
+      c3Text:"مساحة مرحّبة للالتقاء والتبادل أو أخذ لحظة هدوء حول مشروب.",
+      whyEyebrow:"لماذا تختارنا",
+      whyTitle:"متعة التفاصيل في كل كوب",
+      whyText:"نؤمن بأن القهوة الجيدة تُبنى على التفاصيل: جودة المنتج، التحضير المتقن، والاهتمام بكل من يزورنا.",
+      chk1:"تحضير دقيق ومنتظم",
+      chk2:"استقبال دافئ وخدمة لطيفة",
+      chk3:"أجواء مناسبة لكل أفراد العائلة",
+      chk4:"موقع في عين بنيان يسهل الوصول إليه",
+      overviewEyebrow:"نشاطنا", overviewTitle:"مقهى، تجربة",
+      s1:"النشاط الرئيسي", s2:"الموقع", s3:"تقييم العملاء",
+      ctaTitle:"استراحة قهوة بانتظارك",
+      ctaText:"تعال واكتشف كافيه كازينو في عين بنيان أو تواصل معنا لأي استفسار.",
+      ctaBtn:"اتصل بنا", ctaBtn2:"اعرف المزيد",
+      footDesc:"مقهى في عين بنيان، مخصص لمتعة فنجان جيد في أجواء دافئة.",
+      footNav:"التنقل", footContact:"اتصال", footRights:"جميع الحقوق محفوظة"
+    }
+  };
+
+  let currentLang = localStorage.getItem('cc_lang') || 'fr';
+
+  function applyLang(lang){
+    currentLang = lang;
+    document.documentElement.lang = lang;
+    document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+    document.getElementById('btnFr').classList.toggle('active', lang === 'fr');
+    document.getElementById('btnAr').classList.toggle('active', lang === 'ar');
+    document.querySelectorAll('[data-i18n]').forEach(el => {
+      const key = el.getAttribute('data-i18n');
+      const val = translations[lang][key];
+      if(val !== undefined) el.innerHTML = val;
+    });
+    localStorage.setItem('cc_lang', lang);
+  }
+  function setLang(lang){ applyLang(lang); }
+
+  function toggleMenu(){
+    const m = document.getElementById('mobileMenu');
+    const b = document.getElementById('burger');
+    const open = m.classList.toggle('open');
+    b.setAttribute('aria-expanded', open ? 'true' : 'false');
+    b.innerHTML = open ? '<i class="fa-solid fa-xmark"></i>' : '<i class="fa-solid fa-bars"></i>';
+  }
+
+  window.addEventListener('scroll', () => {
+    document.getElementById('siteHeader').classList.toggle('scrolled', window.scrollY > 20);
+  });
+
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => { if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { threshold: .12 });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+  applyLang(currentLang);
+</script>
+</body>
+</html>

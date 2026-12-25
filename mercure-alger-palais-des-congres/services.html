@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Services — Mercure Alger Palais des Congrès</title>
+<meta name="description" content="Services du Mercure Alger Palais des Congrès : hébergement, congrès et séminaires, événements privés, restauration et accueil, à Aïn Benian, Alger.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Jost:wght@300;400;500;600&family=Noto+Kufi+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<style>
+:root{
+  --ink:#0d1b24;--ink-soft:#1d3242;--deep:#08202e;--gold:#c8a45d;--gold-soft:#e0c88f;
+  --sand:#f6f2ea;--sand-2:#efe8db;--white:#fff;--muted:#6f7c86;--line:rgba(13,27,36,.12);
+  --shadow:0 18px 45px -22px rgba(8,32,46,.45);--shadow-sm:0 8px 24px -14px rgba(8,32,46,.35);
+  --radius:18px;--maxw:1200px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--sand);color:var(--ink);font-family:'Jost',system-ui,sans-serif;font-weight:300;line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body[dir="rtl"]{font-family:'Noto Kufi Arabic','Jost',sans-serif}
+body[dir="rtl"] h1,body[dir="rtl"] h2,body[dir="rtl"] h3,body[dir="rtl"] h4{font-family:'Noto Kufi Arabic',serif}
+h1,h2,h3,h4{font-family:'Cormorant Garamond',serif;font-weight:500;line-height:1.15;color:var(--ink)}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.container{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 24px}
+.eyebrow{font-family:'Jost',sans-serif;font-size:.72rem;letter-spacing:.32em;text-transform:uppercase;color:var(--gold);font-weight:500}
+body[dir="rtl"] .eyebrow{letter-spacing:0;font-family:'Noto Kufi Arabic',sans-serif}
+.fade-up{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.fade-up.in{opacity:1;transform:none}
+
+.topbar{background:var(--deep);color:#d7e0e6;font-size:.78rem;letter-spacing:.08em;border-bottom:1px solid rgba(200,164,93,.25)}
+.topbar .container{display:flex;justify-content:space-between;align-items:center;min-height:38px;gap:16px}
+.topbar span{opacity:.85}
+.topbar i{color:var(--gold);margin-inline-end:8px}
+header.site-header{position:sticky;top:0;z-index:60;background:rgba(246,242,234,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line);transition:box-shadow .3s,background .3s}
+header.site-header.scrolled{box-shadow:0 10px 30px -22px rgba(8,32,46,.6);background:rgba(246,242,234,.96)}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;min-height:80px}
+.brand{display:flex;align-items:center;gap:14px}
+.brand-mark{width:46px;height:46px;flex:0 0 auto}
+.brand-text{display:flex;flex-direction:column;line-height:1.05}
+.brand-text b{font-family:'Cormorant Garamond',serif;font-size:1.16rem;font-weight:600;letter-spacing:.02em}
+.brand-text small{font-size:.6rem;letter-spacing:.3em;text-transform:uppercase;color:var(--muted)}
+body[dir="rtl"] .brand-text small{letter-spacing:0}
+nav.main-nav{display:flex;align-items:center;gap:6px}
+nav.main-nav a{position:relative;padding:10px 16px;font-size:.86rem;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft);font-weight:400;border-radius:999px;transition:color .25s}
+body[dir="rtl"] nav.main-nav a{letter-spacing:0;text-transform:none;font-size:.9rem}
+nav.main-nav a::after{content:"";position:absolute;left:50%;bottom:4px;width:0;height:1px;background:var(--gold);transform:translateX(-50%);transition:width .3s}
+nav.main-nav a:hover::after,nav.main-nav a.active::after{width:26px}
+nav.main-nav a:hover,nav.main-nav a.active{color:var(--ink)}
+.nav-actions{display:flex;align-items:center;gap:12px}
+.lang-switch{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;background:#fff}
+.lang-switch button{border:0;background:transparent;cursor:pointer;padding:7px 14px;font-family:inherit;font-size:.76rem;letter-spacing:.14em;color:var(--muted);transition:all .25s;font-weight:500}
+.lang-switch button[aria-pressed="true"]{background:var(--deep);color:var(--gold-soft)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 28px;border-radius:999px;font-size:.82rem;letter-spacing:.16em;text-transform:uppercase;font-weight:500;cursor:pointer;border:1px solid transparent;transition:transform .3s cubic-bezier(.2,.7,.2,1),box-shadow .3s,background .3s,color .3s}
+body[dir="rtl"] .btn{letter-spacing:0;text-transform:none;font-size:.9rem}
+.btn-gold{background:var(--gold);color:#0b1a24;box-shadow:0 12px 26px -14px rgba(200,164,93,.9)}
+.btn-gold:hover{transform:translateY(-2px);background:var(--gold-soft)}
+.btn-dark{background:var(--deep);color:#f2ebdc}
+.btn-dark:hover{transform:translateY(-2px);background:var(--ink-soft)}
+.btn-outline{border-color:rgba(13,27,36,.28);color:var(--ink)}
+.btn-outline:hover{border-color:var(--gold);background:rgba(200,164,93,.1);transform:translateY(-2px)}
+.btn-ghost-light{border-color:rgba(255,255,255,.45);color:#fff}
+.btn-ghost-light:hover{background:#fff;color:var(--deep);transform:translateY(-2px)}
+.nav-cta{padding:12px 22px}
+.burger{display:none;width:46px;height:46px;border:1px solid var(--line);border-radius:12px;background:#fff;cursor:pointer;position:relative}
+.burger span{position:absolute;left:13px;right:13px;height:1.5px;background:var(--ink);transition:.3s}
+.burger span:nth-child(1){top:16px}.burger span:nth-child(2){top:22px}.burger span:nth-child(3){top:28px}
+.burger.open span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.burger.open span:nth-child(2){opacity:0}
+.burger.open span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+.mobile-menu{position:fixed;inset:0;z-index:80;background:var(--deep);color:#eef3f6;display:flex;flex-direction:column;justify-content:center;padding:32px;transform:translateX(100%);transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.mobile-menu.open{transform:none}
+body[dir="rtl"] .mobile-menu{transform:translateX(-100%)}
+body[dir="rtl"] .mobile-menu.open{transform:none}
+.mobile-menu nav{display:flex;flex-direction:column;gap:6px;max-width:420px;width:100%;margin:0 auto}
+.mobile-menu nav a{font-family:'Cormorant Garamond',serif;font-size:2rem;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.12);transition:color .25s,padding-inline-start .3s}
+.mobile-menu nav a:hover{color:var(--gold-soft);padding-inline-start:10px}
+.mobile-close{position:absolute;top:26px;inset-inline-end:26px;background:none;border:1px solid rgba(255,255,255,.3);color:#fff;width:46px;height:46px;border-radius:50%;cursor:pointer;font-size:1.1rem}
+.mobile-menu .m-contact{margin:32px auto 0;max-width:420px;width:100%;color:#b9c7d1;font-size:.85rem;letter-spacing:.08em}
+.mobile-menu .m-contact div{margin-bottom:8px}
+.mobile-menu .m-contact i{color:var(--gold);width:20px}
+
+/* page hero */
+.page-hero{position:relative;overflow:hidden;background:var(--deep);color:#fff;padding:110px 0 96px}
+.page-hero .pbg{position:absolute;inset:0;z-index:0}
+.page-hero .pbg svg{width:100%;height:100%}
+.page-hero::after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(105deg,rgba(8,32,46,.94) 0%,rgba(8,32,46,.7) 55%,rgba(8,32,46,.35) 100%)}
+.page-hero .container{position:relative;z-index:2}
+.page-hero .eyebrow{color:var(--gold-soft);display:inline-flex;align-items:center;gap:12px;margin-bottom:20px}
+.page-hero .eyebrow::before{content:"";width:40px;height:1px;background:var(--gold)}
+.page-hero h1{font-size:clamp(2.4rem,5.4vw,4rem);color:#fff;font-weight:400;margin-bottom:20px;text-wrap:balance}
+.page-hero p{color:#c2d0da;max-width:64ch;font-size:1.04rem}
+.crumbs{margin-top:30px;display:flex;gap:10px;align-items:center;font-size:.76rem;letter-spacing:.16em;text-transform:uppercase;color:#8ea6b4}
+body[dir="rtl"] .crumbs{letter-spacing:0;text-transform:none}
+.crumbs a{color:#d6e2ea}
+.crumbs a:hover{color:var(--gold-soft)}
+
+section{padding:104px 0;position:relative}
+.sec-head{max-width:740px;margin-bottom:58px}
+.sec-head .eyebrow{display:block;margin-bottom:16px}
+.sec-head h2{font-size:clamp(2rem,4vw,3rem);font-weight:400;margin-bottom:16px}
+.sec-head p{color:var(--muted)}
+.divider-gold{width:64px;height:2px;background:var(--gold);margin-top:20px;border-radius:2px}
+
+/* service cards */
+.svc-section{background:#fff}
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.svc-card{background:linear-gradient(180deg,#fff,var(--sand));border:1px solid var(--line);border-radius:var(--radius);padding:38px 32px;position:relative;overflow:hidden;transition:transform .4s cubic-bezier(.2,.7,.2,1),box-shadow .4s,border-color .4s}
+.svc-card::before{content:"";position:absolute;top:0;inset-inline-start:0;width:100%;height:2px;background:linear-gradient(90deg,var(--gold),transparent);transform:scaleX(0);transform-origin:left;transition:transform .5s}
+body[dir="rtl"] .svc-card::before{transform-origin:right}
+.svc-card:hover{transform:translateY(-8px);box-shadow:var(--shadow);border-color:rgba(200,164,93,.45)}
+.svc-card:hover::before{transform:scaleX(1)}
+.svc-icon{width:58px;height:58px;border-radius:14px;background:var(--deep);display:flex;align-items:center;justify-content:center;margin-bottom:24px}
+.svc-icon svg{width:30px;height:30px}
+.svc-card h3{font-size:1.32rem;font-weight:600;margin-bottom:12px}
+.svc-card p{color:var(--muted);font-size:.94rem;margin-bottom:18px}
+.svc-tags{display:flex;flex-wrap:wrap;gap:8px}
+.svc-tags span{font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft);border:1px solid rgba(13,27,36,.14);border-radius:999px;padding:5px 12px;background:#fff}
+body[dir="rtl"] .svc-tags span{letter-spacing:0;text-transform:none;font-size:.78rem}
+
+/* process */
+.process{background:var(--sand)}
+.proc-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.proc{border:1px solid var(--line);border-radius:var(--radius);background:#fff;padding:34px 26px;transition:transform .4s,box-shadow .4s,border-color .4s}
+.proc:hover{transform:translateY(-7px);box-shadow:var(--shadow-sm);border-color:rgba(200,164,93,.5)}
+.proc .step{font-family:'Cormorant Garamond',serif;font-size:2rem;color:var(--gold);line-height:1;display:block;margin-bottom:16px}
+.proc h3{font-size:1.18rem;font-weight:600;margin-bottom:8px}
+.proc p{color:var(--muted);font-size:.92rem}
+
+/* highlight band */
+.highlight{background:var(--deep);color:#fff;overflow:hidden}
+.highlight .sec-head h2{color:#fff}
+.highlight .sec-head .eyebrow{color:var(--gold-soft)}
+.highlight .sec-head p{color:#b6c6d2}
+.hl-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.hl-list{display:grid;gap:16px}
+.hl-item{display:flex;gap:18px;padding:22px 24px;border-radius:14px;border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.03);transition:background .3s,border-color .3s,transform .3s}
+.hl-item:hover{background:rgba(200,164,93,.09);border-color:rgba(200,164,93,.45);transform:translateX(6px)}
+body[dir="rtl"] .hl-item:hover{transform:translateX(-6px)}
+.hl-item i{color:var(--gold);font-size:1.1rem;margin-top:5px}
+.hl-item b{display:block;font-family:'Cormorant Garamond',serif;font-size:1.22rem;font-weight:600;margin-bottom:4px;color:#fff}
+.hl-item p{color:#a9bcc8;font-size:.92rem}
+.hl-art svg{width:100%;height:auto;border-radius:var(--radius)}
+
+/* note */
+.note{background:var(--sand-2);padding:0}
+.note-inner{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:56px;max-width:940px;margin:0 auto;box-shadow:var(--shadow-sm);text-align:center}
+.note-inner h2{font-size:clamp(1.7rem,3vw,2.4rem);font-weight:400;margin-bottom:16px}
+.note-inner p{color:var(--muted);margin-bottom:28px}
+
+/* CTA */
+.cta-band{position:relative;overflow:hidden;background:var(--deep);color:#fff;padding:94px 0;text-align:center}
+.cta-band .bgart{position:absolute;inset:0;z-index:0;opacity:.55}
+.cta-band .container{position:relative;z-index:2;max-width:760px}
+.cta-band h2{color:#fff;font-size:clamp(2rem,4vw,3rem);font-weight:400;margin-bottom:18px}
+.cta-band p{color:#b6c6d2;margin-bottom:34px}
+.cta-actions{display:flex;justify-content:center;gap:14px;flex-wrap:wrap}
+
+footer.site-footer{background:#061a25;color:#9fb2bf;padding:74px 0 0}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:44px;padding-bottom:54px}
+.foot-brand{display:flex;align-items:center;gap:14px;margin-bottom:20px}
+.foot-brand b{font-family:'Cormorant Garamond',serif;font-size:1.2rem;color:#fff;font-weight:600}
+.foot-brand small{display:block;font-size:.6rem;letter-spacing:.28em;text-transform:uppercase;color:var(--gold)}
+.foot-col h4{color:#fff;font-size:.78rem;letter-spacing:.24em;text-transform:uppercase;font-family:'Jost',sans-serif;font-weight:500;margin-bottom:20px}
+body[dir="rtl"] .foot-col h4{letter-spacing:0;text-transform:none;font-family:'Noto Kufi Arabic',sans-serif}
+.foot-col ul{display:grid;gap:11px}
+.foot-col a{font-size:.9rem;color:#9fb2bf;transition:color .25s,padding-inline-start .25s}
+.foot-col a:hover{color:var(--gold-soft);padding-inline-start:6px}
+.foot-col p{font-size:.9rem;line-height:1.8}
+.foot-contact li{display:flex;gap:12px;font-size:.9rem;align-items:flex-start}
+.foot-contact i{color:var(--gold);margin-top:5px}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.1);padding:24px 0;display:flex;justify-content:space-between;align-items:center;gap:16px;font-size:.78rem;letter-spacing:.08em;color:#7d93a1;flex-wrap:wrap}
+
+@media(max-width:1024px){
+  .svc-grid{grid-template-columns:1fr 1fr}
+  .proc-grid{grid-template-columns:1fr 1fr}
+  .hl-grid{grid-template-columns:1fr;gap:44px}
+  .foot-grid{grid-template-columns:1fr 1fr;gap:36px}
+}
+@media(max-width:900px){nav.main-nav{display:none}.nav-cta{display:none}.burger{display:block}.topbar{display:none}}
+@media(max-width:640px){
+  section{padding:74px 0}
+  .page-hero{padding:84px 0 70px}
+  .svc-grid,.proc-grid{grid-template-columns:1fr}
+  .note-inner{padding:34px 22px}
+  .foot-grid{grid-template-columns:1fr}
+  .container{padding:0 18px}
+  .cta-actions .btn{width:100%}
+}
+</style>
+</head>
+<body dir="ltr">
+
+<div class="topbar">
+  <div class="container">
+    <span><i class="fa-solid fa-location-dot"></i><span data-i18n="top.address">RW28+7W Aïn Benian, Alger</span></span>
+    <span data-i18n="top.tagline">Hôtel &amp; Palais des Congrès — Alger</span>
+  </div>
+</div>
+
+<header class="site-header" id="siteHeader">
+  <div class="container nav-wrap">
+    <a href="index.html" class="brand" aria-label="Mercure Alger Palais des Congrès">
+      <svg class="brand-mark" viewBox="0 0 64 64" role="img" aria-label="Logo">
+        <defs><linearGradient id="lgB3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c8a45d"/><stop offset="1" stop-color="#8a6c34"/></linearGradient></defs>
+        <rect x="2" y="2" width="60" height="60" rx="16" fill="#08202e"/>
+        <rect x="2" y="2" width="60" height="60" rx="16" fill="none" stroke="url(#lgB3)" stroke-width="1.4"/>
+        <path d="M18 44V22l14 12 14-12v22" fill="none" stroke="#e0c88f" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M18 50h28" stroke="#c8a45d" stroke-width="1.6" stroke-linecap="round"/>
+        <circle cx="32" cy="16" r="2.2" fill="#c8a45d"/>
+      </svg>
+      <span class="brand-text"><b>Mercure Alger</b><small>Palais des Congrès</small></span>
+    </a>
+    <nav class="main-nav" aria-label="Navigation principale">
+      <a href="index.html" data-i18n="nav.home">Accueil</a>
+      <a href="about.html" data-i18n="nav.about">À propos</a>
+      <a href="services.html" class="active" data-i18n="nav.services">Services</a>
+      <a href="contact.html" data-i18n="nav.contact">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <div class="lang-switch" role="group" aria-label="Langue / اللغة">
+        <button type="button" data-lang="fr" aria-pressed="true">FR</button>
+        <button type="button" data-lang="ar" aria-pressed="false">AR</button>
+      </div>
+      <a href="contact.html" class="btn btn-gold nav-cta" data-i18n="nav.cta">Nous contacter</a>
+      <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+  <button class="mobile-close" id="mobileClose" aria-label="Fermer le menu"><i class="fa-solid fa-xmark"></i></button>
+  <nav aria-label="Menu mobile">
+    <a href="index.html" data-i18n="nav.home">Accueil</a>
+    <a href="about.html" data-i18n="nav.about">À propos</a>
+    <a href="services.html" data-i18n="nav.services">Services</a>
+    <a href="contact.html" data-i18n="nav.contact">Contact</a>
+  </nav>
+  <div class="m-contact">
+    <div><i class="fa-solid fa-location-dot"></i><span data-i18n="top.address">RW28+7W Aïn Benian, Alger</span></div>
+    <div><i class="fa-solid fa-globe"></i><span data-i18n="mobile.region">Aïn Benian — Alger, Algérie</span></div>
+  </div>
+</div>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <div class="pbg" aria-hidden="true">
+    <svg viewBox="0 0 1440 600" preserveAspectRatio="xMidYMid slice">
+      <defs>
+        <linearGradient id="sh1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b2b3d"/><stop offset="1" stop-color="#061a25"/></linearGradient>
+        <linearGradient id="sh2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c8a45d" stop-opacity=".4"/><stop offset="1" stop-color="#c8a45d" stop-opacity="0"/></linearGradient>
+      </defs>
+      <rect width="1440" height="600" fill="url(#sh1)"/>
+      <circle cx="1150" cy="110" r="270" fill="url(#sh2)"/>
+      <g stroke="#8fb4c6" stroke-opacity=".2" fill="none">
+        <path d="M0 400 H1440"/><path d="M0 450 H1440"/><path d="M0 500 H1440"/>
+      </g>
+      <!-- stylised halls -->
+      <g fill="none" stroke="#c8a45d" stroke-opacity=".35" stroke-width="1.4">
+        <path d="M120 420 V300 A60 60 0 0 1 240 300 V420"/>
+        <path d="M270 420 V320 A50 50 0 0 1 370 320 V420"/>
+        <path d="M400 420 V340 A40 40 0 0 1 480 340 V420"/>
+      </g>
+      <g fill="#0e3245">
+        <rect x="1000" y="330" width="140" height="150"/>
+        <rect x="1160" y="300" width="110" height="180"/>
+      </g>
+    </svg>
+  </div>
+  <div class="container">
+    <span class="eyebrow" data-i18n="phero.eyebrow">Services</span>
+    <h1 data-i18n="phero.title">Des espaces et un accueil pensés pour chaque moment</h1>
+    <p data-i18n="phero.lead">Hébergement, congrès, événements et restauration : découvrez l'ensemble de ce que notre établissement peut accompagner.</p>
+    <div class="crumbs">
+      <a href="index.html" data-i18n="nav.home">Accueil</a>
+      <span>/</span>
+      <span data-i18n="nav.services">Services</span>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="svc-section">
+  <div class="container">
+    <div class="sec-head fade-up">
+      <span class="eyebrow" data-i18n="svc.eyebrow">Nos domaines</span>
+      <h2 data-i18n="svc.title">Une offre organisée autour de l'hôtellerie et de l'événementiel</h2>
+      <p data-i18n="svc.lead">Les descriptions ci-dessous présentent les grandes familles de services associées à notre établissement. Pour les détails spécifiques, nos équipes restent à votre disposition.</p>
+      <div class="divider-gold"></div>
+    </div>
+
+    <div class="svc-grid">
+      <article class="svc-card fade-up">
+        <div class="svc-icon">
+          <svg viewBox="0 0 32 32" fill="none" stroke="#e0c88f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 22V12a3 3 0 0 1 3-3h12a3 3 0 0 1 3 3v10"/>
+            <path d="M4 22h24"/><path d="M22 14h3a3 3 0 0 1 3 3v5"/>
+            <circle cx="9" cy="22" r="1.4"/><path d="M2 25h28"/>
+          </svg>
+        </div>
+        <h3 data-i18n="s1.t">Hébergement</h3>
+        <p data-i18n="s1.d">Un accueil hôtelier pour les séjours professionnels et touristiques, pensé pour le repos entre deux rendez-vous ou pour une découverte de la côte algéroise.</p>
+        <div class="svc-tags">
+          <span data-i18n="s1.tag1">Séjours</span>
+          <span data-i18n="s1.tag2">Déplacements</span>
+          <span data-i18n="s1.tag3">Confort</span>
+        </div>
+      </article>
+
+      <article class="svc-card fade-up">
+        <div class="svc-icon">
+          <svg viewBox="0 0 32 32" fill="none" stroke="#e0c88f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="4" y="7" width="24" height="16" rx="2"/>
+            <path d="M12 23v3M20 23v3M9 28h14"/>
+            <path d="M10 12h12M10 16h8"/>
+          </svg>
+        </div>
+        <h3 data-i18n="s2.t">Congrès &amp; séminaires</h3>
+        <p data-i18n="s2.d">Des espaces permettant d'envisager conférences, assemblées et rencontres professionnelles, avec une organisation qui s'adapte au format de votre événement.</p>
+        <div class="svc-tags">
+          <span data-i18n="s2.tag1">Conférences</span>
+          <span data-i18n="s2.tag2">Réunions</span>
+          <span data-i18n="s2.tag3">Séminaires</span>
+        </div>
+      </article>
+
+      <article class="svc-card fade-up">
+        <div class="svc-icon">
+          <svg viewBox="0 0 32 32" fill="none" stroke="#e0c88f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M16 4l12 6v8c0 5-5 9-12 10-7-1-12-5-12-10v-8z"/>
+            <path d="M11 16l3.5 3.5L21 13"/>
+          </svg>
+        </div>
+        <h3 data-i18n="s3.t">Événements privés</h3>
+        <p data-i18n="s3.d">Réceptions, célébrations et rassemblements familiaux ou d'entreprise, dans un cadre calme et une ambiance soignée, adaptés à l'ampleur de votre projet.</p>
+        <div class="svc-tags">
+          <span data-i18n="s3.tag1">Réceptions</span>
+          <span data-i18n="s3.tag2">Célébrations</span>
+          <span data-i18n="s3.tag3">Rencontres</span>
+        </div>
+      </article>
+
+      <article class="svc-card fade-up">
+        <div class="svc-icon">
+          <svg viewBox="0 0 32 32" fill="none" stroke="#e0c88f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M7 26V12a5 5 0 0 1 10 0v14"/>
+            <path d="M7 18h10"/><path d="M17 26h8"/><path d="M21 26V10"/>
+            <path d="M19 10l2-4 2 4"/>
+          </svg>
+        </div>
+        <h3 data-i18n="s4.t">Restauration</h3>
+        <p data-i18n="s4.d">Une offre culinaire pensée pour accompagner les voyageurs, les pauses professionnelles et les moments partagés au sein de l'établissement.</p>
+        <div class="svc-tags">
+          <span data-i18n="s4.tag1">Repas</span>
+          <span data-i18n="s4.tag2">Pauses</span>
+          <span data-i18n="s4.tag3">Réceptions</span>
+        </div>
+      </article>
+
+      <article class="svc-card fade-up">
+        <div class="svc-icon">
+          <svg viewBox="0 0 32 32" fill="none" stroke="#e0c88f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="16" cy="16" r="11"/>
+            <path d="M16 9v7l5 3"/>
+          </svg>
+        </div>
+        <h3 data-i18n="s5.t">Accueil &amp; réception</h3>
+        <p data-i18n="s5.d">Une équipe disponible pour accompagner votre arrivée, faciliter vos déplacements et répondre à vos demandes pendant votre séjour ou votre événement.</p>
+        <div class="svc-tags">
+          <span data-i18n="s5.tag1">Réception</span>
+          <span data-i18n="s5.tag2">Assistance</span>
+          <span data-i18n="s5.tag3">Orientation</span>
+        </div>
+      </article>
+
+      <article class="svc-card fade-up">
+        <div class="svc-icon">
+          <svg viewBox="0 0 32 32" fill="none" stroke="#e0c88f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 20c0-6 5-10 11-10s11 4 11 10"/>
+            <path d="M5 20h22v3a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2z"/>
+            <path d="M16 10V6"/><circle cx="16" cy="5" r="1.4"/>
+          </svg>
+        </div>
+        <h3 data-i18n="s6.t">Cadre bord de mer</h3>
+        <p data-i18n="s6.d">La proximité de la Méditerranée offre un environnement apaisant, agréable à vivre pour les séjours comme pour les rendez-vous professionnels.</p>
+        <div class="svc-tags">
+          <span data-i18n="s6.tag1">Détente</span>
+          <span data-i18n="s6.tag2">Cadre</span>
+          <span data-i18n="s6.tag3">Sérénité</span>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="process">
+  <div class="container">
+    <div class="sec-head fade-up" style="margin-inline:auto;text-align:center">
+      <span class="eyebrow" data-i18n="proc.eyebrow">Comment nous travaillons</span>
+      <h2 data-i18n="proc.title">Une préparation claire, du premier échange à l'accueil</h2>
+      <div class="divider-gold" style="margin-inline:auto"></div>
+    </div>
+    <div class="proc-grid">
+      <div class="proc fade-up">
+        <span class="step">01</span>
+        <h3 data-i18n="proc1.t">Vous nous contactez</h3>
+        <p data-i18n="proc1.d">Vous décrivez votre besoin : un séjour, une réunion, un événement ou une question pratique.</p>
+      </div>
+      <div class="proc fade-up">
+        <span class="step">02</span>
+        <h3 data-i18n="proc2.t">Nous précisons ensemble</h3>
+        <p data-i18n="proc2.d">Nos équipes vous orientent vers les espaces et les formats les plus adaptés à votre demande.</p>
+      </div>
+      <div class="proc fade-up">
+        <span class="step">03</span>
+        <h3 data-i18n="proc3.t">Nous organisons</h3>
+        <p data-i18n="proc3.d">Une fois le cadre défini, l'organisation se met en place de manière coordonnée sur place.</p>
+      </div>
+      <div class="proc fade-up">
+        <span class="step">04</span>
+        <h3 data-i18n="proc4.t">Nous vous accueillons</h3>
+        <p data-i18n="proc4.d">Le jour venu, nos équipes assurent l'accueil et le bon déroulement de votre présence.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HIGHLIGHT -->
+<section class="highlight">
+  <div class="container">
+    <div class="sec-head fade-up">
+      <span class="eyebrow" data-i18n="hl.eyebrow">Bénéfices recherchés</span>
+      <h2 data-i18n="hl.title">Ce que nos clients apprécient dans ce type de cadre</h2>
+      <p data-i18n="hl.lead">Les avantages ci-dessous sont évoqués de manière générale, en lien avec la nature de notre activité.</p>
+      <div class="divider-gold"></div>
+    </div>
+    <div class="hl-grid">
+      <div class="hl-list">
+        <div class="hl-item fade-up">
+          <i class="fa-solid fa-check" aria-hidden="true"></i>
+          <div>
+            <b data-i18n="hl1.t">Un lieu unique</b>
+            <p data-i18n="hl1.d">Réunir hébergement et espaces d'événements sur un même site simplifie la logistique des rencontres professionnelles.</p>
+          </div>
+        </div>
+        <div class="hl-item fade-up">
+          <i class="fa-solid fa-check" aria-hidden="true"></i>
+          <div>
+            <b data-i18n="hl2.t">Un environnement clair</b>
+            <p data-i18n="hl2.d">Des espaces identifiables et une organisation lisible permettent aux participants de se repérer immédiatement.</p>
+          </div>
+        </div>
+        <div class="hl-item fade-up">
+          <i class="fa-solid fa-check" aria-hidden="true"></i>
+          <div>
+            <b data-i18n="hl3.t">Un cadre apaisant</b>
+            <p data-i18n="hl3.d">La proximité de la mer contribue à une atmosphère sereine, favorable aux échanges comme au repos.</p>
+          </div>
+        </div>
+        <div class="hl-item fade-up">
+          <i class="fa-solid fa-check" aria-hidden="true"></i>
+          <div>
+            <b data-i18n="hl4.t">Un accompagnement humain</b>
+            <p data-i18n="hl4.d">Nos équipes restent disponibles pour répondre à vos questions avant et pendant votre présence sur site.</p>
+          </div>
+        </div>
+      </div>
+      <div class="hl-art fade-up" aria-hidden="true">
+        <svg viewBox="0 0 520 500" role="img" aria-label="Illustration abstraite des bénéfices">
+          <defs>
+            <linearGradient id="h1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0e3245"/><stop offset="1" stop-color="#061a25"/></linearGradient>
+            <linearGradient id="h2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e0c88f"/><stop offset="1" stop-color="#b8914a"/></linearGradient>
+          </defs>
+          <rect width="520" height="500" rx="18" fill="url(#h1)"/>
+          <circle cx="260" cy="240" r="150" fill="none" stroke="url(#h2)" stroke-width="1.4" opacity=".7"/>
+          <circle cx="260" cy="240" r="100" fill="none" stroke="url(#h2)" stroke-width="1" opacity=".5"/>
+          <circle cx="260" cy="240" r="50" fill="none" stroke="url(#h2)" stroke-width="1.6"/>
+          <g stroke="#8fb4c6" stroke-opacity=".25">
+            <path d="M260 90 V390"/><path d="M110 240 H410"/>
+            <path d="M154 134 L366 346"/><path d="M366 134 L154 346"/>
+          </g>
+          <g fill="#e0c88f">
+            <circle cx="260" cy="240" r="6"/>
+            <circle cx="330" cy="170" r="4"/><circle cx="190" cy="310" r="4"/>
+            <circle cx="190" cy="170" r="3"/><circle cx="330" cy="310" r="3"/>
+          </g>
+          <g stroke="url(#h2)" stroke-width="1.2" opacity=".7">
+            <path d="M60 440 H460"/>
+            <path d="M60 458 H460"/>
+          </g>
+        </svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- NOTE -->
+<section class="note">
+  <div class="container">
+    <div class="note-inner fade-up">
+      <span class="eyebrow" data-i18n="note.eyebrow">Bon à savoir</span>
+      <h2 data-i18n="note.title">Des informations précises sur demande</h2>
+      <p data-i18n="note.lead">Les modalités détaillées des services et des espaces sont communiquées par nos équipes. Nous vous invitons à nous contacter pour confirmer ce qui correspond exactement à votre besoin.</p>
+      <a href="contact.html" class="btn btn-gold"><i class="fa-solid fa-envelope"></i><span data-i18n="note.btn">Poser une question</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-band">
+  <div class="bgart" aria-hidden="true">
+    <svg viewBox="0 0 1440 420" preserveAspectRatio="xMidYMid slice" style="width:100%;height:100%">
+      <defs><linearGradient id="cg3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c8a45d" stop-opacity=".35"/><stop offset="1" stop-color="#c8a45d" stop-opacity="0"/></linearGradient></defs>
+      <circle cx="1180" cy="70" r="250" fill="url(#cg3)"/>
+      <circle cx="200" cy="380" r="190" fill="url(#cg3)"/>
+      <g stroke="#c8a45d" stroke-opacity=".18" fill="none">
+        <path d="M0 210 Q 360 130 720 210 T 1440 210"/>
+        <path d="M0 260 Q 360 180 720 260 T 1440 260"/>
+      </g>
+    </svg>
+  </div>
+  <div class="container">
+    <h2 data-i18n="cta.title">Parlons de votre projet de séjour ou d'événement</h2>
+    <p data-i18n="cta.lead">Décrivez-nous votre besoin : nos équipes vous indiqueront l'organisation la plus adaptée.</p>
+    <div class="cta-actions">
+      <a href="contact.html" class="btn btn-gold"><i class="fa-solid fa-envelope"></i><span data-i18n="cta.btn1">Nous écrire</span></a>
+      <a href="about.html" class="btn btn-ghost-light"><span data-i18n="cta.btn2">À propos de nous</span></a>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">
+          <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
+            <rect x="2" y="2" width="60" height="60" rx="16" fill="#0d2b3a"/>
+            <rect x="2" y="2" width="60" height="60" rx="16" fill="none" stroke="#c8a45d" stroke-width="1.4"/>
+            <path d="M18 44V22l14 12 14-12v22" fill="none" stroke="#e0c88f" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M18 50h28" stroke="#c8a45d" stroke-width="1.6" stroke-linecap="round"/>
+            <circle cx="32" cy="16" r="2.2" fill="#c8a45d"/>
+          </svg>
+          <span><b>Mercure Alger</b><small>Palais des Congrès</small></span>
+        </div>
+        <p data-i18n="foot.about">Hôtel et palais des congrès à Aïn Benian, Alger. Un lieu pensé pour les séjours, les réunions professionnelles et les grands rendez-vous.</p>
+      </div>
+      <div class="foot-col">
+        <h4 data-i18n="foot.nav">Navigation</h4>
+        <ul>
+          <li><a href="index.html" data-i18n="nav.home">Accueil</a></li>
+          <li><a href="about.html" data-i18n="nav.about">À propos</a></li>
+          <li><a href="services.html" data-i18n="nav.services">Services</a></li>
+          <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4 data-i18n="foot.spaces">Espaces</h4>
+        <ul>
+          <li><a href="services.html" data-i18n="s1.t">Hébergement</a></li>
+          <li><a href="services.html" data-i18n="s2.t">Congrès &amp; séminaires</a></li>
+          <li><a href="services.html" data-i18n="s3.t">Événements privés</a></li>
+          <li><a href="services.html" data-i18n="s4.t">Restauration</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4 data-i18n="foot.contact">Contact</h4>
+        <ul class="foot-contact">
+          <li><i class="fa-solid fa-location-dot"></i><span>RW28+7W Aïn Benian</span></li>
+          <li><i class="fa-solid fa-globe"></i><span data-i18n="foot.region">Algérie</span></li>
+          <li><i class="fa-solid fa-star"></i><span>1299</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Mercure Alger Palais des Congrès</span>
+      <span data-i18n="foot.rights">Tous droits réservés</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+const I18N = {
+  fr: {
+    "top.address":"RW28+7W Aïn Benian, Alger",
+    "top.tagline":"Hôtel & Palais des Congrès — Alger",
+    "nav.home":"Accueil","nav.about":"À propos","nav.services":"Services","nav.contact":"Contact","nav.cta":"Nous contacter",
+    "mobile.region":"Aïn Benian — Alger, Algérie",
+    "phero.eyebrow":"Services",
+    "phero.title":"Des espaces et un accueil pensés pour chaque moment",
+    "phero.lead":"Hébergement, congrès, événements et restauration : découvrez l'ensemble de ce que notre établissement peut accompagner.",
+    "svc.eyebrow":"Nos domaines",
+    "svc.title":"Une offre organisée autour de l'hôtellerie et de l'événementiel",
+    "svc.lead":"Les descriptions ci-dessous présentent les grandes familles de services associées à notre établissement. Pour les détails spécifiques, nos équipes restent à votre disposition.",
+    "s1.t":"Hébergement","s1.d":"Un accueil hôtelier pour les séjours professionnels et touristiques, pensé pour le repos entre deux rendez-vous ou pour une découverte de la côte algéroise.",
+    "s1.tag1":"Séjours","s1.tag2":"Déplacements","s1.tag3":"Confort",
+    "s2.t":"Congrès & séminaires","s2.d":"Des espaces permettant d'envisager conférences, assemblées et rencontres professionnelles, avec une organisation qui s'adapte au format de votre événement.",
+    "s2.tag1":"Conférences","s2.tag2":"Réunions","s2.tag3":"Séminaires",
+    "s3.t":"Événements privés","s3.d":"Réceptions, célébrations et rassemblements familiaux ou d'entreprise, dans un cadre calme et une ambiance soignée, adaptés à l'ampleur de votre projet.",
+    "s3.tag1":"Réceptions","s3.tag2":"Célébrations","s3.tag3":"Rencontres",
+    "s4.t":"Restauration","s4.d":"Une offre culinaire pensée pour accompagner les voyageurs, les pauses professionnelles et les moments partagés au sein de l'établissement.",
+    "s4.tag1":"Repas","s4.tag2":"Pauses","s4.tag3":"Réceptions",
+    "s5.t":"Accueil & réception","s5.d":"Une équipe disponible pour accompagner votre arrivée, faciliter vos déplacements et répondre à vos demandes pendant votre séjour ou votre événement.",
+    "s5.tag1":"Réception","s5.tag2":"Assistance","s5.tag3":"Orientation",
+    "s6.t":"Cadre bord de mer","s6.d":"La proximité de la Méditerranée offre un environnement apaisant, agréable à vivre pour les séjours comme pour les rendez-vous professionnels.",
+    "s6.tag1":"Détente","s6.tag2":"Cadre","s6.tag3":"Sérénité",
+    "proc.eyebrow":"Comment nous travaillons",
+    "proc.title":"Une préparation claire, du premier échange à l'accueil",
+    "proc1.t":"Vous nous contactez","proc1.d":"Vous décrivez votre besoin : un séjour, une réunion, un événement ou une question pratique.",
+    "proc2.t":"Nous précisons ensemble","proc2.d":"Nos équipes vous orientent vers les espaces et les formats les plus adaptés à votre demande.",
+    "proc3.t":"Nous organisons","proc3.d":"Une fois le cadre défini, l'organisation se met en place de manière coordonnée sur place.",
+    "proc4.t":"Nous vous accueillons","proc4.d":"Le jour venu, nos équipes assurent l'accueil et le bon déroulement de votre présence.",
+    "hl.eyebrow":"Bénéfices recherchés",
+    "hl.title":"Ce que nos clients apprécient dans ce type de cadre",
+    "hl.lead":"Les avantages ci-dessous sont évoqués de manière générale, en lien avec la nature de notre activité.",
+    "hl1.t":"Un lieu unique","hl1.d":"Réunir hébergement et espaces d'événements sur un même site simplifie la logistique des rencontres professionnelles.",
+    "hl2.t":"Un environnement clair","hl2.d":"Des espaces identifiables et une organisation lisible permettent aux participants de se repérer immédiatement.",
+    "hl3.t":"Un cadre apaisant","hl3.d":"La proximité de la mer contribue à une atmosphère sereine, favorable aux échanges comme au repos.",
+    "hl4.t":"Un accompagnement humain","hl4.d":"Nos équipes restent disponibles pour répondre à vos questions avant et pendant votre présence sur site.",
+    "note.eyebrow":"Bon à savoir",
+    "note.title":"Des informations précises sur demande",
+    "note.lead":"Les modalités détaillées des services et des espaces sont communiquées par nos équipes. Nous vous invitons à nous contacter pour confirmer ce qui correspond exactement à votre besoin.",
+    "note.btn":"Poser une question",
+    "cta.title":"Parlons de votre projet de séjour ou d'événement",
+    "cta.lead":"Décrivez-nous votre besoin : nos équipes vous indiqueront l'organisation la plus adaptée.",
+    "cta.btn1":"Nous écrire","cta.btn2":"À propos de nous",
+    "foot.about":"Hôtel et palais des congrès à Aïn Benian, Alger. Un lieu pensé pour les séjours, les réunions professionnelles et les grands rendez-vous.",
+    "foot.nav":"Navigation","foot.spaces":"Espaces","foot.contact":"Contact","foot.region":"Algérie","foot.rights":"Tous droits réservés"
+  },
+  ar: {
+    "top.address":"RW28+7W عين بنيان، الجزائر",
+    "top.tagline":"فندق وقصر المؤتمرات — الجزائر",
+    "nav.home":"الرئيسية","nav.about":"من نحن","nav.services":"الخدمات","nav.contact":"اتصل بنا","nav.cta":"تواصل معنا",
+    "mobile.region":"عين بنيان — الجزائر",
+    "phero.eyebrow":"الخدمات",
+    "phero.title":"فضاءات واستقبال مصممان لكل لحظة",
+    "phero.lead":"إقامة، مؤتمرات، فعاليات ومطاعم: تعرّفوا على كل ما يمكن أن ترافقه مؤسستنا.",
+    "svc.eyebrow":"مجالاتنا",
+    "svc.title":"عرض منظم حول الفندقة وتنظيم الفعاليات",
+    "svc.lead":"الوصف أدناه يقدم أهم عائلات الخدمات المرتبطة بمؤسستنا. للتفاصيل الدقيقة، تبقى فرقنا في خدمتكم.",
+    "s1.t":"الإقامة","s1.d":"استقبال فندقي للرحلات المهنية والسياحية، مصمم للراحة بين موعدين أو لاكتشاف الساحل الجزائري.",
+    "s1.tag1":"إقامات","s1.tag2":"تنقلات","s1.tag3":"راحة",
+    "s2.t":"المؤتمرات والندوات","s2.d":"فضاءات تسمح بتصور مؤتمرات وجلسات ولقاءات مهنية، بتنظيم يتلاءم مع صيغة فعاليتكم.",
+    "s2.tag1":"مؤتمرات","s2.tag2":"اجتماعات","s2.tag3":"ندوات",
+    "s3.t":"الفعاليات الخاصة","s3.d":"استقبالات واحتفالات ولقاءات عائلية أو مهنية، في إطار هادئ وأجواء مدروسة تناسب حجم مشروعكم.",
+    "s3.tag1":"استقبالات","s3.tag2":"احتفالات","s3.tag3":"لقاءات",
+    "s4.t":"المطاعم","s4.d":"عرض طهي مصمم لمرافقة المسافرين وفترات الراحة المهنية واللحظات المشتركة داخل المؤسسة.",
+    "s4.tag1":"وجبات","s4.tag2":"فترات راحة","s4.tag3":"استقبالات",
+    "s5.t":"الاستقبال والخدمة","s5.d":"فريق متوفر لمرافقة وصولكم وتسهيل تنقلاتكم والرد على طلباتكم خلال الإقامة أو الفعالية.",
+    "s5.tag1":"استقبال","s5.tag2":"مساعدة","s5.tag3":"توجيه",
+    "s6.t":"إطار مطل على البحر","s6.d":"القرب من البحر المتوسط يوفر بيئة هادئة ومريحة للإقامات والمواعيد المهنية.",
+    "s6.tag1":"استرخاء","s6.tag2":"إطار","s6.tag3":"هدوء",
+    "proc.eyebrow":"كيف نعمل",
+    "proc.title":"تحضير واضح من أول اتصال حتى الاستقبال",
+    "proc1.t":"تتواصلون معنا","proc1.d":"تصفون حاجتكم: إقامة، اجتماع، فعالية أو سؤال عملي.",
+    "proc2.t":"نوضح معاً","proc2.d":"توجهكم فرقنا نحو الفضاءات والصيغ الأنسب لطلبكم.",
+    "proc3.t":"ننظم","proc3.d":"بعد تحديد الإطار، يتم التنظيم بشكل منسق على عين المكان.",
+    "proc4.t":"نستقبلكم","proc4.d":"يوم الموعد، تتولى فرقنا الاستقبال وحسن سير حضوركم.",
+    "hl.eyebrow":"فوائد منتظرة",
+    "hl.title":"ما يقدّره عملاؤنا في هذا النوع من الإطار",
+    "hl.lead":"المزايا الواردة أدناه مذكورة بصفة عامة، بالنظر إلى طبيعة نشاطنا.",
+    "hl1.t":"مكان واحد","hl1.d":"جمع الإقامة وفضاءات الفعاليات في موقع واحد يسهّل تنظيم اللقاءات المهنية.",
+    "hl2.t":"بيئة واضحة","hl2.d":"فضاءات محددة وتنظيم مفهوم يسمح للمشاركين بالتوجّه بسهولة.",
+    "hl3.t":"إطار هادئ","hl3.d":"القرب من البحر يساهم في أجواء ساكنة، ملائمة للتبادل والراحة.",
+    "hl4.t":"مرافقة إنسانية","hl4.d":"تبقى فرقنا متوفرة للرد على أسئلتكم قبل حضوركم وأثناءه.",
+    "note.eyebrow":"للعلم",
+    "note.title":"معلومات دقيقة عند الطلب",
+    "note.lead":"التفاصيل الخاصة بالخدمات والفضاءات تقدمها فرقنا. ندعوكم للتواصل معنا لتأكيد ما يناسب حاجتكم بدقة.",
+    "note.btn":"اطرح سؤالاً",
+    "cta.title":"لنتحدث عن مشروع إقامتكم أو فعاليتكم",
+    "cta.lead":"صفوا لنا حاجتكم: ستوجهكم فرقنا نحو التنظيم الأنسب.",
+    "cta.btn1":"راسلنا","cta.btn2":"من نحن",
+    "foot.about":"فندق وقصر مؤتمرات في عين بنيان، الجزائر. مكان مصمم للإقامة والاجتماعات المهنية والمواعيد الكبرى.",
+    "foot.nav":"التنقل","foot.spaces":"الفضاءات","foot.contact":"التواصل","foot.region":"الجزائر","foot.rights":"جميع الحقوق محفوظة"
+  }
+};
+function applyLang(lang){
+  const d = I18N[lang];
+  document.documentElement.lang = lang;
+  document.documentElement.dir = (lang==='ar')?'rtl':'ltr';
+  document.body.dir = (lang==='ar')?'rtl':'ltr';
+  document.querySelectorAll('[data-i18n]').forEach(el=>{ const k=el.getAttribute('data-i18n'); if(d[k]!==undefined) el.textContent=d[k]; });
+  document.querySelectorAll('[data-i18n-html]').forEach(el=>{ const k=el.getAttribute('data-i18n-html'); if(d[k]!==undefined) el.innerHTML=d[k]; });
+  document.querySelectorAll('.lang-switch button').forEach(b=>b.setAttribute('aria-pressed', b.dataset.lang===lang?'true':'false'));
+  try{ localStorage.setItem('mp_lang',lang); }catch(e){}
+}
+document.querySelectorAll('.lang-switch button').forEach(b=>b.addEventListener('click',()=>applyLang(b.dataset.lang)));
+let stored='fr'; try{ stored=localStorage.getItem('mp_lang')||'fr'; }catch(e){} if(!I18N[stored]) stored='fr'; applyLang(stored);
+
+const header=document.getElementById('siteHeader');
+window.addEventListener('scroll',()=>header.classList.toggle('scrolled',window.scrollY>20),{passive:true});
+
+const burger=document.getElementById('burger'), mobileMenu=document.getElementById('mobileMenu'), mobileClose=document.getElementById('mobileClose');
+function openMenu(){mobileMenu.classList.add('open');mobileMenu.setAttribute('aria-hidden','false');burger.setAttribute('aria-expanded','true');burger.classList.add('open');document.body.style.overflow='hidden';}
+function closeMenu(){mobileMenu.classList.remove('open');mobileMenu.setAttribute('aria-hidden','true');burger.setAttribute('aria-expanded','false');burger.classList.remove('open');document.body.style.overflow='';}
+burger.addEventListener('click',()=>mobileMenu.classList.contains('open')?closeMenu():openMenu());
+mobileClose.addEventListener('click',closeMenu);
+mobileMenu.querySelectorAll('a').forEach(a=>a.addEventListener('click',closeMenu));
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMenu();});
+
+const io=new IntersectionObserver(en=>{en.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}})},{threshold:.12,rootMargin:'0px 0px -40px 0px'});
+document.querySelectorAll('.fade-up').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>

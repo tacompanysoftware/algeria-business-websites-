@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>À propos — HKPrint, agence de publicité à Ain Benian</title>
+<meta name="description" content="Découvrez HKPrint, agence de publicité à Ain Benian : notre approche, nos valeurs et notre expertise en communication visuelle.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600&family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<style>
+:root{
+  --ink:#0b0d12;--ink-2:#12151d;--paper:#f6f4ef;--paper-2:#ffffff;--muted:#6b7280;
+  --line:rgba(11,13,18,.10);--accent:#ff3b30;--accent-2:#ff8a3d;--accent-3:#1b6bff;
+  --radius:20px;--shadow-sm:0 2px 10px rgba(11,13,18,.06);--shadow-md:0 14px 44px rgba(11,13,18,.10);
+  --shadow-lg:0 30px 80px rgba(11,13,18,.16);--max:1200px;
+  --ff-display:'Sora',system-ui,sans-serif;--ff-body:'Inter',system-ui,sans-serif;
+}
+html[dir="rtl"]{--ff-display:'Tajawal','Sora',system-ui,sans-serif;--ff-body:'Tajawal','Inter',system-ui,sans-serif;}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--ff-body);background:var(--paper);color:var(--ink);line-height:1.65;font-size:16.5px;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img,svg{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+:focus-visible{outline:3px solid var(--accent-3);outline-offset:3px;border-radius:6px}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 24px}
+h1,h2,h3,h4{font-family:var(--ff-display);font-weight:700;line-height:1.12;letter-spacing:-.02em}
+h1{font-size:clamp(2.1rem,5vw,3.6rem)}
+h2{font-size:clamp(1.8rem,3.6vw,2.7rem)}
+h3{font-size:clamp(1.1rem,1.8vw,1.3rem)}
+p{color:#384050}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-family:var(--ff-display);font-size:.72rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);background:rgba(255,59,48,.08);padding:8px 16px;border-radius:100px;border:1px solid rgba(255,59,48,.18)}
+html[dir="rtl"] .eyebrow{letter-spacing:0}
+.section{padding:clamp(60px,8vw,110px) 0}
+.section-head{max-width:740px;margin-bottom:clamp(34px,5vw,56px)}
+.section-head p{margin-top:18px;font-size:1.05rem;color:var(--muted)}
+.section-head h2{margin-top:18px}
+
+.site-header{position:sticky;top:0;z-index:100;background:rgba(246,244,239,.82);backdrop-filter:blur(18px) saturate(180%);border-bottom:1px solid var(--line);transition:box-shadow .3s ease,background .3s ease}
+.site-header.scrolled{box-shadow:0 8px 30px rgba(11,13,18,.08);background:rgba(246,244,239,.94)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:76px;gap:20px}
+.brand{display:flex;align-items:center;gap:12px;flex-shrink:0}
+.brand-mark{width:42px;height:42px;flex:0 0 auto}
+.brand-text{display:flex;flex-direction:column;line-height:1}
+.brand-text strong{font-family:var(--ff-display);font-size:1.16rem;font-weight:800;letter-spacing:-.03em}
+.brand-text span{font-size:.63rem;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);margin-top:3px}
+html[dir="rtl"] .brand-text span{letter-spacing:0}
+.nav-links{display:flex;align-items:center;gap:4px;list-style:none}
+.nav-links a{display:block;padding:10px 16px;border-radius:100px;font-size:.92rem;font-weight:500;color:#2a3240;transition:background .25s ease}
+.nav-links a:hover{background:rgba(11,13,18,.06)}
+.nav-links a.active{background:var(--ink);color:#fff}
+.nav-actions{display:flex;align-items:center;gap:10px}
+.lang-switch{display:flex;align-items:center;background:rgba(11,13,18,.06);border-radius:100px;padding:4px;gap:2px}
+.lang-switch button{padding:6px 14px;border-radius:100px;font-size:.78rem;font-weight:700;font-family:var(--ff-display);letter-spacing:.05em;color:#5b6472;transition:all .25s ease}
+.lang-switch button.on{background:var(--ink);color:#fff;box-shadow:var(--shadow-sm)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-family:var(--ff-display);font-weight:600;font-size:.94rem;padding:14px 26px;border-radius:100px;transition:transform .25s ease,box-shadow .25s ease,background .25s ease;white-space:nowrap}
+.btn-primary{background:var(--ink);color:#fff;box-shadow:0 10px 26px rgba(11,13,18,.22)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 36px rgba(11,13,18,.3)}
+.btn-accent{background:linear-gradient(135deg,var(--accent),var(--accent-2));color:#fff;box-shadow:0 10px 26px rgba(255,59,48,.3)}
+.btn-accent:hover{transform:translateY(-2px);box-shadow:0 16px 38px rgba(255,59,48,.42)}
+.btn-ghost{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
+.btn-ghost:hover{background:#fff;border-color:rgba(11,13,18,.25);transform:translateY(-2px)}
+.burger{display:none;width:46px;height:46px;border-radius:14px;background:rgba(11,13,18,.06);align-items:center;justify-content:center;font-size:1.1rem}
+.mobile-panel{display:none;overflow:hidden;max-height:0;transition:max-height .4s cubic-bezier(.4,0,.2,1);background:rgba(246,244,239,.98);border-top:0 solid var(--line)}
+.mobile-panel.open{max-height:520px;border-top-width:1px}
+.mobile-panel ul{list-style:none;padding:16px 24px 24px;display:flex;flex-direction:column;gap:4px}
+.mobile-panel a{display:block;padding:14px 16px;border-radius:14px;font-weight:600;font-family:var(--ff-display)}
+.mobile-panel a.active{background:var(--ink);color:#fff}
+.mobile-panel a:hover{background:rgba(11,13,18,.06)}
+
+/* PAGE HERO */
+.page-hero{position:relative;padding:clamp(48px,7vw,84px) 0 clamp(56px,8vw,90px);overflow:hidden}
+.page-hero-bg{position:absolute;inset:0;z-index:0;pointer-events:none}
+.page-hero .wrap{position:relative;z-index:1}
+.page-hero h1{margin:22px 0 20px;max-width:16ch}
+.page-hero p{font-size:clamp(1rem,1.5vw,1.14rem);color:#4a5261;max-width:62ch}
+
+/* VALUES GRID */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:32px 28px;box-shadow:var(--shadow-sm);transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s ease,border-color .35s ease;height:100%}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-md);border-color:rgba(11,13,18,.17)}
+.card-icon{width:56px;height:56px;border-radius:16px;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,rgba(255,59,48,.1),rgba(255,138,61,.14));color:var(--accent);font-size:1.35rem;margin-bottom:22px}
+.card h3{margin-bottom:12px}
+.card p{font-size:.95rem;color:#5a6272}
+
+/* SPLIT */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,5vw,72px);align-items:center}
+.split-art{background:#fff;border:1px solid var(--line);border-radius:28px;padding:26px;box-shadow:var(--shadow-md)}
+.split-art svg{width:100%;height:auto}
+.feature-list{list-style:none;display:flex;flex-direction:column;gap:20px;margin-top:28px}
+.feature-list li{display:flex;gap:16px;align-items:flex-start}
+.feature-list .tick{flex:0 0 auto;width:30px;height:30px;border-radius:10px;display:flex;align-items:center;justify-content:center;background:var(--ink);color:#fff;font-size:.76rem;margin-top:2px}
+.feature-list strong{display:block;font-family:var(--ff-display);font-size:1rem;margin-bottom:3px}
+.feature-list p{font-size:.92rem;color:var(--muted)}
+
+/* EXPERTISE STRIP */
+.expertise{background:var(--ink);color:#fff;border-radius:30px;padding:clamp(38px,5vw,64px);position:relative;overflow:hidden}
+.expertise:before{content:"";position:absolute;inset:-30% -10% auto auto;width:480px;height:480px;border-radius:50%;background:radial-gradient(circle,rgba(255,59,48,.3),transparent 65%)}
+.expertise > *{position:relative;z-index:1}
+.expertise h2{color:#fff}
+.expertise .section-head p{color:rgba(255,255,255,.65)}
+.exp-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:40px}
+.exp-item{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:24px}
+.exp-item i{color:var(--accent);font-size:1.3rem;margin-bottom:14px;display:block}
+.exp-item strong{display:block;font-family:var(--ff-display);font-size:1rem;color:#fff;margin-bottom:6px}
+.exp-item span{font-size:.86rem;color:rgba(255,255,255,.6)}
+
+/* CTA */
+.cta-band{padding:clamp(56px,7vw,88px) 0}
+.cta-inner{position:relative;overflow:hidden;border-radius:30px;padding:clamp(40px,6vw,72px);background:linear-gradient(135deg,#fff,#f0ede6);border:1px solid var(--line);text-align:center}
+.cta-inner h2{max-width:22ch;margin:0 auto 18px}
+.cta-inner p{max-width:60ch;margin:0 auto 30px;color:var(--muted)}
+
+/* FOOTER */
+.site-footer{background:var(--ink);color:rgba(255,255,255,.72);padding:clamp(48px,6vw,72px) 0 28px}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:44px}
+.site-footer h4{font-family:var(--ff-display);color:#fff;font-size:.82rem;letter-spacing:.16em;text-transform:uppercase;margin-bottom:18px}
+html[dir="rtl"] .site-footer h4{letter-spacing:0}
+.footer-brand p{font-size:.92rem;margin-top:16px;max-width:38ch;color:rgba(255,255,255,.6)}
+.footer-links{list-style:none;display:flex;flex-direction:column;gap:11px;font-size:.94rem}
+.footer-links a:hover{color:#fff}
+.footer-contact{list-style:none;display:flex;flex-direction:column;gap:14px;font-size:.94rem}
+.footer-contact li{display:flex;gap:12px;align-items:flex-start}
+.footer-contact i{color:var(--accent);margin-top:4px}
+.footer-bottom{margin-top:44px;padding-top:24px;border-top:1px solid rgba(255,255,255,.1);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:.84rem;color:rgba(255,255,255,.45)}
+
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s cubic-bezier(.2,.8,.2,1),transform .7s cubic-bezier(.2,.8,.2,1)}
+.reveal.in{opacity:1;transform:none}
+
+@media (max-width:1000px){
+  .nav-links,.nav-actions .btn{display:none}
+  .burger{display:flex}
+  .mobile-panel{display:block}
+  .split{grid-template-columns:1fr}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .exp-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  .wrap{padding:0 18px}
+  .grid-3,.grid-2,.exp-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr;gap:34px}
+  .card{padding:26px 22px}
+}
+</style>
+</head>
+<body>
+
+<header class="site-header" id="header">
+  <div class="wrap">
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="index.html" class="brand" aria-label="HKPrint — accueil">
+        <svg class="brand-mark" viewBox="0 0 48 48" role="img" aria-label="Logo HKPrint">
+          <defs>
+            <linearGradient id="bmAbout" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#ff3b30"/><stop offset="1" stop-color="#ff8a3d"/>
+            </linearGradient>
+          </defs>
+          <rect x="1.5" y="1.5" width="45" height="45" rx="13" fill="#0b0d12"/>
+          <path d="M14 13v22M14 24h9M23 13v22" stroke="url(#bmAbout)" stroke-width="3.4" stroke-linecap="round"/>
+          <path d="M31 13v22" stroke="#fff" stroke-width="3.4" stroke-linecap="round"/>
+          <path d="M31 24l7-11M31 24l7 11" stroke="#fff" stroke-width="3.4" stroke-linecap="round"/>
+        </svg>
+        <span class="brand-text">
+          <strong>HKPrint</strong>
+          <span data-i18n="brandSub">Agence de publicité</span>
+        </span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html" data-i18n="navHome">Accueil</a></li>
+        <li><a href="about.html" class="active" data-i18n="navAbout">À propos</a></li>
+        <li><a href="services.html" data-i18n="navServices">Services</a></li>
+        <li><a href="contact.html" data-i18n="navContact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <div class="lang-switch" role="group" aria-label="Langue / اللغة">
+          <button type="button" class="on" data-lang="fr" aria-pressed="true">FR</button>
+          <button type="button" data-lang="ar" aria-pressed="false">AR</button>
+        </div>
+        <a href="contact.html" class="btn btn-primary" data-i18n="navCta">Nous contacter</a>
+        <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="mobilePanel">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </nav>
+  </div>
+  <div class="mobile-panel" id="mobilePanel">
+    <ul>
+      <li><a href="index.html" data-i18n="navHome">Accueil</a></li>
+      <li><a href="about.html" class="active" data-i18n="navAbout">À propos</a></li>
+      <li><a href="services.html" data-i18n="navServices">Services</a></li>
+      <li><a href="contact.html" data-i18n="navContact">Contact</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <svg class="page-hero-bg" viewBox="0 0 1440 560" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <defs>
+        <linearGradient id="ah1" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#ff3b30" stop-opacity=".12"/><stop offset="1" stop-color="#ff8a3d" stop-opacity="0"/>
+        </linearGradient>
+        <linearGradient id="ah2" x1="1" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#1b6bff" stop-opacity=".12"/><stop offset="1" stop-color="#1b6bff" stop-opacity="0"/>
+        </linearGradient>
+      </defs>
+      <circle cx="1220" cy="120" r="300" fill="url(#ah1)"/>
+      <circle cx="120" cy="420" r="280" fill="url(#ah2)"/>
+      <path d="M0 460 C 300 400 560 520 900 460 C1150 420 1300 470 1440 440 L1440 560 L0 560 Z" fill="#fff" fill-opacity=".55"/>
+    </svg>
+    <div class="wrap">
+      <span class="eyebrow reveal"><i class="fa-solid fa-circle-info"></i><span data-i18n="aHeroEyebrow">À propos de HKPrint</span></span>
+      <h1 class="reveal" data-i18n="aHeroTitle">Une agence de publicité proche de vous</h1>
+      <p class="reveal" data-i18n="aHeroLead">
+        HKPrint est une agence de publicité implantée à Ain Benian, dans la wilaya d'Alger. Nous accompagnons les entreprises et leurs projets de communication visuelle avec une approche simple : écouter, concevoir, imprimer et livrer.
+      </p>
+    </div>
+  </section>
+
+  <!-- INTRO SPLIT -->
+  <section class="section" style="padding-top:0">
+    <div class="wrap split">
+      <div>
+        <span class="eyebrow reveal"><i class="fa-solid fa-bullseye"></i><span data-i18n="aIntroEyebrow">Notre métier</span></span>
+        <h2 class="reveal" style="margin-top:18px" data-i18n="aIntroTitle">Donner une forme claire à votre communication</h2>
+        <p class="reveal" style="margin-top:18px" data-i18n="aIntroP1">
+          La publicité ne se résume pas à un imprimé : c'est la manière dont votre activité est vue, comprise et retenue. HKPrint intervient sur la création graphique, la signalétique et la production de supports imprimés, avec le souci constant de la lisibilité et de la cohérence.
+        </p>
+        <p class="reveal" style="margin-top:16px" data-i18n="aIntroP2">
+          Nous travaillons avec des structures de toutes tailles, du commerce de quartier à l'entreprise, en adaptant nos propositions à votre besoin réel et à vos contraintes pratiques.
+        </p>
+        <ul class="feature-list">
+          <li class="reveal">
+            <span class="tick"><i class="fa-solid fa-comment-dots"></i></span>
+            <div>
+              <strong data-i18n="aF1t">Un échange direct</strong>
+              <p data-i18n="aF1d">Vous parlez à des personnes qui connaissent le métier, pas à un service impersonnel.</p>
+            </div>
+          </li>
+          <li class="reveal">
+            <span class="tick"><i class="fa-solid fa-diagram-project"></i></span>
+            <div>
+              <strong data-i18n="aF2t">Un projet structuré</strong>
+              <p data-i18n="aF2d">Des étapes claires : brief, proposition, validation, production et livraison.</p>
+            </div>
+          </li>
+          <li class="reveal">
+            <span class="tick"><i class="fa-solid fa-magnifying-glass-chart"></i></span>
+            <div>
+              <strong data-i18n="aF3t">Une attention au détail</strong>
+              <p data-i18n="aF3d">Typographie, contrastes, proportions et finitions : tout compte pour un rendu crédible.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <div class="split-art reveal">
+        <svg viewBox="0 0 520 520" role="img" aria-label="Illustration abstraite d'une agence créative">
+          <defs>
+            <linearGradient id="av1" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#ff3b30"/><stop offset="1" stop-color="#ff8a3d"/>
+            </linearGradient>
+            <linearGradient id="av2" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#1b6bff"/><stop offset="1" stop-color="#8fbcff"/>
+            </linearGradient>
+            <filter id="asf" x="-30%" y="-30%" width="160%" height="160%">
+              <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#0b0d12" flood-opacity=".14"/>
+            </filter>
+          </defs>
+
+          <circle cx="260" cy="260" r="236" fill="#f6f4ef"/>
+          <circle cx="260" cy="260" r="236" fill="none" stroke="#0b0d12" stroke-opacity=".07"/>
+
+          <!-- Central brand card -->
+          <g filter="url(#asf)">
+            <rect x="122" y="106" width="276" height="308" rx="24" fill="#fff" stroke="#0b0d12" stroke-opacity=".07"/>
+            <rect x="150" y="134" width="120" height="120" rx="22" fill="url(#av1)"/>
+            <path d="M186 194h48M210 170v48" stroke="#fff" stroke-width="7" stroke-linecap="round"/>
+            <circle cx="330" cy="164" r="26" fill="url(#av2)" opacity=".9"/>
+            <rect x="150" y="278" width="164" height="14" rx="7" fill="#0b0d12" opacity=".82"/>
+            <rect x="150" y="304" width="212" height="10" rx="5" fill="#0b0d12" opacity=".16"/>
+            <rect x="150" y="324" width="140" height="10" rx="5" fill="#0b0d12" opacity=".16"/>
+            <rect x="150" y="358" width="98" height="30" rx="15" fill="#0b0d12"/>
+            <rect x="172" y="370" width="54" height="6" rx="3" fill="#fff" opacity=".85"/>
+          </g>
+
+          <!-- Small bubble left -->
+          <g filter="url(#asf)" transform="translate(44 300)">
+            <rect x="0" y="0" width="112" height="80" rx="18" fill="#0b0d12"/>
+            <rect x="18" y="20" width="60" height="9" rx="4.5" fill="#fff" opacity=".85"/>
+            <rect x="18" y="38" width="76" height="7" rx="3.5" fill="#fff" opacity=".32"/>
+            <rect x="18" y="54" width="44" height="7" rx="3.5" fill="#ff3b30" opacity=".9"/>
+          </g>
+
+          <!-- small circle top -->
+          <g transform="translate(390 60)">
+            <circle cx="34" cy="34" r="34" fill="url(#av1)" opacity=".14"/>
+            <circle cx="34" cy="34" r="15" fill="url(#av1)"/>
+          </g>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- VALUES -->
+  <section class="section" style="padding-top:clamp(20px,4vw,40px)">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow"><i class="fa-solid fa-heart"></i><span data-i18n="aValEyebrow">Nos valeurs</span></span>
+        <h2 data-i18n="aValTitle">Ce qui guide notre travail au quotidien</h2>
+        <p data-i18n="aValLead">Des principes simples, appliqués à chaque projet, quel que soit son format ou sa taille.</p>
+      </div>
+
+      <div class="grid-3">
+        <article class="card reveal">
+          <div class="card-icon"><i class="fa-solid fa-handshake-angle"></i></div>
+          <h3 data-i18n="av1t">Proximité</h3>
+          <p data-i18n="av1d">Nous restons disponibles et accessibles. Un projet se construit dans le dialogue, avec des retours clairs à chaque étape.</p>
+        </article>
+        <article class="card reveal">
+          <div class="card-icon"><i class="fa-solid fa-crosshairs"></i></div>
+          <h3 data-i18n="av2t">Précision</h3>
+          <p data-i18n="av2d">Un support imprimé doit être lisible et juste. Nous vérifions les dimensions, les couleurs et les finitions avant production.</p>
+        </article>
+        <article class="card reveal">
+          <div class="card-icon"><i class="fa-solid fa-lightbulb"></i></div>
+          <h3 data-i18n="av3t">Créativité utile</h3>
+          <p data-i18n="av3d">Une bonne idée graphique sert votre message. Nous privilégions la clarté plutôt que l'effet gratuit.</p>
+        </article>
+        <article class="card reveal">
+          <div class="card-icon"><i class="fa-solid fa-clock"></i></div>
+          <h3 data-i18n="av4t">Rigueur</h3>
+          <p data-i18n="av4d">Un planning respecté et un travail bien fait, parce que vos échéances sont importantes pour vous.</p>
+        </article>
+        <article class="card reveal">
+          <div class="card-icon"><i class="fa-solid fa-layer-group"></i></div>
+          <h3 data-i18n="av5t">Cohérence</h3>
+          <p data-i18n="av5d">Vos supports doivent se ressembler et se renforcer mutuellement, sur le papier comme sur vos supports extérieurs.</p>
+        </article>
+        <article class="card reveal">
+          <div class="card-icon"><i class="fa-solid fa-shield-halved"></i></div>
+          <h3 data-i18n="av6t">Transparence</h3>
+          <p data-i18n="av6d">Nous vous expliquons ce qui est faisable, les choix possibles et les limites techniques, sans promesses excessives.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERTISE DARK -->
+  <section class="section" style="padding-top:0">
+    <div class="wrap">
+      <div class="expertise reveal">
+        <div class="section-head">
+          <span class="eyebrow" style="background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.2);color:#fff"><i class="fa-solid fa-wand-magic-sparkles"></i><span data-i18n="aExpEyebrow">Notre expertise</span></span>
+          <h2 style="margin-top:18px" data-i18n="aExpTitle">Un savoir-faire en communication visuelle</h2>
+          <p data-i18n="aExpLead">Nos compétences couvrent l'ensemble de la chaîne : conception graphique, préparation des fichiers et production des supports.</p>
+        </div>
+        <div class="exp-grid">
+          <div class="exp-item">
+            <i class="fa-solid fa-pen-nib"></i>
+            <strong data-i18n="ae1t">Direction artistique</strong>
+            <span data-i18n="ae1d">Choix typographiques, palettes, mise en scène du message.</span>
+          </div>
+          <div class="exp-item">
+            <i class="fa-solid fa-object-group"></i>
+            <strong data-i18n="ae2t">Design graphique</strong>
+            <span data-i18n="ae2d">Logos, chartes, affiches, flyers, cartes et documents.</span>
+          </div>
+          <div class="exp-item">
+            <i class="fa-solid fa-ruler-combined"></i>
+            <strong data-i18n="ae3t">Préparation technique</strong>
+            <span data-i18n="ae3d">Formats, résolutions et fichiers prêts pour l'impression.</span>
+          </div>
+          <div class="exp-item">
+            <i class="fa-solid fa-industry"></i>
+            <strong data-i18n="ae4t">Production imprimée</strong>
+            <span data-i18n="ae4d">Impression sur divers supports, du format courant au grand format.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INFO STRIP -->
+  <section class="section" style="padding-top:0">
+    <div class="wrap">
+      <div class="grid-2">
+        <article class="card reveal">
+          <div class="card-icon"><i class="fa-solid fa-users"></i></div>
+          <h3 data-i18n="ai1t">Avec qui nous travaillons</h3>
+          <p data-i18n="ai1d">Commerces, artisans, entreprises et porteurs de projets qui souhaitent une communication visuelle plus claire, plus identifiable et plus professionnelle.</p>
+        </article>
+        <article class="card reveal">
+          <div class="card-icon"><i class="fa-solid fa-location-dot"></i></div>
+          <h3 data-i18n="ai2t">Où nous sommes</h3>
+          <p data-i18n="ai2d">Notre agence est située à Ain Benian, wilaya d'Alger. Vous pouvez nous joindre et passer nous voir sur rendez-vous pour discuter de votre projet.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-band">
+    <div class="wrap">
+      <div class="cta-inner reveal">
+        <span class="eyebrow"><i class="fa-solid fa-comments"></i><span data-i18n="ctaEyebrow">Parlons de votre projet</span></span>
+        <h2 style="margin-top:20px" data-i18n="ctaTitle">Vous avez une idée, un besoin ou une question ?</h2>
+        <p data-i18n="ctaLead">Nous serons ravis d'échanger avec vous et de vous proposer une approche adaptée à votre activité.</p>
+        <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap">
+          <a href="tel:0555955143" class="btn btn-accent"><i class="fa-solid fa-phone"></i><span dir="ltr">0555 95 51 43</span></a>
+          <a href="contact.html" class="btn btn-primary"><i class="fa-solid fa-envelope"></i><span data-i18n="ctaBtn2">Formulaire de contact</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="brand" style="color:#fff">
+          <svg class="brand-mark" viewBox="0 0 48 48" role="img" aria-label="Logo HKPrint">
+            <rect x="1.5" y="1.5" width="45" height="45" rx="13" fill="#161a23"/>
+            <path d="M14 13v22M14 24h9M23 13v22" stroke="#ff3b30" stroke-width="3.4" stroke-linecap="round"/>
+            <path d="M31 13v22" stroke="#fff" stroke-width="3.4" stroke-linecap="round"/>
+            <path d="M31 24l7-11M31 24l7 11" stroke="#fff" stroke-width="3.4" stroke-linecap="round"/>
+          </svg>
+          <span class="brand-text">
+            <strong style="color:#fff">HKPrint</strong>
+            <span style="color:rgba(255,255,255,.5)" data-i18n="brandSub">Agence de publicité</span>
+          </span>
+        </a>
+        <p data-i18n="footerAbout">Agence de publicité à Ain Benian : identité visuelle, signalétique, impression grand format et supports de communication.</p>
+      </div>
+      <div>
+        <h4 data-i18n="footerNav">Navigation</h4>
+        <ul class="footer-links">
+          <li><a href="index.html" data-i18n="navHome">Accueil</a></li>
+          <li><a href="about.html" data-i18n="navAbout">À propos</a></li>
+          <li><a href="services.html" data-i18n="navServices">Services</a></li>
+          <li><a href="contact.html" data-i18n="navContact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-i18n="footerContactT">Contact</h4>
+        <ul class="footer-contact">
+          <li><i class="fa-solid fa-phone"></i><a href="tel:0555955143" dir="ltr">0555 95 51 43</a></li>
+          <li><i class="fa-solid fa-location-dot"></i><span data-i18n="addressFull">Cité 200 logements Cosider, Bat 05, Ain Benian 16101</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 HKPrint. <span data-i18n="rights">Tous droits réservés.</span></span>
+      <span data-i18n="footerNote">Ain Benian · Alger · Algérie</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var DICT = {
+    fr:{
+      brandSub:"Agence de publicité",
+      navHome:"Accueil", navAbout:"À propos", navServices:"Services", navContact:"Contact", navCta:"Nous contacter",
+      aHeroEyebrow:"À propos de HKPrint",
+      aHeroTitle:"Une agence de publicité proche de vous",
+      aHeroLead:"HKPrint est une agence de publicité implantée à Ain Benian, dans la wilaya d'Alger. Nous accompagnons les entreprises et leurs projets de communication visuelle avec une approche simple : écouter, concevoir, imprimer et livrer.",
+      aIntroEyebrow:"Notre métier",
+      aIntroTitle:"Donner une forme claire à votre communication",
+      aIntroP1:"La publicité ne se résume pas à un imprimé : c'est la manière dont votre activité est vue, comprise et retenue. HKPrint intervient sur la création graphique, la signalétique et la production de supports imprimés, avec le souci constant de la lisibilité et de la cohérence.",
+      aIntroP2:"Nous travaillons avec des structures de toutes tailles, du commerce de quartier à l'entreprise, en adaptant nos propositions à votre besoin réel et à vos contraintes pratiques.",
+      aF1t:"Un échange direct", aF1d:"Vous parlez à des personnes qui connaissent le métier, pas à un service impersonnel.",
+      aF2t:"Un projet structuré", aF2d:"Des étapes claires : brief, proposition, validation, production et livraison.",
+      aF3t:"Une attention au détail", aF3d:"Typographie, contrastes, proportions et finitions : tout compte pour un rendu crédible.",
+      aValEyebrow:"Nos valeurs",
+      aValTitle:"Ce qui guide notre travail au quotidien",
+      aValLead:"Des principes simples, appliqués à chaque projet, quel que soit son format ou sa taille.",
+      av1t:"Proximité", av1d:"Nous restons disponibles et accessibles. Un projet se construit dans le dialogue, avec des retours clairs à chaque étape.",
+      av2t:"Précision", av2d:"Un support imprimé doit être lisible et juste. Nous vérifions les dimensions, les couleurs et les finitions avant production.",
+      av3t:"Créativité utile", av3d:"Une bonne idée graphique sert votre message. Nous privilégions la clarté plutôt que l'effet gratuit.",
+      av4t:"Rigueur", av4d:"Un planning respecté et un travail bien fait, parce que vos échéances sont importantes pour vous.",
+      av5t:"Cohérence", av5d:"Vos supports doivent se ressembler et se renforcer mutuellement, sur le papier comme sur vos supports extérieurs.",
+      av6t:"Transparence", av6d:"Nous vous expliquons ce qui est faisable, les choix possibles et les limites techniques, sans promesses excessives.",
+      aExpEyebrow:"Notre expertise",
+      aExpTitle:"Un savoir-faire en communication visuelle",
+      aExpLead:"Nos compétences couvrent l'ensemble de la chaîne : conception graphique, préparation des fichiers et production des supports.",
+      ae1t:"Direction artistique", ae1d:"Choix typographiques, palettes, mise en scène du message.",
+      ae2t:"Design graphique", ae2d:"Logos, chartes, affiches, flyers, cartes et documents.",
+      ae3t:"Préparation technique", ae3d:"Formats, résolutions et fichiers prêts pour l'impression.",
+      ae4t:"Production imprimée", ae4d:"Impression sur divers supports, du format courant au grand format.",
+      ai1t:"Avec qui nous travaillons", ai1d:"Commerces, artisans, entreprises et porteurs de projets qui souhaitent une communication visuelle plus claire, plus identifiable et plus professionnelle.",
+      ai2t:"Où nous sommes", ai2d:"Notre agence est située à Ain Benian, wilaya d'Alger. Vous pouvez nous joindre et passer nous voir sur rendez-vous pour discuter de votre projet.",
+      ctaEyebrow:"Parlons de votre projet",
+      ctaTitle:"Vous avez une idée, un besoin ou une question ?",
+      ctaLead:"Nous serons ravis d'échanger avec vous et de vous proposer une approche adaptée à votre activité.",
+      ctaBtn2:"Formulaire de contact",
+      footerAbout:"Agence de publicité à Ain Benian : identité visuelle, signalétique, impression grand format et supports de communication.",
+      footerNav:"Navigation", footerContactT:"Contact",
+      addressFull:"Cité 200 logements Cosider, Bat 05, Ain Benian 16101",
+      rights:"Tous droits réservés.", footerNote:"Ain Benian · Alger · Algérie"
+    },
+    ar:{
+      brandSub:"وكالة إشهار",
+      navHome:"الرئيسية", navAbout:"من نحن", navServices:"الخدمات", navContact:"اتصل بنا", navCta:"اتصل بنا",
+      aHeroEyebrow:"عن HKPrint",
+      aHeroTitle:"وكالة إشهار قريبة منك",
+      aHeroLead:"HKPrint وكالة إشهار مقرها عين بنيان بولاية الجزائر. نرافق المؤسسات ومشاريعها في التواصل البصري بمقاربة بسيطة: نستمع، نصمم، نطبع ونسلم.",
+      aIntroEyebrow:"مجال عملنا",
+      aIntroTitle:"إعطاء شكل واضح لتواصلك",
+      aIntroP1:"الإشهار ليس مجرد مطبوع: إنه الطريقة التي يُرى بها نشاطك ويُفهم ويُحفظ. تتدخل HKPrint في التصميم الغرافيكي واللافتات وإنتاج المطبوعات، مع حرص دائم على الوضوح والتناسق.",
+      aIntroP2:"نعمل مع مؤسسات من جميع الأحجام، من المحل القريب إلى الشركة، ونكيّف مقترحاتنا مع حاجتك الفعلية وقيودك العملية.",
+      aF1t:"تواصل مباشر", aF1d:"تتحدث مع أشخاص يعرفون المهنة، وليس مع جهة مجهولة.",
+      aF2t:"مشروع منظم", aF2d:"مراحل واضحة: الفكرة، المقترح، المصادقة، الإنتاج والتسليم.",
+      aF3t:"الاهتمام بالتفاصيل", aF3d:"الخط، التباين، النسب واللمسات النهائية: كل شيء مهم لنتيجة ذات مصداقية.",
+      aValEyebrow:"قيمنا",
+      aValTitle:"ما يوجه عملنا يومياً",
+      aValLead:"مبادئ بسيطة نطبّقها في كل مشروع، أي كان حجمه أو شكله.",
+      av1t:"القرب", av1d:"نبقى متاحين وقريبين. المشروع يُبنى بالحوار، مع ردود واضحة في كل مرحلة.",
+      av2t:"الدقة", av2d:"المطبوع يجب أن يكون واضحاً وصحيحاً. نتحقق من الأبعاد والألوان واللمسات النهائية قبل الإنتاج.",
+      av3t:"إبداع مفيد", av3d:"الفكرة الجيدة تخدم رسالتك. نفضّل الوضوح على التأثير المجاني.",
+      av4t:"الالتزام", av4d:"احترام المواعيد وعمل متقن، لأن آجالكم مهمة بالنسبة لكم.",
+      av5t:"التناسق", av5d:"وسائلك يجب أن تتشابه وتقوّي بعضها، ورقياً وخارجياً.",
+      av6t:"الشفافية", av6d:"نشرح لك ما هو ممكن والخيارات المتاحة والحدود التقنية، دون وعود مبالغ فيها.",
+      aExpEyebrow:"خبرتنا",
+      aExpTitle:"خبرة في التواصل البصري",
+      aExpLead:"كفاءاتنا تشمل السلسلة كاملة: التصميم الغرافيكي، تحضير الملفات وإنتاج الوسائل.",
+      ae1t:"الإدارة الفنية", ae1d:"اختيار الخطوط والألوان وإبراز الرسالة.",
+      ae2t:"التصميم الغرافيكي", ae2d:"شعارات، هويات، ملصقات، منشورات، بطاقات ووثائق.",
+      ae3t:"التحضير التقني", ae3d:"الصيغ والدقة والملفات الجاهزة للطباعة.",
+      ae4t:"الإنتاج المطبوع", ae4d:"الطباعة على مختلف الوسائل، من الحجم العادي إلى الحجم الكبير.",
+      ai1t:"مع من نعمل", ai1d:"المحلات، الحرفيون، الشركات وحاملو المشاريع الذين يرغبون في تواصل بصري أوضح وأكثر تميزاً واحترافية.",
+      ai2t:"أين نحن", ai2d:"وكالتنا موجودة بعين بنيان، ولاية الجزائر. يمكنك الاتصال بنا وزيارتنا بموعد لمناقشة مشروعك.",
+      ctaEyebrow:"لنتحدث عن مشروعك",
+      ctaTitle:"لديك فكرة أو حاجة أو سؤال؟",
+      ctaLead:"يسعدنا الحديث معك واقتراح مقاربة ملائمة لنشاطك.",
+      ctaBtn2:"نموذج الاتصال",
+      footerAbout:"وكالة إشهار بعين بنيان: هوية بصرية، لافتات، طباعة كبيرة الحجم ووسائل تواصل.",
+      footerNav:"التنقل", footerContactT:"الاتصال",
+      addressFull:"حي 200 مسكن كوسيدار، عمارة 05، عين بنيان 16101",
+      rights:"جميع الحقوق محفوظة.", footerNote:"عين بنيان · الجزائر · الجزائر"
+    }
+  };
+
+  var lang = localStorage.getItem('hkprint-lang') || 'fr';
+  function applyLang(l){
+    lang = l;
+    localStorage.setItem('hkprint-lang', l);
+    document.documentElement.lang = l;
+    document.documentElement.dir = (l === 'ar') ? 'rtl' : 'ltr';
+    var d = DICT[l];
+    document.querySelectorAll('[data-i18n]').forEach(function(el){
+      var k = el.getAttribute('data-i18n');
+      if (d[k] !== undefined) el.textContent = d[k];
+    });
+    document.querySelectorAll('[data-i18n-html]').forEach(function(el){
+      var k = el.getAttribute('data-i18n-html');
+      if (d[k] !== undefined) el.innerHTML = d[k];
+    });
+    document.querySelectorAll('.lang-switch button').forEach(function(b){
+      var on = b.getAttribute('data-lang') === l;
+      b.classList.toggle('on', on);
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+  }
+  document.querySelectorAll('.lang-switch button').forEach(function(b){
+    b.addEventListener('click', function(){ applyLang(b.getAttribute('data-lang')); });
+  });
+  applyLang(lang);
+
+  var burger = document.getElementById('burger');
+  var panel = document.getElementById('mobilePanel');
+  burger.addEventListener('click', function(){
+    var open = panel.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.innerHTML = open ? '<i class="fa-solid fa-xmark"></i>' : '<i class="fa-solid fa-bars"></i>';
+  });
+  panel.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      panel.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.innerHTML = '<i class="fa-solid fa-bars"></i>';
+    });
+  });
+
+  var header = document.getElementById('header');
+  window.addEventListener('scroll', function(){
+    header.classList.toggle('scrolled', window.scrollY > 12);
+  }, {passive:true});
+
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
+    });
+  }, {threshold:.12, rootMargin:'0px 0px -40px 0px'});
+  document.querySelectorAll('.reveal').forEach(function(el, i){
+    el.style.transitionDelay = (i % 6) * 60 + 'ms';
+    io.observe(el);
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — AKTIN | Agence Digitale Santé</title>
+<meta name="description" content="Contactez AKTIN, agence de publicité santé à Ain Benian. Téléphone, adresse et localisation sur la carte.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Cormorant+Garamond:wght@500;600;700&family=Noto+Kufi+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --ink:#0B1F1A;--ink-2:#123329;--deep:#07332A;--teal:#0E8C7B;--teal-2:#17B39C;
+  --mint:#D9F2EA;--mint-2:#EFF9F5;--sand:#F7F4EE;--gold:#C9A227;--muted:#5A6F68;
+  --line:rgba(11,31,26,.12);--shadow-sm:0 2px 10px rgba(7,51,42,.06);
+  --shadow:0 18px 50px -18px rgba(7,51,42,.32);--radius:22px;--maxw:1180px;
+  --ff-display:'Cormorant Garamond',Georgia,serif;
+  --ff-body:'Plus Jakarta Sans',system-ui,-apple-system,Segoe UI,sans-serif;
+}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--ff-body);color:var(--ink);background:var(--sand);line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+html[dir="rtl"] body{font-family:'Noto Kufi Arabic','Plus Jakarta Sans',sans-serif}
+h1,h2,h3,h4{line-height:1.12;margin:0;letter-spacing:-.02em;font-weight:800}
+p{margin:0}
+a{color:inherit;text-decoration:none}
+svg{max-width:100%;display:block}
+ul{margin:0;padding:0;list-style:none}
+.wrap{width:100%;max-width:var(--maxw);margin-inline:auto;padding-inline:22px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--deep);color:#fff;padding:12px 18px;border-radius:0 0 12px 0;z-index:999}
+.skip:focus{left:0}
+
+.nav{position:sticky;top:0;z-index:100;background:rgba(247,244,238,.86);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;gap:18px;padding-block:14px}
+.brand{display:flex;align-items:center;gap:12px}
+.brand-name{font-family:var(--ff-display);font-size:1.5rem;font-weight:700;letter-spacing:.04em;color:var(--deep)}
+.brand-sub{display:block;font-size:.62rem;letter-spacing:.22em;text-transform:uppercase;color:var(--teal);font-weight:700;margin-top:-4px}
+html[dir="rtl"] .brand-name{font-family:'Noto Kufi Arabic',serif;letter-spacing:0}
+html[dir="rtl"] .brand-sub{letter-spacing:0;font-size:.66rem}
+.nav-links{display:flex;align-items:center;gap:6px}
+.nav-links a{padding:10px 16px;border-radius:999px;font-size:.9rem;font-weight:600;color:var(--ink-2);transition:background .25s,color .25s}
+.nav-links a:hover{background:var(--mint);color:var(--deep)}
+.nav-links a.active{background:var(--deep);color:#fff}
+.nav-tools{display:flex;align-items:center;gap:10px}
+.lang{display:inline-flex;background:#fff;border:1px solid var(--line);border-radius:999px;padding:3px;box-shadow:var(--shadow-sm)}
+.lang button{border:0;background:transparent;cursor:pointer;font-family:inherit;font-weight:700;font-size:.78rem;padding:7px 13px;border-radius:999px;color:var(--muted);transition:.25s}
+.lang button.on{background:var(--deep);color:#fff}
+.burger{display:none;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);background:#fff;cursor:pointer;align-items:center;justify-content:center;color:var(--deep);font-size:1.05rem}
+.mobile{display:none;border-top:1px solid var(--line);background:var(--sand)}
+.mobile.open{display:block}
+.mobile a{display:block;padding:15px 22px;font-weight:600;border-bottom:1px solid rgba(11,31,26,.06);color:var(--ink-2)}
+.mobile a.active{color:var(--teal)}
+
+.phero{position:relative;overflow:hidden;padding-block:84px 74px;
+  background:radial-gradient(900px 500px at 90% 0%,rgba(23,179,156,.22),transparent 62%),
+  radial-gradient(700px 460px at 4% 100%,rgba(201,162,39,.16),transparent 60%),
+  linear-gradient(180deg,#fff,var(--sand));border-bottom:1px solid var(--line)}
+.phero h1{font-size:clamp(2.2rem,4.8vw,3.5rem);margin:20px 0 18px}
+.phero h1 em{font-family:var(--ff-display);font-style:normal;font-weight:600;color:var(--teal)}
+html[dir="rtl"] .phero h1 em{font-family:'Noto Kufi Arabic',serif;font-weight:700}
+.phero p{color:var(--muted);font-size:1.04rem;max-width:56ch}
+.pill{display:inline-flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--line);padding:8px 16px 8px 10px;border-radius:999px;font-size:.76rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--deep);box-shadow:var(--shadow-sm)}
+html[dir="rtl"] .pill{letter-spacing:0;font-size:.82rem}
+.pill i{color:var(--teal)}
+
+.sec{padding-block:82px}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;font-size:.74rem;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:var(--teal);margin-bottom:16px}
+html[dir="rtl"] .eyebrow{letter-spacing:0;font-size:.8rem}
+.eyebrow::before{content:"";width:26px;height:2px;background:var(--teal);border-radius:2px}
+.sec-head{max-width:720px;margin-bottom:44px}
+.sec-head h2{font-size:clamp(1.8rem,3.2vw,2.4rem)}
+.sec-head p{margin-top:14px;color:var(--muted)}
+.alt{background:#fff}
+
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.info-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:32px 28px;box-shadow:var(--shadow-sm);transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s,border-color .35s}
+.info-card:hover{transform:translateY(-8px);box-shadow:var(--shadow);border-color:rgba(14,140,123,.35)}
+.icon-box{width:56px;height:56px;border-radius:16px;display:grid;place-items:center;font-size:1.2rem;color:var(--teal);background:linear-gradient(135deg,var(--mint),#fff);border:1px solid rgba(14,140,123,.16);margin-bottom:20px}
+.info-card h3{font-size:1.05rem;margin-bottom:8px}
+.info-card p{color:var(--muted);font-size:.94rem}
+.info-card a{color:var(--teal);font-weight:700;font-size:1rem}
+.info-card a:hover{text-decoration:underline}
+
+.contact-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:start}
+.form-card{background:#fff;border:1px solid var(--line);border-radius:26px;padding:38px;box-shadow:var(--shadow)}
+.form-card h3{font-size:1.3rem;margin-bottom:8px}
+.form-card > p{color:var(--muted);font-size:.92rem;margin-bottom:26px}
+.field{margin-bottom:18px}
+.field label{display:block;font-size:.84rem;font-weight:700;color:var(--ink-2);margin-bottom:7px}
+.field input,.field select,.field textarea{
+  width:100%;padding:13px 15px;border-radius:14px;border:1px solid var(--line);background:var(--mint-2);
+  font-family:inherit;font-size:.94rem;color:var(--ink);transition:border-color .25s,box-shadow .25s,background .25s;
+}
+.field input:focus,.field select:focus,.field textarea:focus{
+  outline:none;border-color:var(--teal);background:#fff;box-shadow:0 0 0 4px rgba(14,140,123,.14);
+}
+.field textarea{min-height:126px;resize:vertical}
+.field .err{display:none;color:#B3261E;font-size:.8rem;margin-top:6px;font-weight:600}
+.field.invalid input,.field.invalid select,.field.invalid textarea{border-color:#B3261E;box-shadow:0 0 0 4px rgba(179,38,30,.12)}
+.field.invalid .err{display:block}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 28px;border-radius:999px;font-weight:700;font-size:.94rem;cursor:pointer;border:1px solid transparent;transition:all .28s ease;font-family:inherit}
+.btn-primary{background:linear-gradient(135deg,var(--teal),var(--deep));color:#fff;box-shadow:0 18px 38px -18px rgba(14,140,123,.95);width:100%}
+.btn-primary:hover{transform:translateY(-3px)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--deep);box-shadow:var(--shadow-sm)}
+.btn-ghost:hover{transform:translateY(-3px);border-color:var(--teal);color:var(--teal)}
+.form-note{margin-top:16px;font-size:.8rem;color:var(--muted);text-align:center}
+.success{
+  display:none;background:linear-gradient(135deg,var(--mint),#fff);border:1px solid rgba(14,140,123,.35);
+  border-radius:18px;padding:22px;margin-bottom:20px;color:var(--deep);font-weight:600;
+}
+.success.show{display:flex;gap:12px;align-items:flex-start;animation:pop .45s cubic-bezier(.2,.8,.2,1)}
+.success i{color:var(--teal);font-size:1.2rem;margin-top:2px}
+@keyframes pop{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:none}}
+
+.side-panel{background:linear-gradient(160deg,var(--deep),#0B2A22);color:#fff;border-radius:26px;padding:38px;position:relative;overflow:hidden;box-shadow:var(--shadow)}
+.side-panel::before{content:"";position:absolute;width:320px;height:320px;border-radius:50%;background:radial-gradient(circle,rgba(23,179,156,.42),transparent 70%);top:-120px;inset-inline-end:-90px}
+.side-panel h3{font-family:var(--ff-display);font-size:1.7rem;font-weight:600;position:relative}
+html[dir="rtl"] .side-panel h3{font-family:'Noto Kufi Arabic',serif;font-weight:600}
+.side-panel p{color:rgba(255,255,255,.74);margin-top:12px;position:relative;font-size:.94rem}
+.side-list{margin-top:26px;display:grid;gap:16px;position:relative}
+.side-list li{display:flex;gap:13px;align-items:flex-start;color:rgba(255,255,255,.92);font-size:.94rem}
+.side-list i{color:var(--teal-2);margin-top:4px;width:18px;text-align:center}
+
+/* MAP */
+.map-wrap{margin-top:52px}
+.map-frame{
+  position:relative;border-radius:26px;overflow:hidden;border:1px solid var(--line);
+  box-shadow:var(--shadow);background:#fff;
+}
+.map-frame iframe{display:block;width:100%;height:100%;border:0;aspect-ratio:16/9;min-height:340px}
+.map-bar{
+  display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;
+  margin-top:20px;
+}
+.map-bar .addr{display:flex;gap:11px;align-items:center;font-weight:600;color:var(--deep)}
+.map-bar .addr i{color:var(--teal)}
+.btn-dir{
+  display:inline-flex;align-items:center;gap:10px;padding:13px 24px;border-radius:999px;
+  background:linear-gradient(135deg,var(--teal),var(--deep));color:#fff;font-weight:700;font-size:.9rem;
+  box-shadow:0 16px 34px -16px rgba(14,140,123,.95);transition:transform .28s,box-shadow .28s;
+}
+.btn-dir:hover{transform:translateY(-3px);box-shadow:0 22px 42px -16px rgba(14,140,123,.95)}
+
+footer{background:var(--ink);color:rgba(255,255,255,.66);padding-block:64px 28px}
+.f-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:44px}
+.f-brand{display:flex;align-items:center;gap:12px;margin-bottom:18px}
+.f-brand .brand-name{color:#fff}
+.f-col h4{color:#fff;font-size:.82rem;letter-spacing:.18em;text-transform:uppercase;margin-bottom:18px}
+html[dir="rtl"] .f-col h4{letter-spacing:0;font-size:.9rem}
+.f-col a,.f-col li{margin-bottom:11px;font-size:.92rem}
+.f-col a:hover{color:var(--teal-2)}
+.f-bottom{border-top:1px solid rgba(255,255,255,.1);margin-top:46px;padding-top:22px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:.84rem}
+.f-note{color:rgba(255,255,255,.4)}
+
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s cubic-bezier(.2,.8,.2,1),transform .7s cubic-bezier(.2,.8,.2,1)}
+.reveal.in{opacity:1;transform:none}
+
+.fab{position:fixed;inset-inline-end:22px;bottom:22px;z-index:90;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,var(--teal),var(--deep));color:#fff;font-size:1.15rem;box-shadow:0 18px 38px -14px rgba(14,140,123,.95);transition:transform .3s}
+.fab:hover{transform:scale(1.08)}
+
+@media(max-width:960px){
+  .contact-grid{grid-template-columns:1fr}
+  .grid-3{grid-template-columns:1fr 1fr}
+  .f-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:720px){
+  .nav-links{display:none}
+  .burger{display:flex}
+  .phero{padding-block:54px 58px}
+  .sec{padding-block:60px}
+  .grid-3,.f-grid{grid-template-columns:1fr}
+  .form-card{padding:28px 22px}
+  .side-panel{padding:30px 24px}
+  .row2{grid-template-columns:1fr}
+  .map-frame iframe{min-height:280px}
+  .map-bar{flex-direction:column;align-items:stretch}
+  .btn-dir{justify-content:center}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+
+<header class="nav">
+  <div class="wrap nav-in">
+    <a href="index.html" class="brand" aria-label="AKTIN">
+      <svg width="42" height="42" viewBox="0 0 48 48" aria-hidden="true">
+        <defs><linearGradient id="lgD" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#17B39C"/><stop offset="1" stop-color="#07332A"/></linearGradient></defs>
+        <rect x="2" y="2" width="44" height="44" rx="14" fill="url(#lgD)"/>
+        <path d="M24 12 L34 36 H28.6 L26.6 30.6 H21.4 L19.4 36 H14 Z M24 19.4 L22.3 26.2 H25.7 Z" fill="#fff"/>
+        <circle cx="24" cy="34.6" r="2" fill="#C9A227"/>
+      </svg>
+      <span><span class="brand-name">AKTIN</span><span class="brand-sub" data-i18n="brandSub">Agence Digitale Santé</span></span>
+    </a>
+    <nav class="nav-links" aria-label="Navigation">
+      <a href="index.html" data-i18n="navHome">Accueil</a>
+      <a href="about.html" data-i18n="navAbout">À propos</a>
+      <a href="services.html" data-i18n="navServices">Services</a>
+      <a href="contact.html" class="active" data-i18n="navContact">Contact</a>
+    </nav>
+    <div class="nav-tools">
+      <div class="lang" role="group" aria-label="Langue / اللغة">
+        <button type="button" data-lang="fr" class="on">FR</button>
+        <button type="button" data-lang="ar">AR</button>
+      </div>
+      <button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </div>
+  <div class="mobile" id="mobile">
+    <a href="index.html" data-i18n="navHome">Accueil</a>
+    <a href="about.html" data-i18n="navAbout">À propos</a>
+    <a href="services.html" data-i18n="navServices">Services</a>
+    <a href="contact.html" class="active" data-i18n="navContact">Contact</a>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="phero">
+  <div class="wrap">
+    <span class="pill"><i class="fa-solid fa-paper-plane"></i> <span data-i18n="heroPill">Prenons contact</span></span>
+    <h1 data-i18n-html="heroTitle">Écrivez-nous, <em>simplement</em>.</h1>
+    <p data-i18n="heroLead">Une question sur votre communication, un projet d'identité ou de site : nous vous répondons avec clarté. Vous pouvez également nous appeler directement ou venir sur place à Ain Benian.</p>
+  </div>
+</section>
+
+<section class="sec alt">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow" data-i18n="infoEyebrow">Coordonnées</span>
+      <h2 data-i18n="infoTitle">Nos informations de contact</h2>
+      <p data-i18n="infoText">Un seul numéro, une adresse : les informations ci-dessous sont celles fournies par l'agence.</p>
+    </div>
+    <div class="grid-3">
+      <div class="info-card reveal">
+        <div class="icon-box"><i class="fa-solid fa-phone"></i></div>
+        <h3 data-i18n="c1t">Téléphone</h3>
+        <p><a href="tel:0555107541" dir="ltr">0555 10 75 41</a></p>
+      </div>
+      <div class="info-card reveal">
+        <div class="icon-box"><i class="fa-solid fa-location-dot"></i></div>
+        <h3 data-i18n="c2t">Adresse</h3>
+        <p data-i18n="c2d">Ain Benian 16008</p>
+      </div>
+      <div class="info-card reveal">
+        <div class="icon-box"><i class="fa-solid fa-star"></i></div>
+        <h3 data-i18n="c3t">Note affichée</h3>
+        <p data-i18n="c3d">5 / 5 — note telle que publiée sur la fiche de l'établissement.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <div class="contact-grid">
+      <div class="form-card reveal">
+        <h3 data-i18n="formTitle">Formulaire de contact</h3>
+        <p data-i18n="formLead">Remplissez les champs ci-dessous. La validation est effectuée dans votre navigateur uniquement : aucun message n'est envoyé ni enregistré.</p>
+
+        <div class="success" id="success" role="status" aria-live="polite">
+          <i class="fa-solid fa-circle-check"></i>
+          <span data-i18n="successMsg">Merci. Votre message a été validé localement. Pour finaliser votre demande, appelez-nous au 0555 10 75 41.</span>
+        </div>
+
+        <form id="contactForm" novalidate>
+          <div class="row2">
+            <div class="field" id="f-name">
+              <label for="name" data-i18n="lblName">Nom complet</label>
+              <input type="text" id="name" name="name" autocomplete="name" placeholder="..." data-i18n-ph="phName" required>
+              <span class="err" data-i18n="errName">Merci d'indiquer votre nom (2 caractères minimum).</span>
+            </div>
+            <div class="field" id="f-phone">
+              <label for="phone" data-i18n="lblPhone">Téléphone</label>
+              <input type="tel" id="phone" name="phone" autocomplete="tel" placeholder="..." data-i18n-ph="phPhone" required>
+              <span class="err" data-i18n="errPhone">Merci d'indiquer un numéro de téléphone valide.</span>
+            </div>
+          </div>
+          <div class="field" id="f-email">
+            <label for="email" data-i18n="lblEmail">Adresse e-mail (facultatif)</label>
+            <input type="email" id="email" name="email" autocomplete="email" placeholder="..." data-i18n-ph="phEmail">
+            <span class="err" data-i18n="errEmail">Format d'e-mail invalide.</span>
+          </div>
+          <div class="field" id="f-subject">
+            <label for="subject" data-i18n="lblSubject">Sujet</label>
+            <select id="subject" name="subject" required>
+              <option value="" data-i18n="optChoose">Choisir un sujet</option>
+              <option value="identite" data-i18n="opt1">Identité visuelle</option>
+              <option value="digital" data-i18n="opt2">Présence digitale</option>
+              <option value="communication" data-i18n="opt3">Communication &amp; campagnes</option>
+              <option value="autre" data-i18n="opt4">Autre demande</option>
+            </select>
+            <span class="err" data-i18n="errSubject">Merci de sélectionner un sujet.</span>
+          </div>
+          <div class="field" id="f-msg">
+            <label for="message" data-i18n="lblMsg">Votre message</label>
+            <textarea id="message" name="message" placeholder="..." data-i18n-ph="phMsg" required></textarea>
+            <span class="err" data-i18n="errMsg">Merci d'écrire un message (10 caractères minimum).</span>
+          </div>
+          <button type="submit" class="btn btn-primary">
+            <span data-i18n="submitBtn">Valider le message</span>
+            <i class="fa-solid fa-check"></i>
+          </button>
+          <p class="form-note" data-i18n="formNote">Formulaire de démonstration : aucune donnée n'est transmise.</p>
+        </form>
+      </div>
+
+      <aside class="side-panel reveal">
+        <h3 data-i18n="sideTitle">Parlons de votre projet</h3>
+        <p data-i18n="sideText">Nous travaillons avec les professionnels de la santé de la région d'Alger. Un appel suffit souvent à clarifier le besoin.</p>
+        <ul class="side-list">
+          <li><i class="fa-solid fa-phone"></i><a href="tel:0555107541" style="color:#fff" dir="ltr">0555 10 75 41</a></li>
+          <li><i class="fa-solid fa-location-dot"></i><span data-i18n="sideAddr">Ain Benian 16008, Algérie</span></li>
+          <li><i class="fa-solid fa-comments"></i><span data-i18n="sideNote">Échange direct, sans intermédiaire</span></li>
+          <li><i class="fa-solid fa-language"></i><span data-i18n="sideLang">Accueil en français et en arabe</span></li>
+        </ul>
+      </aside>
+    </div>
+
+    <div class="map-wrap reveal">
+      <div class="sec-head" style="margin-bottom:26px">
+        <span class="eyebrow" data-i18n="mapEyebrow">Localisation</span>
+        <h2 data-i18n="mapTitle">Retrouvez-nous sur Google Maps</h2>
+      </div>
+      <div class="map-frame">
+        <iframe
+          src="https://maps.google.com/maps?q=36.7994863,2.9343186&z=16&output=embed"
+          width="100%" height="100%" loading="lazy" allowfullscreen
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Google Maps - Business Location"></iframe>
+      </div>
+      <div class="map-bar">
+        <div class="addr"><i class="fa-solid fa-location-dot"></i><span data-i18n="c2d">Ain Benian 16008</span></div>
+        <a class="btn-dir" href="https://www.google.com/maps/dir/?api=1&destination=36.7994863,2.9343186" target="_blank" rel="noopener">
+          <i class="fa-solid fa-diamond-turn-right"></i>
+          <span data-i18n="dirBtn">Itinéraire</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="f-grid">
+      <div>
+        <div class="f-brand">
+          <svg width="38" height="38" viewBox="0 0 48 48" aria-hidden="true">
+            <rect x="2" y="2" width="44" height="44" rx="14" fill="#17B39C"/>
+            <path d="M24 12 L34 36 H28.6 L26.6 30.6 H21.4 L19.4 36 H14 Z M24 19.4 L22.3 26.2 H25.7 Z" fill="#072F27"/>
+          </svg>
+          <span><span class="brand-name">AKTIN</span><span class="brand-sub" data-i18n="brandSub">Agence Digitale Santé</span></span>
+        </div>
+        <p style="max-width:40ch;font-size:.92rem" data-i18n="footerText">Agence de publicité et de communication digitale dédiée au secteur de la santé, basée à Ain Benian.</p>
+      </div>
+      <div class="f-col">
+        <h4 data-i18n="footerNav">Navigation</h4>
+        <ul>
+          <li><a href="index.html" data-i18n="navHome">Accueil</a></li>
+          <li><a href="about.html" data-i18n="navAbout">À propos</a></li>
+          <li><a href="services.html" data-i18n="navServices">Services</a></li>
+          <li><a href="contact.html" data-i18n="navContact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="f-col">
+        <h4 data-i18n="footerContact">Contact</h4>
+        <ul>
+          <li><a href="tel:0555107541"><i class="fa-solid fa-phone" style="margin-inline-end:8px"></i><span dir="ltr">0555 10 75 41</span></a></li>
+          <li><i class="fa-solid fa-location-dot" style="margin-inline-end:8px"></i><span data-i18n="addr">Ain Benian 16008</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="f-bottom">
+      <span>© 2026 AKTIN — <span data-i18n="rights">Tous droits réservés</span></span>
+      <span class="f-note" data-i18n="footNote">Agence de publicité · Santé</span>
+    </div>
+  </div>
+</footer>
+
+<a class="fab" href="tel:0555107541" aria-label="Appeler AKTIN"><i class="fa-solid fa-phone"></i></a>
+
+<script>
+(function(){
+  var T = {
+    fr:{
+      brandSub:"Agence Digitale Santé",
+      navHome:"Accueil",navAbout:"À propos",navServices:"Services",navContact:"Contact",
+      heroPill:"Prenons contact",
+      heroTitle:"Écrivez-nous, <em>simplement</em>.",
+      heroLead:"Une question sur votre communication, un projet d'identité ou de site : nous vous répondons avec clarté. Vous pouvez également nous appeler directement ou venir sur place à Ain Benian.",
+      infoEyebrow:"Coordonnées",infoTitle:"Nos informations de contact",
+      infoText:"Un seul numéro, une adresse : les informations ci-dessous sont celles fournies par l'agence.",
+      c1t:"Téléphone",c2t:"Adresse",c2d:"Ain Benian 16008",
+      c3t:"Note affichée",c3d:"5 / 5 — note telle que publiée sur la fiche de l'établissement.",
+      formTitle:"Formulaire de contact",
+      formLead:"Remplissez les champs ci-dessous. La validation est effectuée dans votre navigateur uniquement : aucun message n'est envoyé ni enregistré.",
+      successMsg:"Merci. Votre message a été validé localement. Pour finaliser votre demande, appelez-nous au 0555 10 75 41.",
+      lblName:"Nom complet",phName:"Votre nom",errName:"Merci d'indiquer votre nom (2 caractères minimum).",
+      lblPhone:"Téléphone",phPhone:"Votre numéro",errPhone:"Merci d'indiquer un numéro de téléphone valide.",
+      lblEmail:"Adresse e-mail (facultatif)",phEmail:"Vous@exemple.com",errEmail:"Format d'e-mail invalide.",
+      lblSubject:"Sujet",optChoose:"Choisir un sujet",opt1:"Identité visuelle",opt2:"Présence digitale",
+      opt3:"Communication & campagnes",opt4:"Autre demande",errSubject:"Merci de sélectionner un sujet.",
+      lblMsg:"Votre message",phMsg:"Décrivez votre besoin...",errMsg:"Merci d'écrire un message (10 caractères minimum).",
+      submitBtn:"Valider le message",formNote:"Formulaire de démonstration : aucune donnée n'est transmise.",
+      sideTitle:"Parlons de votre projet",
+      sideText:"Nous travaillons avec les professionnels de la santé de la région d'Alger. Un appel suffit souvent à clarifier le besoin.",
+      sideAddr:"Ain Benian 16008, Algérie",
+      sideNote:"Échange direct, sans intermédiaire",
+      sideLang:"Accueil en français et en arabe",
+      mapEyebrow:"Localisation",mapTitle:"Retrouvez-nous sur Google Maps",
+      dirBtn:"Itinéraire",
+      footerText:"Agence de publicité et de communication digitale dédiée au secteur de la santé, basée à Ain Benian.",
+      footerNav:"Navigation",footerContact:"Contact",
+      addr:"Ain Benian 16008",rights:"Tous droits réservés",footNote:"Agence de publicité · Santé"
+    },
+    ar:{
+      brandSub:"وكالة رقمية للصحة",
+      navHome:"الرئيسية",navAbout:"من نحن",navServices:"الخدمات",navContact:"اتصل بنا",
+      heroPill:"لنتواصل",
+      heroTitle:"راسلونا <em>ببساطة</em>.",
+      heroLead:"سؤال حول تواصلكم، مشروع هوية أو موقع: نجيب بوضوح. يمكنكم كذلك الاتصال بنا مباشرة أو الحضور إلى عين البنيان.",
+      infoEyebrow:"بيانات الاتصال",infoTitle:"معلومات التواصل معنا",
+      infoText:"رقم واحد وعنوان واحد: المعلومات أدناه هي التي قدّمتها الوكالة.",
+      c1t:"الهاتف",c2t:"العنوان",c2d:"عين البنيان 16008",
+      c3t:"التقييم المعروض",c3d:"5 / 5 — التقييم كما هو منشور على بطاقة المؤسسة.",
+      formTitle:"نموذج الاتصال",
+      formLead:"املأوا الحقول أدناه. التحقق يتم في متصفحكم فقط: لا تُرسل ولا تُحفظ أي رسالة.",
+      successMsg:"شكراً. تم التحقق من رسالتكم محلياً. لإتمام طلبكم اتصلوا بنا على 0555 10 75 41.",
+      lblName:"الاسم الكامل",phName:"اسمكم",errName:"يرجى ذكر الاسم (حرفان على الأقل).",
+      lblPhone:"الهاتف",phPhone:"رقمكم",errPhone:"يرجى إدخال رقم هاتف صحيح.",
+      lblEmail:"البريد الإلكتروني (اختياري)",phEmail:"exemple@email.com",errEmail:"صيغة البريد غير صحيحة.",
+      lblSubject:"الموضوع",optChoose:"اختر موضوعاً",opt1:"الهوية البصرية",opt2:"الحضور الرقمي",
+      opt3:"التواصل والحملات",opt4:"طلب آخر",errSubject:"يرجى اختيار موضوع.",
+      lblMsg:"رسالتكم",phMsg:"صفوا حاجتكم...",errMsg:"يرجى كتابة رسالة (10 أحرف على الأقل).",
+      submitBtn:"التحقق من الرسالة",formNote:"نموذج تجريبي: لا تُنقل أي بيانات.",
+      sideTitle:"لنتحدث عن مشروعكم",
+      sideText:"نعمل مع مهنيي الصحة في منطقة الجزائر. مكالمة واحدة تكفي غالباً لتوضيح الحاجة.",
+      sideAddr:"عين البنيان 16008، الجزائر",
+      sideNote:"تواصل مباشر دون وسيط",
+      sideLang:"استقبال بالفرنسية والعربية",
+      mapEyebrow:"الموقع",mapTitle:"جدونا على خرائط جوجل",
+      dirBtn:"الاتجاهات",
+      footerText:"وكالة إشهار وتواصل رقمي متخصصة في المجال الصحي، مقرّها عين البنيان.",
+      footerNav:"التنقل",footerContact:"الاتصال",
+      addr:"عين البنيان 16008",rights:"جميع الحقوق محفوظة",footNote:"وكالة إشهار · صحة"
+    }
+  };
+  function apply(lang){
+    var d = T[lang], root = document.documentElement;
+    root.lang = lang; root.dir = lang==='ar' ? 'rtl' : 'ltr';
+    document.querySelectorAll('[data-i18n]').forEach(function(el){
+      var k = el.getAttribute('data-i18n'); if(d[k]!==undefined) el.textContent = d[k];
+    });
+    document.querySelectorAll('[data-i18n-html]').forEach(function(el){
+      var k = el.getAttribute('data-i18n-html'); if(d[k]!==undefined) el.innerHTML = d[k];
+    });
+    document.querySelectorAll('[data-i18n-ph]').forEach(function(el){
+      var k = el.getAttribute('data-i18n-ph'); if(d[k]!==undefined) el.setAttribute('placeholder', d[k]);
+    });
+    document.querySelectorAll('.lang button').forEach(function(b){
+      b.classList.toggle('on', b.getAttribute('data-lang')===lang);
+    });
+    try{ localStorage.setItem('aktin-lang',lang); }catch(e){}
+  }
+  document.querySelectorAll('.lang button').forEach(function(b){
+    b.addEventListener('click', function(){ apply(this.getAttribute('data-lang')); });
+  });
+  var saved='fr'; try{ saved = localStorage.getItem('aktin-lang') || 'fr'; }catch(e){}
+  apply(saved);
+
+  var burger = document.getElementById('burger'), mob = document.getElementById('mobile');
+  burger.addEventListener('click', function(){
+    var open = mob.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true':'false');
+  });
+
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} });
+  },{threshold:.14});
+  document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+
+  /* form validation (local only) */
+  var form = document.getElementById('contactForm');
+  var success = document.getElementById('success');
+  function setInvalid(id, bad){
+    var f = document.getElementById(id);
+    f.classList.toggle('invalid', bad);
+  }
+  form.addEventListener('submit', function(ev){
+    ev.preventDefault();
+    var name = document.getElementById('name').value.trim();
+    var phone = document.getElementById('phone').value.trim();
+    var email = document.getElementById('email').value.trim();
+    var subject = document.getElementById('subject').value;
+    var msg = document.getElementById('message').value.trim();
+
+    var okName = name.length >= 2;
+    var okPhone = /^[0-9+\s().-]{6,}$/.test(phone);
+    var okEmail = email === '' || /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email);
+    var okSubj = subject !== '';
+    var okMsg = msg.length >= 10;
+
+    setInvalid('f-name', !okName);
+    setInvalid('f-phone', !okPhone);
+    setInvalid('f-email', !okEmail);
+    setInvalid('f-subject', !okSubj);
+    setInvalid('f-msg', !okMsg);
+
+    if(okName && okPhone && okEmail && okSubj && okMsg){
+      success.classList.add('show');
+      form.reset();
+      success.scrollIntoView({behavior:'smooth', block:'center'});
+    } else {
+      success.classList.remove('show');
+      var first = form.querySelector('.field.invalid input, .field.invalid select, .field.invalid textarea');
+      if(first) first.focus();
+    }
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Services — Pvcema</title>
+<meta name="description" content="Découvrez les prestations Pvcema : fenêtres en aluminium sur mesure, châssis coulissants, vitrages et installation.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Cormorant+Garamond:wght@400;500;600;700&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<style>
+:root{
+  --ink:#0e1b24;--ink-2:#1b2f3d;--steel:#4a6b7c;--steel-soft:#8fa9b6;
+  --line:#dfe6ea;--paper:#f7f8f7;--paper-2:#eef2f1;--glass:#e6eef1;
+  --accent:#c8a24a;--accent-2:#a8842f;--white:#ffffff;
+  --shadow-sm:0 1px 2px rgba(14,27,36,.06),0 6px 18px rgba(14,27,36,.05);
+  --shadow-md:0 10px 40px rgba(14,27,36,.10);
+  --shadow-lg:0 24px 70px rgba(14,27,36,.16);
+  --r:18px;--max:1200px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;color:var(--ink);background:var(--paper);line-height:1.6;overflow-x:hidden;font-weight:400}
+html[dir="rtl"] body{font-family:'Tajawal',system-ui,sans-serif}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit}
+.container{width:100%;max-width:var(--max);margin:0 auto;padding:0 24px}
+.serif{font-family:'Cormorant Garamond',Georgia,serif;letter-spacing:-.01em}
+html[dir="rtl"] .serif{font-family:'Tajawal',serif}
+
+.site-header{position:sticky;top:0;z-index:100;background:rgba(247,248,247,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid rgba(14,27,36,.07);transition:padding .3s ease}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:18px 0;transition:padding .3s ease}
+.site-header.scrolled .header-inner{padding:12px 0}
+.logo{display:flex;align-items:center;gap:12px;flex-shrink:0}
+.logo svg{width:44px;height:44px;flex-shrink:0}
+.logo-text{display:flex;flex-direction:column;line-height:1}
+.logo-name{font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-weight:700;letter-spacing:.02em;color:var(--ink)}
+html[dir="rtl"] .logo-name{font-family:'Tajawal',sans-serif;font-size:1.35rem}
+.logo-sub{font-size:.62rem;letter-spacing:.22em;text-transform:uppercase;color:var(--steel);margin-top:3px;font-weight:500}
+html[dir="rtl"] .logo-sub{letter-spacing:.05em}
+.nav{display:flex;align-items:center;gap:6px}
+.nav a{position:relative;padding:10px 16px;font-size:.92rem;font-weight:500;color:var(--ink-2);border-radius:10px;transition:color .25s ease}
+.nav a::after{content:'';position:absolute;left:16px;right:16px;bottom:5px;height:1.5px;background:var(--accent);transform:scaleX(0);transform-origin:center;transition:transform .3s cubic-bezier(.2,.7,.3,1)}
+.nav a:hover{color:var(--ink)}
+.nav a:hover::after,.nav a.active::after{transform:scaleX(1)}
+.nav a.active{color:var(--ink);font-weight:600}
+.header-actions{display:flex;align-items:center;gap:12px}
+.lang-switch{display:flex;align-items:center;gap:2px;padding:3px;background:var(--white);border:1px solid var(--line);border-radius:999px}
+.lang-switch button{border:none;background:transparent;cursor:pointer;font-size:.78rem;font-weight:600;letter-spacing:.04em;padding:6px 12px;border-radius:999px;color:var(--steel);transition:all .25s ease}
+.lang-switch button.active{background:var(--ink);color:#fff}
+.lang-switch button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 26px;border-radius:999px;font-size:.92rem;font-weight:600;border:1px solid transparent;cursor:pointer;transition:all .3s cubic-bezier(.2,.7,.3,1);white-space:nowrap}
+.btn-primary{background:var(--ink);color:#fff;box-shadow:var(--shadow-sm)}
+.btn-primary:hover{background:var(--ink-2);transform:translateY(-2px);box-shadow:var(--shadow-md)}
+.btn-ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--ink);background:var(--white);transform:translateY(-2px)}
+.btn-accent{background:var(--accent);color:#141414}
+.btn-accent:hover{background:var(--accent-2);color:#fff;transform:translateY(-2px);box-shadow:var(--shadow-md)}
+.header-cta{padding:11px 22px;font-size:.86rem}
+.burger{display:none;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);background:var(--white);cursor:pointer;align-items:center;justify-content:center;color:var(--ink);font-size:1.1rem}
+.mobile-menu{position:fixed;inset:0;z-index:200;background:rgba(14,27,36,.55);backdrop-filter:blur(6px);opacity:0;pointer-events:none;transition:opacity .3s ease}
+.mobile-menu.open{opacity:1;pointer-events:auto}
+.mobile-panel{position:absolute;top:0;bottom:0;width:min(86%,360px);background:var(--paper);padding:28px 24px;display:flex;flex-direction:column;transition:transform .4s cubic-bezier(.2,.7,.3,1);box-shadow:var(--shadow-lg)}
+html[dir="ltr"] .mobile-panel{right:0;transform:translateX(100%)}
+html[dir="rtl"] .mobile-panel{left:0;transform:translateX(-100%)}
+.mobile-menu.open .mobile-panel{transform:translateX(0)}
+.mobile-panel .close-btn{align-self:flex-end;width:42px;height:42px;border-radius:12px;border:1px solid var(--line);background:var(--white);cursor:pointer;font-size:1rem;color:var(--ink)}
+.mobile-nav{display:flex;flex-direction:column;gap:6px;margin-top:28px}
+.mobile-nav a{padding:14px 16px;border-radius:12px;font-size:1rem;font-weight:500;color:var(--ink-2);transition:background .25s ease}
+.mobile-nav a:hover,.mobile-nav a.active{background:var(--white);color:var(--ink)}
+.mobile-panel .btn{margin-top:22px;width:100%}
+
+.page-hero{position:relative;overflow:hidden;background:var(--ink);color:#fff;padding:96px 0 88px;text-align:center}
+.page-hero::before{content:'';position:absolute;inset:0;background:radial-gradient(circle at 50% 0%,rgba(200,162,74,.16),transparent 55%);pointer-events:none}
+.page-hero .bg-lines{position:absolute;inset:0;opacity:.09;pointer-events:none}
+.page-hero .container{position:relative}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;padding:8px 16px;border-radius:999px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--steel-soft);font-weight:600;margin-bottom:24px}
+html[dir="rtl"] .eyebrow{letter-spacing:.04em}
+.eyebrow .dot{width:6px;height:6px;border-radius:50%;background:var(--accent)}
+.page-hero h1{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:clamp(2.4rem,5vw,4rem);line-height:1.06;letter-spacing:-.02em;margin-bottom:20px}
+html[dir="rtl"] .page-hero h1{font-family:'Tajawal',sans-serif;line-height:1.25}
+.page-hero p{color:var(--steel-soft);font-weight:300;max-width:62ch;margin:0 auto;font-size:1.05rem}
+
+section{padding:92px 0}
+.section-head{max-width:700px;margin-bottom:52px}
+.section-tag{display:inline-flex;align-items:center;gap:10px;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--steel);font-weight:600;margin-bottom:18px}
+html[dir="rtl"] .section-tag{letter-spacing:.04em}
+.section-tag::before{content:'';width:28px;height:1px;background:var(--accent)}
+.section-head h2{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:clamp(2rem,3.6vw,3rem);line-height:1.1;letter-spacing:-.015em;margin-bottom:18px}
+html[dir="rtl"] .section-head h2{font-family:'Tajawal',sans-serif;line-height:1.3}
+.section-head p{font-size:1.02rem;color:var(--steel);font-weight:300}
+
+.service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.svc{position:relative;background:var(--white);border:1px solid var(--line);border-radius:var(--r);padding:36px 30px 32px;box-shadow:var(--shadow-sm);overflow:hidden;transition:transform .35s cubic-bezier(.2,.7,.3,1),box-shadow .35s ease,border-color .35s ease;display:flex;flex-direction:column}
+.svc::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--accent),transparent);transform:scaleX(0);transform-origin:left;transition:transform .4s ease}
+html[dir="rtl"] .svc::before{transform-origin:right}
+.svc:hover{transform:translateY(-6px);box-shadow:var(--shadow-md);border-color:#cfd9df}
+.svc:hover::before{transform:scaleX(1)}
+.svc .ico{width:58px;height:58px;border-radius:15px;background:var(--glass);display:grid;place-items:center;font-size:1.3rem;color:var(--ink);margin-bottom:22px;transition:background .35s ease,color .35s ease}
+.svc:hover .ico{background:var(--ink);color:#fff}
+.svc h3{font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-weight:600;margin-bottom:12px}
+html[dir="rtl"] .svc h3{font-family:'Tajawal',sans-serif}
+.svc p{font-size:.94rem;color:var(--steel);font-weight:300;line-height:1.68;margin-bottom:18px;flex-grow:1}
+.svc .benefits{list-style:none;display:flex;flex-direction:column;gap:8px;padding-top:16px;border-top:1px solid var(--line)}
+.svc .benefits li{display:flex;gap:10px;align-items:flex-start;font-size:.84rem;color:var(--ink-2);font-weight:400}
+.svc .benefits li i{color:var(--accent-2);font-size:.72rem;margin-top:5px}
+
+.feature-strip{background:var(--ink);color:#fff;position:relative;overflow:hidden}
+.feature-strip::before{content:'';position:absolute;inset:0;background:radial-gradient(circle at 80% 20%,rgba(200,162,74,.16),transparent 55%);pointer-events:none}
+.feature-strip .section-tag{color:var(--steel-soft)}
+.feature-strip .section-tag::before{background:var(--accent)}
+.feature-strip .section-head p{color:var(--steel-soft)}
+.fs-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;position:relative}
+.fs-item{border:1px solid rgba(255,255,255,.12);border-radius:var(--r);padding:30px 26px;background:rgba(255,255,255,.03);transition:background .35s ease,border-color .35s ease,transform .35s ease}
+.fs-item:hover{background:rgba(255,255,255,.07);border-color:rgba(200,162,74,.45);transform:translateY(-4px)}
+.fs-item i{font-size:1.4rem;color:var(--accent);margin-bottom:16px;display:block}
+.fs-item h4{font-size:1.02rem;font-weight:600;margin-bottom:8px}
+.fs-item p{font-size:.88rem;color:var(--steel-soft);font-weight:300;line-height:1.62}
+
+.showcase{display:grid;grid-template-columns:1fr 1fr;gap:52px;align-items:center}
+.showcase-art{border-radius:24px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow-md);aspect-ratio:4/3;background:linear-gradient(160deg,#e9eff2,#d7e2e7)}
+.showcase-art svg{width:100%;height:100%}
+.showcase-list{list-style:none;display:flex;flex-direction:column;gap:16px;margin-top:28px}
+.showcase-list li{display:flex;gap:14px;align-items:flex-start}
+.showcase-list .ic{flex-shrink:0;width:26px;height:26px;border-radius:50%;background:var(--glass);color:var(--ink);display:grid;place-items:center;font-size:.7rem;margin-top:2px}
+.showcase-list .tt{font-weight:600;font-size:.95rem;margin-bottom:2px}
+.showcase-list .dd{font-size:.88rem;color:var(--steel);font-weight:300}
+
+.cta-wrap{position:relative}
+.cta{position:relative;overflow:hidden;border-radius:28px;background:var(--ink);padding:70px 56px;color:#fff;text-align:center}
+.cta::before{content:'';position:absolute;top:-50%;left:50%;width:900px;height:900px;background:radial-gradient(circle,rgba(200,162,74,.18),transparent 60%);transform:translateX(-50%);pointer-events:none}
+.cta h2{font-family:'Cormorant Garamond',serif;font-size:clamp(2rem,3.6vw,3rem);font-weight:600;margin-bottom:18px;position:relative;line-height:1.1}
+html[dir="rtl"] .cta h2{font-family:'Tajawal',sans-serif}
+.cta p{color:var(--steel-soft);max-width:56ch;margin:0 auto 34px;position:relative;font-weight:300}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;position:relative}
+.cta .btn-ghost{color:#fff;border-color:rgba(255,255,255,.25)}
+.cta .btn-ghost:hover{background:rgba(255,255,255,.1);border-color:#fff}
+
+.site-footer{background:#0a141b;color:#9fb2bd;padding:70px 0 30px}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:48px;padding-bottom:44px;border-bottom:1px solid rgba(255,255,255,.08)}
+.footer-grid .logo-name{color:#fff}
+.footer-about{font-size:.9rem;font-weight:300;line-height:1.7;max-width:38ch;margin-top:18px}
+.footer-col h4{color:#fff;font-size:.82rem;letter-spacing:.16em;text-transform:uppercase;margin-bottom:20px;font-weight:600}
+html[dir="rtl"] .footer-col h4{letter-spacing:.03em}
+.footer-col ul{list-style:none;display:flex;flex-direction:column;gap:11px}
+.footer-col a{font-size:.9rem;font-weight:300;transition:color .25s ease}
+.footer-col a:hover{color:var(--accent)}
+.footer-contact li{display:flex;gap:12px;align-items:center;font-size:.9rem;font-weight:300}
+.footer-contact i{color:var(--accent);width:16px}
+.footer-bottom{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:14px;padding-top:26px;font-size:.8rem;color:#5f7482}
+
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s cubic-bezier(.2,.7,.3,1),transform .7s cubic-bezier(.2,.7,.3,1)}
+.reveal.in{opacity:1;transform:none}
+
+@media(max-width:1024px){
+  .service-grid{grid-template-columns:repeat(2,1fr)}
+  .fs-grid{grid-template-columns:repeat(2,1fr)}
+  .showcase{grid-template-columns:1fr;gap:40px}
+  .footer-grid{grid-template-columns:1fr 1fr;gap:36px}
+}
+@media(max-width:820px){
+  .nav,.header-cta{display:none}
+  .burger{display:flex}
+  section{padding:68px 0}
+  .page-hero{padding:72px 0 64px}
+  .cta{padding:52px 26px}
+}
+@media(max-width:600px){
+  .container{padding:0 18px}
+  .service-grid,.fs-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr;gap:32px}
+  .footer-bottom{flex-direction:column;text-align:center}
+}
+@media(prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<header class="site-header" id="siteHeader">
+  <div class="container header-inner">
+    <a href="index.html" class="logo" aria-label="Pvcema">
+      <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Pvcema logo">
+        <rect x="5" y="5" width="54" height="54" rx="12" fill="#0e1b24"/>
+        <rect x="13" y="13" width="38" height="38" rx="3" fill="none" stroke="#c8a24a" stroke-width="2.4"/>
+        <line x1="32" y1="13" x2="32" y2="51" stroke="#c8a24a" stroke-width="1.6" opacity=".7"/>
+        <line x1="13" y1="32" x2="51" y2="32" stroke="#c8a24a" stroke-width="1.6" opacity=".7"/>
+        <rect x="16" y="16" width="13" height="13" fill="#e6eef1" opacity=".85"/>
+        <rect x="35" y="35" width="13" height="13" fill="#e6eef1" opacity=".55"/>
+      </svg>
+      <span class="logo-text">
+        <span class="logo-name">Pvcema</span>
+        <span class="logo-sub" data-i18n="logoSub">Fenêtres Aluminium</span>
+      </span>
+    </a>
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="index.html" data-i18n="navHome">Accueil</a>
+      <a href="about.html" data-i18n="navAbout">À propos</a>
+      <a href="services.html" class="active" data-i18n="navServices">Services</a>
+      <a href="contact.html" data-i18n="navContact">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <div class="lang-switch" role="group" aria-label="Langue">
+        <button type="button" id="btnFr" class="active" aria-pressed="true">FR</button>
+        <button type="button" id="btnAr" aria-pressed="false">AR</button>
+      </div>
+      <a href="tel:0560278888" class="btn btn-primary header-cta"><i class="fa-solid fa-phone"></i><span>0560 27 88 88</span></a>
+      <button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+  <div class="mobile-panel">
+    <button class="close-btn" id="closeMenu" aria-label="Fermer"><i class="fa-solid fa-xmark"></i></button>
+    <nav class="mobile-nav" aria-label="Navigation mobile">
+      <a href="index.html" data-i18n="navHome">Accueil</a>
+      <a href="about.html" data-i18n="navAbout">À propos</a>
+      <a href="services.html" class="active" data-i18n="navServices">Services</a>
+      <a href="contact.html" data-i18n="navContact">Contact</a>
+    </nav>
+    <a href="tel:0560278888" class="btn btn-primary"><i class="fa-solid fa-phone"></i><span>0560 27 88 88</span></a>
+  </div>
+</div>
+
+<section class="page-hero">
+  <svg class="bg-lines" viewBox="0 0 1200 400" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <g stroke="#ffffff" stroke-width="1" fill="none">
+      <rect x="100" y="70" width="170" height="260" rx="4"/>
+      <line x1="185" y1="70" x2="185" y2="330"/>
+      <line x1="100" y1="200" x2="270" y2="200"/>
+      <rect x="930" y="70" width="170" height="260" rx="4"/>
+      <line x1="1015" y1="70" x2="1015" y2="330"/>
+      <line x1="930" y1="200" x2="1100" y2="200"/>
+    </g>
+  </svg>
+  <div class="container">
+    <span class="eyebrow"><span class="dot"></span><span data-i18n="heroTag">Nos services</span></span>
+    <h1 class="serif" data-i18n="heroTitle">Des prestations en aluminium pensées avec précision</h1>
+    <p data-i18n="heroLead">Fenêtres sur mesure, châssis coulissants, vitrages et pose soignée : découvrez ce que Pvcema peut apporter à vos ouvertures.</p>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="section-tag" data-i18n="tagCore">Prestations principales</span>
+      <h2 class="serif" data-i18n="titleCore">L'essentiel de notre savoir-faire</h2>
+      <p data-i18n="leadCore">Chaque prestation part du même point : comprendre votre besoin et y répondre avec la bonne solution technique.</p>
+    </div>
+
+    <div class="service-grid">
+      <article class="svc reveal">
+        <div class="ico"><i class="fa-solid fa-window-maximize"></i></div>
+        <h3 data-i18n="s1t">Fenêtres sur mesure</h3>
+        <p data-i18n="s1d">Nous concevons vos fenêtres en aluminium en fonction de vos dimensions exactes, de l'exposition de la pièce et du style de votre façade. Le résultat : un ajustement précis et des lignes nettes.</p>
+        <ul class="benefits">
+          <li><i class="fa-solid fa-check"></i><span data-i18n="s1b1">Adaptation aux dimensions réelles</span></li>
+          <li><i class="fa-solid fa-check"></i><span data-i18n="s1b2">Profilés fins et solides</span></li>
+          <li><i class="fa-solid fa-check"></i><span data-i18n="s1b3">Finition soignée</span></li>
+        </ul>
+      </article>
+
+      <article class="svc reveal">
+        <div class="ico"><i class="fa-solid fa-layer-group"></i></div>
+        <h3 data-i18n="s2t">Châssis coulissants</h3>
+        <p data-i18n="s2d">Les châssis coulissants en aluminium offrent une ouverture généreuse sur l'extérieur. La légèreté du matériau et la fluidité des rails contribuent à un usage simple au quotidien.</p>
+        <ul class="benefits">
+          <li><i class="fa-solid fa-check"></i><span data-i18n="s2b1">Optimisation de l'espace</span></li>
+          <li><i class="fa-solid fa-check"></i><span data-i18n="s2b2">Manœuvre fluide</span></li>
+          <li><i class="fa-solid fa-check"></i><span data-i18n="s2b3">Apport de lumière naturelle</span></li>
+        </ul>
+      </article>
+
+      <article class="svc reveal">
+        <div class="ico"><i class="fa-solid fa-sun"></i></div>
+        <h3 data-i18n="s3t">Vitrages & lumière</h3>
+        <p data-i18n="s3d">Le vitrage est un choix déterminant pour le confort de votre intérieur. Nous vous orientons vers un type de verre adapté à l'orientation et à l'usage de la pièce.</p>
+        <ul class="benefits">
+          <li><i class="fa-solid fa-check"></i><span data-i18n="s3b1">Clarté visuelle</span></li>
+          <li><i class="fa-solid fa-check"></i><span data-i18n="s3b2">Adaptation à l'exposition</span></li>
+          <li><i class="fa-solid fa-check"></i><span data-i18n="s3b3">Confort d'usage</span></li>
+        </ul>
+      </article>
+
+      <article class="svc reveal">
+        <div class="ico"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+        <h3 data-i18n="s4t">Installation professionnelle</h3>
+        <p data-i18n="s4d">La qualité d'une fenêtre dépend aussi de sa pose. Nous procédons à une installation réglée avec attention pour que l'ouvrant manoeuvre sans effort et ferme parfaitement.</p>
+        <ul class="benefits">
+          <li><i class="fa-solid fa-check"></i><span data-i18n="s4b1">Réglages précis</span></li>
+          <li><i class="fa-solid fa-check"></i><span data-i18n="s4b2">Fermeture régulière</span></li>
+          <li><i class="fa-solid fa-check"></i><span data-i18n="s4b3">Résultat propre et net</span></li>
+        </ul>
+      </article>
+
+      <article class="svc reveal">
+        <div class="ico"><i class="fa-solid fa-house-chimney-window"></i></div>
+        <h3 data-i18n="s5t">Ouvertures architecturales</h3>
+        <p data-i18n="s5d">Grandes baies, ouvertures verticales ou fenêtres plus discrètes : l'aluminium s'adapte à différentes formes d'ouvertures sans alourdir l'ensemble architectural.</p>
+        <ul class="benefits">
+          <li><i class="fa-solid fa-check"></i><span data-i18n="s5b1">Intégration à la façade</span></li>
+          <li><i class="fa-solid fa-check"></i><span data-i18n="s5b2">Lignes discrètes</span></li>
+          <li><i class="fa-solid fa-check"></i><span data-i18n="s5b3">Harmonie visuelle</span></li>
+        </ul>
+      </article>
+
+      <article class="svc reveal">
+        <div class="ico"><i class="fa-solid fa-headset"></i></div>
+        <h3 data-i18n="s6t">Conseil & accompagnement</h3>
+        <p data-i18n="s6d">Avant, pendant et après votre projet, nous restons à votre écoute pour répondre à vos questions et clarifier chaque point technique.</p>
+        <ul class="benefits">
+          <li><i class="fa-solid fa-check"></i><span data-i18n="s6b1">Réponse à vos questions</span></li>
+          <li><i class="fa-solid fa-check"></i><span data-i18n="s6b2">Clarté des explications</span></li>
+          <li><i class="fa-solid fa-check"></i><span data-i18n="s6b3">Interlocuteur unique</span></li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="feature-strip">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="section-tag" data-i18n="tagBenefits">Les avantages de l'aluminium</span>
+      <h2 class="serif" data-i18n="titleBenefits">Pourquoi choisir l'aluminium pour vos fenêtres</h2>
+      <p data-i18n="leadBenefits">Un matériau éprouvé, qui répond à de nombreuses contraintes du quotidien tout en offrant une grande liberté de conception.</p>
+    </div>
+    <div class="fs-grid">
+      <div class="fs-item reveal">
+        <i class="fa-solid fa-feather"></i>
+        <h4 data-i18n="fb1t">Légèreté</h4>
+        <p data-i18n="fb1d">Des ouvrants plus faciles à manier, tout en restant robustes.</p>
+      </div>
+      <div class="fs-item reveal">
+        <i class="fa-solid fa-shield-halved"></i>
+        <h4 data-i18n="fb2t">Durabilité</h4>
+        <p data-i18n="fb2d">Une stabilité structurelle qui conserve le bon ajustement dans le temps.</p>
+      </div>
+      <div class="fs-item reveal">
+        <i class="fa-solid fa-sun-plant-wilt"></i>
+        <h4 data-i18n="fb3t">Résistance aux intempéries</h4>
+        <p data-i18n="fb3d">Un comportement fiable face à l'humidité, au vent et aux variations de température.</p>
+      </div>
+      <div class="fs-item reveal">
+        <i class="fa-solid fa-window-restore"></i>
+        <h4 data-i18n="fb4t">Finesse des profilés</h4>
+        <p data-i18n="fb4d">De fines sections qui offrent davantage de surface vitrée pour la lumière.</p>
+      </div>
+      <div class="fs-item reveal">
+        <i class="fa-solid fa-palette"></i>
+        <h4 data-i18n="fb5t">Finitions variées</h4>
+        <p data-i18n="fb5d">Plusieurs teintes et finitions permettent d'harmoniser les fenêtres à la façade.</p>
+      </div>
+      <div class="fs-item reveal">
+        <i class="fa-solid fa-leaf"></i>
+        <h4 data-i18n="fb6t">Entretien simple</h4>
+        <p data-i18n="fb6d">Un matériau qui demande peu d'entretien au fil des années.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container showcase">
+    <div class="showcase-art reveal" aria-hidden="true">
+      <svg viewBox="0 0 600 450" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustration de châssis coulissant en aluminium">
+        <defs>
+          <linearGradient id="csBg" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#f4f8f9"/><stop offset="1" stop-color="#dbe6ea"/>
+          </linearGradient>
+          <linearGradient id="csGlass" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#b6ccd7"/>
+          </linearGradient>
+        </defs>
+        <rect width="600" height="450" fill="url(#csBg)"/>
+        <rect x="60" y="60" width="480" height="330" rx="8" fill="#0e1b24"/>
+        <rect x="78" y="78" width="444" height="294" rx="4" fill="#16262f"/>
+        <rect x="88" y="88" width="212" height="274" rx="3" fill="url(#csGlass)"/>
+        <rect x="300" y="88" width="212" height="274" rx="3" fill="url(#csGlass)" opacity=".85"/>
+        <path d="M98 98 L250 98 L98 310 Z" fill="#ffffff" opacity=".38"/>
+        <path d="M310 98 L462 98 L310 310 Z" fill="#ffffff" opacity=".24"/>
+        <rect x="290" y="78" width="20" height="294" fill="#0e1b24"/>
+        <rect x="282" y="205" width="10" height="42" rx="5" fill="#c8a24a"/>
+        <rect x="308" y="205" width="10" height="42" rx="5" fill="#c8a24a"/>
+        <g stroke="#c8a24a" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".9">
+          <path d="M270 226 L240 226"/><path d="M252 214 L240 226 L252 238"/>
+          <path d="M330 226 L360 226"/><path d="M348 214 L360 226 L348 238"/>
+        </g>
+        <rect x="0" y="390" width="600" height="60" fill="#c9d8de"/>
+        <rect x="40" y="390" width="520" height="8" fill="#aebfc6"/>
+      </svg>
+    </div>
+    <div class="reveal">
+      <span class="section-tag" data-i18n="tagApproach">Notre approche</span>
+      <h2 class="serif" data-i18n="titleApproach">Un travail mené dans le détail</h2>
+      <p style="color:var(--steel);font-weight:300" data-i18n="leadApproach">Quel que soit votre projet, nous apportons le même soin aux choix techniques et à l'exécution.</p>
+      <ul class="showcase-list">
+        <li>
+          <span class="ic"><i class="fa-solid fa-check"></i></span>
+          <div>
+            <div class="tt" data-i18n="al1t">Analyse de votre besoin</div>
+            <div class="dd" data-i18n="al1d">Nous échangeons sur vos contraintes réelles avant de proposer la solution.</div>
+          </div>
+        </li>
+        <li>
+          <span class="ic"><i class="fa-solid fa-check"></i></span>
+          <div>
+            <div class="tt" data-i18n="al2t">Choix des dimensions et du vitrage</div>
+            <div class="dd" data-i18n="al2d">Chaque détail est pensé pour que l'ensemble fonctionne harmonieusement.</div>
+          </div>
+        </li>
+        <li>
+          <span class="ic"><i class="fa-solid fa-check"></i></span>
+          <div>
+            <div class="tt" data-i18n="al3t">Conception des profilés</div>
+            <div class="dd" data-i18n="al3d">L'assemblage aluminium est préparé avec soin pour une finition nette.</div>
+          </div>
+        </li>
+        <li>
+          <span class="ic"><i class="fa-solid fa-check"></i></span>
+          <div>
+            <div class="tt" data-i18n="al4t">Installation & vérification finale</div>
+            <div class="dd" data-i18n="al4d">Nous vérifions la manœuvre et la fermeture avant de vous remettre le projet.</div>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="container cta-wrap">
+    <div class="cta reveal">
+      <span class="section-tag" style="justify-content:center;display:flex" data-i18n="ctaTag">Un devis sur mesure</span>
+      <h2 class="serif" data-i18n="ctaTitle">Discutons de votre projet de fenêtres en aluminium</h2>
+      <p data-i18n="ctaText">Prenez contact avec nous pour décrire votre projet. Nous vous répondrons avec précision et simplicité.</p>
+      <div class="hero-actions">
+        <a href="tel:0560278888" class="btn btn-accent"><i class="fa-solid fa-phone"></i><span>0560 27 88 88</span></a>
+        <a href="contact.html" class="btn btn-ghost"><span data-i18n="ctaContact">Nous écrire</span><i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="logo">
+          <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="width:40px;height:40px">
+            <rect x="5" y="5" width="54" height="54" rx="12" fill="#132028"/>
+            <rect x="13" y="13" width="38" height="38" rx="3" fill="none" stroke="#c8a24a" stroke-width="2.4"/>
+            <line x1="32" y1="13" x2="32" y2="51" stroke="#c8a24a" stroke-width="1.6" opacity=".7"/>
+            <line x1="13" y1="32" x2="51" y2="32" stroke="#c8a24a" stroke-width="1.6" opacity=".7"/>
+          </svg>
+          <span class="logo-text">
+            <span class="logo-name">Pvcema</span>
+            <span class="logo-sub" data-i18n="logoSub">Fenêtres Aluminium</span>
+          </span>
+        </div>
+        <p class="footer-about" data-i18n="footAbout">Spécialiste de la fenêtre en aluminium. Nous concevons et installons des ouvertures fiables, lumineuses et durables.</p>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="footNav">Navigation</h4>
+        <ul>
+          <li><a href="index.html" data-i18n="navHome">Accueil</a></li>
+          <li><a href="about.html" data-i18n="navAbout">À propos</a></li>
+          <li><a href="services.html" data-i18n="navServices">Services</a></li>
+          <li><a href="contact.html" data-i18n="navContact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="footContact">Contact</h4>
+        <ul class="footer-contact">
+          <li><i class="fa-solid fa-phone"></i><a href="tel:0560278888">0560 27 88 88</a></li>
+          <li><i class="fa-solid fa-location-dot"></i><span data-i18n="footLoc">Algérie</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Pvcema. <span data-i18n="footRights">Tous droits réservés.</span></span>
+      <span data-i18n="footMade">Menuiserie aluminium</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  const T = {
+    fr:{
+      logoSub:"Fenêtres Aluminium",
+      navHome:"Accueil", navAbout:"À propos", navServices:"Services", navContact:"Contact",
+      heroTag:"Nos services",
+      heroTitle:"Des prestations en aluminium pensées avec précision",
+      heroLead:"Fenêtres sur mesure, châssis coulissants, vitrages et pose soignée : découvrez ce que Pvcema peut apporter à vos ouvertures.",
+      tagCore:"Prestations principales", titleCore:"L'essentiel de notre savoir-faire",
+      leadCore:"Chaque prestation part du même point : comprendre votre besoin et y répondre avec la bonne solution technique.",
+      s1t:"Fenêtres sur mesure",
+      s1d:"Nous concevons vos fenêtres en aluminium en fonction de vos dimensions exactes, de l'exposition de la pièce et du style de votre façade. Le résultat : un ajustement précis et des lignes nettes.",
+      s1b1:"Adaptation aux dimensions réelles", s1b2:"Profilés fins et solides", s1b3:"Finition soignée",
+      s2t:"Châssis coulissants",
+      s2d:"Les châssis coulissants en aluminium offrent une ouverture généreuse sur l'extérieur. La légèreté du matériau et la fluidité des rails contribuent à un usage simple au quotidien.",
+      s2b1:"Optimisation de l'espace", s2b2:"Manœuvre fluide", s2b3:"Apport de lumière naturelle",
+      s3t:"Vitrages & lumière",
+      s3d:"Le vitrage est un choix déterminant pour le confort de votre intérieur. Nous vous orientons vers un type de verre adapté à l'orientation et à l'usage de la pièce.",
+      s3b1:"Clarté visuelle", s3b2:"Adaptation à l'exposition", s3b3:"Confort d'usage",
+      s4t:"Installation professionnelle",
+      s4d:"La qualité d'une fenêtre dépend aussi de sa pose. Nous procédons à une installation réglée avec attention pour que l'ouvrant manoeuvre sans effort et ferme parfaitement.",
+      s4b1:"Réglages précis", s4b2:"Fermeture régulière", s4b3:"Résultat propre et net",
+      s5t:"Ouvertures architecturales",
+      s5d:"Grandes baies, ouvertures verticales ou fenêtres plus discrètes : l'aluminium s'adapte à différentes formes d'ouvertures sans alourdir l'ensemble architectural.",
+      s5b1:"Intégration à la façade", s5b2:"Lignes discrètes", s5b3:"Harmonie visuelle",
+      s6t:"Conseil & accompagnement",
+      s6d:"Avant, pendant et après votre projet, nous restons à votre écoute pour répondre à vos questions et clarifier chaque point technique.",
+      s6b1:"Réponse à vos questions", s6b2:"Clarté des explications", s6b3:"Interlocuteur unique",
+      tagBenefits:"Les avantages de l'aluminium",
+      titleBenefits:"Pourquoi choisir l'aluminium pour vos fenêtres",
+      leadBenefits:"Un matériau éprouvé, qui répond à de nombreuses contraintes du quotidien tout en offrant une grande liberté de conception.",
+      fb1t:"Légèreté", fb1d:"Des ouvrants plus faciles à manier, tout en restant robustes.",
+      fb2t:"Durabilité", fb2d:"Une stabilité structurelle qui conserve le bon ajustement dans le temps.",
+      fb3t:"Résistance aux intempéries", fb3d:"Un comportement fiable face à l'humidité, au vent et aux variations de température.",
+      fb4t:"Finesse des profilés", fb4d:"De fines sections qui offrent davantage de surface vitrée pour la lumière.",
+      fb5t:"Finitions variées", fb5d:"Plusieurs teintes et finitions permettent d'harmoniser les fenêtres à la façade.",
+      fb6t:"Entretien simple", fb6d:"Un matériau qui demande peu d'entretien au fil des années.",
+      tagApproach:"Notre approche", titleApproach:"Un travail mené dans le détail",
+      leadApproach:"Quel que soit votre projet, nous apportons le même soin aux choix techniques et à l'exécution.",
+      al1t:"Analyse de votre besoin", al1d:"Nous échangeons sur vos contraintes réelles avant de proposer la solution.",
+      al2t:"Choix des dimensions et du vitrage", al2d:"Chaque détail est pensé pour que l'ensemble fonctionne harmonieusement.",
+      al3t:"Conception des profilés", al3d:"L'assemblage aluminium est préparé avec soin pour une finition nette.",
+      al4t:"Installation & vérification finale", al4d:"Nous vérifions la manœuvre et la fermeture avant de vous remettre le projet.",
+      ctaTag:"Un devis sur mesure",
+      ctaTitle:"Discutons de votre projet de fenêtres en aluminium",
+      ctaText:"Prenez contact avec nous pour décrire votre projet. Nous vous répondrons avec précision et simplicité.",
+      ctaContact:"Nous écrire",
+      footAbout:"Spécialiste de la fenêtre en aluminium. Nous concevons et installons des ouvertures fiables, lumineuses et durables.",
+      footNav:"Navigation", footContact:"Contact", footLoc:"Algérie",
+      footRights:"Tous droits réservés.", footMade:"Menuiserie aluminium"
+    },
+    ar:{
+      logoSub:"نوافذ الألمنيوم",
+      navHome:"الرئيسية", navAbout:"من نحن", navServices:"خدماتنا", navContact:"اتصل بنا",
+      heroTag:"خدماتنا",
+      heroTitle:"خدمات ألمنيوم مصممة بدقة",
+      heroLead:"نوافذ حسب الطلب، إطارات منزلقة، زجاج وتركيب متقن: اكتشف ما تقدمه Pvcema لفتحاتك.",
+      tagCore:"الخدمات الأساسية", titleCore:"جوهر خبرتنا",
+      leadCore:"كل خدمة تنطلق من النقطة نفسها: فهم حاجتك والاستجابة إليها بالحل التقني الملائم.",
+      s1t:"نوافذ حسب الطلب",
+      s1d:"نصمم نوافذك من الألمنيوم وفق مقاساتك الدقيقة، وتوجيه الغرفة، وطابع واجهتك. النتيجة: ضبط دقيق وخطوط نظيفة.",
+      s1b1:"تكيّف مع المقاسات الفعلية", s1b2:"مقاطع رفيعة ومتينة", s1b3:"تشطيب متقن",
+      s2t:"إطارات منزلقة",
+      s2d:"توفّر الإطارات المنزلقة من الألمنيوم فتحة واسعة على الخارج. خفّة المادة وسلاسة المجاري تساهم في استخدام سهل يومياً.",
+      s2b1:"الاستفادة من المساحة", s2b2:"حركة سلسة", s2b3:"إدخال الضوء الطبيعي",
+      s3t:"الزجاج والإضاءة",
+      s3d:"الزجاج خيار حاسم لراحة منزلك. نوجهك نحو نوع الزجاج الملائم لتوجيه الغرفة واستعمالها.",
+      s3b1:"وضوح بصري", s3b2:"ملاءمة للتوجيه", s3b3:"راحة في الاستخدام",
+      s4t:"تركيب احترافي",
+      s4d:"جودة النافذة تعتمد أيضاً على تركيبها. نقوم بتركيب مضبوط بعناية لتُحرَّك الفتحة دون جهد وتُغلق بإحكام.",
+      s4b1:"ضبط دقيق", s4b2:"إغلاق منتظم", s4b3:"نتيجة نظيفة ومتقنة",
+      s5t:"فتحات معمارية",
+      s5d:"فتحات كبيرة، فتحات عمودية أو نوافذ أصغر: يتلاءم الألمنيوم مع أشكال متعددة دون إثقال المعمار.",
+      s5b1:"انسجام مع الواجهة", s5b2:"خطوط هادئة", s5b3:"تناغم بصري",
+      s6t:"استشارة ومرافقة",
+      s6d:"قبل مشروعك وأثنائه وبعده، نبقى في تواصل معك للإجابة عن أسئلتك وتوضيح كل نقطة تقنية.",
+      s6b1:"الإجابة عن أسئلتك", s6b2:"توضيح مفهوم", s6b3:"شخص واحد مسؤول",
+      tagBenefits:"مزايا الألمنيوم",
+      titleBenefits:"لماذا تختار الألمنيوم لنوافذك",
+      leadBenefits:"مادة أثبتت نفسها، تستجيب لمختلف متطلبات الحياة اليومية مع حرية كبيرة في التصميم.",
+      fb1t:"الخفة", fb1d:"فتحات أسهل في الحركة مع الحفاظ على المتانة.",
+      fb2t:"المتانة", fb2d:"استقرار بنيوي يحافظ على الضبط الجيد مع مرور الوقت.",
+      fb3t:"مقاومة العوامل الجوية", fb3d:"سلوك موثوق أمام الرطوبة والرياح وتغيّرات درجة الحرارة.",
+      fb4t:"رفّة المقاطع", fb4d:"أقسام رفيعة تتيح مساحة زجاجية أكبر للضوء.",
+      fb5t:"تشطيبات متنوعة", fb5d:"عدة درجات وتشطيبات لتنسيق النوافذ مع الواجهة.",
+      fb6t:"صيانة سهلة", fb6d:"مادة تتطلب عناية قليلة على مرّ السنين.",
+      tagApproach:"طريقتنا", titleApproach:"عمل يُدار بالتفصيل",
+      leadApproach:"مهما كان مشروعك، نولي العناية نفسها للخيارات التقنية والتنفيذ.",
+      al1t:"تحليل حاجتك", al1d:"نتحاور حول قيودك الحقيقية قبل اقتراح الحل.",
+      al2t:"اختيار المقاسات والزجاج", al2d:"كل تفصيل يُدرس ليتناسق المجموع برقة.",
+      al3t:"تصميم المقاطع", al3d:"يُجهَّز تجميع الألمنيوم بعناية للتشطيب النظيف.",
+      al4t:"التركيب والتحقق النهائي", al4d:"نتحقق من الحركة والإغلاق قبل تسليم المشروع.",
+      ctaTag:"عرض سعر حسب الطلب",
+      ctaTitle:"لنتحدث عن مشروع نوافذ الألمنيوم الخاص بك",
+      ctaText:"تواصل معنا لوصف مشروعك. سنرد عليك بوضوح وبساطة.",
+      ctaContact:"راسلنا",
+      footAbout:"مختصون في نوافذ الألمنيوم. نصمم ونركب فتحات متينة ومضيئة ودائمة.",
+      footNav:"التنقل", footContact:"اتصال", footLoc:"الجزائر",
+      footRights:"جميع الحقوق محفوظة.", footMade:"نجارة الألمنيوم"
+    }
+  };
+  let lang='fr';
+  const html=document.documentElement;
+  const btnFr=document.getElementById('btnFr');
+  const btnAr=document.getElementById('btnAr');
+  function applyLang(l){
+    lang=l;
+    html.lang=(l==='ar')?'ar':'fr';
+    html.dir=(l==='ar')?'rtl':'ltr';
+    btnFr.classList.toggle('active',l==='fr');
+    btnAr.classList.toggle('active',l==='ar');
+    btnFr.setAttribute('aria-pressed',String(l==='fr'));
+    btnAr.setAttribute('aria-pressed',String(l==='ar'));
+    document.querySelectorAll('[data-i18n]').forEach(el=>{
+      const k=el.getAttribute('data-i18n');
+      if(T[l]&&T[l][k]!==undefined) el.textContent=T[l][k];
+    });
+    try{localStorage.setItem('pvcema_lang',l);}catch(e){}
+  }
+  btnFr.addEventListener('click',()=>applyLang('fr'));
+  btnAr.addEventListener('click',()=>applyLang('ar'));
+  let saved='fr';
+  try{saved=localStorage.getItem('pvcema_lang')||'fr';}catch(e){}
+  applyLang(saved);
+
+  const header=document.getElementById('siteHeader');
+  window.addEventListener('scroll',()=>{header.classList.toggle('scrolled',window.scrollY>20);},{passive:true});
+
+  const burger=document.getElementById('burger');
+  const menu=document.getElementById('mobileMenu');
+  const closeBtn=document.getElementById('closeMenu');
+  function openMenu(){menu.classList.add('open');menu.setAttribute('aria-hidden','false');burger.setAttribute('aria-expanded','true');}
+  function closeMenu(){menu.classList.remove('open');menu.setAttribute('aria-hidden','true');burger.setAttribute('aria-expanded','false');}
+  burger.addEventListener('click',openMenu);
+  closeBtn.addEventListener('click',closeMenu);
+  menu.addEventListener('click',e=>{if(e.target===menu)closeMenu();});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMenu();});
+
+  const io=new IntersectionObserver((entries)=>{
+    entries.forEach(en=>{if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}});
+  },{threshold:.12,rootMargin:'0px 0px -40px 0px'});
+  document.querySelectorAll('.reveal').forEach((el,i)=>{el.style.transitionDelay=(i%4*60)+'ms';io.observe(el);});
+})();
+</script>
+</body>
+</html>

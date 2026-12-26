@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AKTIN — Agence Digitale Santé | Ain Benian</title>
+<meta name="description" content="AKTIN, agence digitale spécialisée santé à Ain Benian. Communication, identité et présence digitale pour les professionnels de la santé.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Cormorant+Garamond:wght@500;600;700&family=Noto+Kufi+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --ink:#0B1F1A;
+  --ink-2:#123329;
+  --deep:#07332A;
+  --teal:#0E8C7B;
+  --teal-2:#17B39C;
+  --mint:#D9F2EA;
+  --mint-2:#EFF9F5;
+  --sand:#F7F4EE;
+  --paper:#FFFFFF;
+  --gold:#C9A227;
+  --muted:#5A6F68;
+  --line:rgba(11,31,26,.12);
+  --shadow-sm:0 2px 10px rgba(7,51,42,.06);
+  --shadow:0 18px 50px -18px rgba(7,51,42,.32);
+  --radius:22px;
+  --maxw:1180px;
+  --ff-display:'Cormorant Garamond',Georgia,serif;
+  --ff-body:'Plus Jakarta Sans',system-ui,-apple-system,Segoe UI,sans-serif;
+}
+html{scroll-behavior:smooth}
+body{
+  margin:0;font-family:var(--ff-body);color:var(--ink);background:var(--sand);
+  line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden;
+}
+html[dir="rtl"] body{font-family:'Noto Kufi Arabic','Plus Jakarta Sans',sans-serif}
+h1,h2,h3,h4{line-height:1.1;margin:0;letter-spacing:-.02em;font-weight:800}
+p{margin:0}
+a{color:inherit;text-decoration:none}
+img,svg{max-width:100%;display:block}
+ul{margin:0;padding:0;list-style:none}
+.wrap{width:100%;max-width:var(--maxw);margin-inline:auto;padding-inline:22px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--deep);color:#fff;padding:12px 18px;border-radius:0 0 12px 0;z-index:999}
+.skip:focus{left:0}
+
+/* ---------- NAV ---------- */
+.nav{
+  position:sticky;top:0;z-index:100;background:rgba(247,244,238,.86);
+  backdrop-filter:blur(14px);border-bottom:1px solid var(--line);
+}
+.nav-in{display:flex;align-items:center;justify-content:space-between;gap:18px;padding-block:14px}
+.brand{display:flex;align-items:center;gap:12px}
+.brand-name{font-family:var(--ff-display);font-size:1.5rem;font-weight:700;letter-spacing:.04em;color:var(--deep)}
+.brand-sub{display:block;font-family:var(--ff-body);font-size:.62rem;letter-spacing:.22em;text-transform:uppercase;color:var(--teal);font-weight:700;margin-top:-4px}
+html[dir="rtl"] .brand-name{font-family:'Noto Kufi Arabic',serif;letter-spacing:0}
+html[dir="rtl"] .brand-sub{letter-spacing:0;font-size:.66rem}
+.nav-links{display:flex;align-items:center;gap:6px}
+.nav-links a{
+  padding:10px 16px;border-radius:999px;font-size:.9rem;font-weight:600;color:var(--ink-2);
+  transition:background .25s,color .25s;position:relative;
+}
+.nav-links a:hover{background:var(--mint);color:var(--deep)}
+.nav-links a.active{background:var(--deep);color:#fff}
+.nav-cta{
+  display:inline-flex;align-items:center;gap:9px;padding:11px 20px;border-radius:999px;
+  background:linear-gradient(135deg,var(--teal),var(--deep));color:#fff;font-weight:700;font-size:.88rem;
+  box-shadow:0 10px 26px -12px rgba(14,140,123,.9);transition:transform .25s,box-shadow .25s;
+}
+.nav-cta:hover{transform:translateY(-2px);box-shadow:0 16px 32px -12px rgba(14,140,123,.9)}
+.nav-tools{display:flex;align-items:center;gap:10px}
+.lang{
+  display:inline-flex;background:#fff;border:1px solid var(--line);border-radius:999px;padding:3px;
+  box-shadow:var(--shadow-sm);
+}
+.lang button{
+  border:0;background:transparent;cursor:pointer;font-family:var(--ff-body);font-weight:700;font-size:.78rem;
+  padding:7px 13px;border-radius:999px;color:var(--muted);transition:.25s;
+}
+.lang button.on{background:var(--deep);color:#fff}
+.burger{
+  display:none;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);background:#fff;
+  cursor:pointer;align-items:center;justify-content:center;color:var(--deep);font-size:1.05rem;
+}
+.mobile{
+  display:none;border-top:1px solid var(--line);background:var(--sand);
+}
+.mobile.open{display:block}
+.mobile a{display:block;padding:15px 22px;font-weight:600;border-bottom:1px solid rgba(11,31,26,.06);color:var(--ink-2)}
+.mobile a.active{color:var(--teal)}
+.mobile .m-cta{margin:16px 22px;display:inline-flex}
+
+/* ---------- HERO ---------- */
+.hero{position:relative;overflow:hidden;background:
+  radial-gradient(1100px 600px at 85% -10%,rgba(23,179,156,.20),transparent 60%),
+  radial-gradient(800px 500px at 5% 110%,rgba(201,162,39,.14),transparent 62%),
+  lin-gradient(var(--sand),#fff);
+  background-color:var(--sand);
+  padding-block:78px 88px;
+}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:52px;align-items:center}
+.pill{
+  display:inline-flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--line);
+  padding:8px 16px 8px 10px;border-radius:999px;font-size:.76rem;font-weight:700;letter-spacing:.1em;
+  text-transform:uppercase;color:var(--deep);box-shadow:var(--shadow-sm);
+}
+html[dir="rtl"] .pill{letter-spacing:0;text-transform:none;font-size:.82rem}
+.pill i{color:var(--teal)}
+.hero h1{margin:22px 0 18px;font-size:clamp(2.4rem,5.4vw,4.1rem)}
+.hero h1 em{font-family:var(--ff-display);font-style:normal;font-weight:600;color:var(--teal);letter-spacing:0}
+html[dir="rtl"] .hero h1 em{font-family:'Noto Kufi Arabic',serif;font-weight:700}
+.hero p.lead{font-size:1.07rem;color:var(--muted);max-width:52ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:32px}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 28px;border-radius:999px;
+  font-weight:700;font-size:.94rem;cursor:pointer;border:1px solid transparent;transition:all .28s ease;
+  font-family:inherit;
+}
+.btn-primary{background:linear-gradient(135deg,var(--teal),var(--deep));color:#fff;box-shadow:0 18px 38px -18px rgba(14,140,123,.95)}
+.btn-primary:hover{transform:translateY(-3px);box-shadow:0 24px 46px -18px rgba(14,140,123,.95)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--deep);box-shadow:var(--shadow-sm)}
+.btn-ghost:hover{transform:translateY(-3px);border-color:var(--teal);color:var(--teal)}
+.hero-stats{display:flex;gap:30px;margin-top:38px;flex-wrap:wrap}
+.hstat strong{display:block;font-family:var(--ff-display);font-size:1.9rem;color:var(--deep);line-height:1}
+.hstat span{font-size:.78rem;color:var(--muted);font-weight:600;letter-spacing:.04em}
+html[dir="rtl"] .hstat span{letter-spacing:0}
+
+.hero-visual{position:relative}
+.hero-visual svg{width:100%;height:auto;filter:drop-shadow(0 30px 50px rgba(7,51,42,.16))}
+.orb{position:absolute;border-radius:50%;filter:blur(40px);opacity:.55;z-index:0}
+
+/* ---------- SECTIONS ---------- */
+section{position:relative}
+.sec{padding-block:88px}
+.sec-head{max-width:720px;margin-bottom:52px}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:9px;font-size:.74rem;font-weight:800;letter-spacing:.2em;
+  text-transform:uppercase;color:var(--teal);margin-bottom:16px;
+}
+html[dir="rtl"] .eyebrow{letter-spacing:0;font-size:.8rem}
+.eyebrow::before{content:"";width:26px;height:2px;background:var(--teal);border-radius:2px}
+.sec-head h2{font-size:clamp(1.9rem,3.6vw,2.7rem)}
+.sec-head p{margin-top:16px;color:var(--muted);font-size:1.02rem}
+.alt{background:#fff}
+
+/* cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:26px}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:32px;
+  box-shadow:var(--shadow-sm);transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s,border-color .35s;
+  position:relative;overflow:hidden;
+}
+.card:hover{transform:translateY(-8px);box-shadow:var(--shadow);border-color:rgba(14,140,123,.35)}
+.card::after{
+  content:"";position:absolute;inset:0;border-radius:var(--radius);pointer-events:none;
+  background:linear-gradient(135deg,rgba(23,179,156,.07),transparent 55%);opacity:0;transition:opacity .35s;
+}
+.card:hover::after{opacity:1}
+.icon-box{
+  width:56px;height:56px;border-radius:16px;display:grid;place-items:center;font-size:1.2rem;color:var(--teal);
+  background:linear-gradient(135deg,var(--mint),#fff);border:1px solid rgba(14,140,123,.16);margin-bottom:20px;
+}
+.card h3{font-size:1.16rem;margin-bottom:10px;font-weight:700;letter-spacing:-.01em}
+.card p{color:var(--muted);font-size:.95rem}
+
+/* about split */
+.split{display:grid;grid-template-columns:.95fr 1.05fr;gap:60px;align-items:center}
+.philo{
+  background:linear-gradient(160deg,var(--deep),#0B2A22);color:#fff;border-radius:28px;padding:44px;
+  position:relative;overflow:hidden;
+}
+.philo::before{content:"";position:absolute;width:320px;height:320px;border-radius:50%;background:radial-gradient(circle,rgba(23,179,156,.45),transparent 70%);top:-120px;inset-inline-end:-90px}
+.philo h3{font-family:var(--ff-display);font-size:1.9rem;font-weight:600;position:relative}
+html[dir="rtl"] .philo h3{font-family:'Noto Kufi Arabic',serif;font-weight:600}
+.philo p{color:rgba(255,255,255,.74);margin-top:16px;position:relative;font-size:.97rem}
+.checks{margin-top:26px;display:grid;gap:14px;position:relative}
+.checks li{display:flex;gap:13px;align-items:flex-start;font-size:.95rem;color:rgba(255,255,255,.92)}
+.checks i{color:var(--teal-2);margin-top:4px}
+
+/* showcase */
+.showcase{background:linear-gradient(180deg,#fff,var(--mint-2));border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.showcase-in{display:grid;grid-template-columns:1fr 1fr;gap:54px;align-items:center}
+.showcase-art{background:#fff;border:1px solid var(--line);border-radius:28px;padding:26px;box-shadow:var(--shadow)}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(135deg,var(--deep),#0B3B30 55%,var(--teal));color:#fff;border-radius:32px;
+  padding:56px 48px;display:grid;grid-template-columns:1.2fr .8fr;gap:36px;align-items:center;
+  position:relative;overflow:hidden;box-shadow:0 40px 80px -40px rgba(7,51,42,.75);
+}
+.cta-band::after{content:"";position:absolute;width:420px;height:420px;border-radius:50%;border:1px solid rgba(255,255,255,.14);inset-inline-end:-140px;bottom:-200px}
+.cta-band h2{font-size:clamp(1.7rem,3vw,2.4rem)}
+.cta-band p{color:rgba(255,255,255,.78);margin-top:14px;max-width:56ch}
+.cta-actions{display:flex;flex-direction:column;gap:14px;position:relative;z-index:2}
+.cta-actions .btn{width:100%}
+.btn-light{background:#fff;color:var(--deep)}
+.btn-light:hover{transform:translateY(-3px);box-shadow:0 20px 40px -18px rgba(0,0,0,.5)}
+.btn-outline{background:transparent;border:1px solid rgba(255,255,255,.4);color:#fff}
+.btn-outline:hover{background:rgba(255,255,255,.12);transform:translateY(-3px)}
+
+/* footer */
+footer{background:var(--ink);color:rgba(255,255,255,.66);padding-block:64px 28px;margin-top:0}
+.f-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:44px}
+.f-brand{display:flex;align-items:center;gap:12px;margin-bottom:18px}
+.f-brand .brand-name{color:#fff}
+.f-col h4{color:#fff;font-size:.82rem;letter-spacing:.18em;text-transform:uppercase;margin-bottom:18px}
+html[dir="rtl"] .f-col h4{letter-spacing:0;font-size:.9rem}
+.f-col a,.f-col li{margin-bottom:11px;font-size:.92rem;transition:color .25s}
+.f-col a:hover{color:var(--teal-2)}
+.f-bottom{border-top:1px solid rgba(255,255,255,.1);margin-top:46px;padding-top:22px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:.84rem}
+.f-note{color:rgba(255,255,255,.4)}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s cubic-bezier(.2,.8,.2,1),transform .7s cubic-bezier(.2,.8,.2,1)}
+.reveal.in{opacity:1;transform:none}
+
+/* floating phone */
+.fab{
+  position:fixed;inset-inline-end:22px;bottom:22px;z-index:90;width:58px;height:58px;border-radius:50%;
+  display:grid;place-items:center;background:linear-gradient(135deg,var(--teal),var(--deep));color:#fff;
+  font-size:1.15rem;box-shadow:0 18px 38px -14px rgba(14,140,123,.95);transition:transform .3s;
+}
+.fab:hover{transform:scale(1.08)}
+
+@media(max-width:960px){
+  .hero-grid,.split,.showcase-in,.cta-band{grid-template-columns:1fr}
+  .grid-3{grid-template-columns:1fr 1fr}
+  .f-grid{grid-template-columns:1fr 1fr}
+  .nav-cta{display:none}
+}
+@media(max-width:720px){
+  .nav-links{display:none}
+  .burger{display:flex}
+  .hero{padding-block:52px 64px}
+  .sec{padding-block:64px}
+  .grid-3,.grid-2,.f-grid{grid-template-columns:1fr}
+  .cta-band{padding:38px 26px;border-radius:24px}
+  .philo{padding:32px 26px}
+  .hero-stats{gap:22px}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+
+<header class="nav">
+  <div class="wrap nav-in">
+    <a href="index.html" class="brand" aria-label="AKTIN">
+      <svg width="42" height="42" viewBox="0 0 48 48" aria-hidden="true">
+        <defs>
+          <linearGradient id="lgA" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#17B39C"/><stop offset="1" stop-color="#07332A"/>
+          </linearGradient>
+        </defs>
+        <rect x="2" y="2" width="44" height="44" rx="14" fill="url(#lgA)"/>
+        <path d="M24 12 L34 36 H28.6 L26.6 30.6 H21.4 L19.4 36 H14 Z M24 19.4 L22.3 26.2 H25.7 Z" fill="#fff"/>
+        <circle cx="24" cy="34.6" r="2" fill="#C9A227"/>
+      </svg>
+      <span>
+        <span class="brand-name">AKTIN</span>
+        <span class="brand-sub" data-i18n="brandSub">Agence Digitale Santé</span>
+      </span>
+    </a>
+
+    <nav class="nav-links" aria-label="Navigation">
+      <a href="index.html" class="active" data-i18n="navHome">Accueil</a>
+      <a href="about.html" data-i18n="navAbout">À propos</a>
+      <a href="services.html" data-i18n="navServices">Services</a>
+      <a href="contact.html" data-i18n="navContact">Contact</a>
+    </nav>
+
+    <div class="nav-tools">
+      <div class="lang" role="group" aria-label="Langue / اللغة">
+        <button type="button" data-lang="fr" class="on">FR</button>
+        <button type="button" data-lang="ar">AR</button>
+      </div>
+      <a class="nav-cta" href="tel:0555107541">
+        <i class="fa-solid fa-phone"></i>
+        <span dir="ltr">0555 10 75 41</span>
+      </a>
+      <button class="burger" id="burger" aria-label="Menu" aria-expanded="false">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+  </div>
+  <div class="mobile" id="mobile">
+    <a href="index.html" class="active" data-i18n="navHome">Accueil</a>
+    <a href="about.html" data-i18n="navAbout">À propos</a>
+    <a href="services.html" data-i18n="navServices">Services</a>
+    <a href="contact.html" data-i18n="navContact">Contact</a>
+    <a class="btn btn-primary m-cta" href="tel:0555107541"><i class="fa-solid fa-phone"></i> <span dir="ltr">0555 10 75 41</span></a>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="pill"><i class="fa-solid fa-heart-pulse"></i> <span data-i18n="heroPill">Communication santé — Ain Benian</span></span>
+      <h1 data-i18n-html="heroTitle">Le digital au service de <em>la santé</em>.</h1>
+      <p class="lead" data-i18n="heroLead">
+        AKTIN est une agence digitale dédiée aux professionnels de la santé. Nous concevons une communication claire, éthique et visuelle qui rapproche les praticiens, les cliniques et les pharmacies de leurs patients.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="services.html"><span data-i18n="heroBtn1">Découvrir nos services</span> <i class="fa-solid fa-arrow-right" dir="ltr"></i></a>
+        <a class="btn btn-ghost" href="contact.html"><span data-i18n="heroBtn2">Nous contacter</span></a>
+      </div>
+      <div class="hero-stats">
+        <div class="hstat"><strong data-i18n="stat1t">5.0</strong><span data-i18n="stat1s">Note affichée</span></div>
+        <div class="hstat"><strong data-i18n="stat2t">360°</strong><span data-i18n="stat2s">Approche globale</span></div>
+        <div class="hstat"><strong data-i18n="stat3t">FR / AR</strong><span data-i18n="stat3s">Bilinguisme maîtrisé</span></div>
+      </div>
+    </div>
+
+    <div class="hero-visual" aria-hidden="true">
+      <div class="orb" style="width:260px;height:260px;background:#17B39C;top:-30px;inset-inline-start:-40px"></div>
+      <div class="orb" style="width:200px;height:200px;background:#C9A227;bottom:-40px;inset-inline-end:-20px"></div>
+      <svg viewBox="0 0 560 520" role="img" aria-label="Illustration abstraite AKTIN">
+        <defs>
+          <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#17B39C"/><stop offset="1" stop-color="#07332A"/></linearGradient>
+          <linearGradient id="g2" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#EFF9F5"/><stop offset="1" stop-color="#D9F2EA"/></linearGradient>
+        </defs>
+        <circle cx="280" cy="260" r="215" fill="url(#g2)"/>
+        <circle cx="280" cy="260" r="215" fill="none" stroke="rgba(14,140,123,.2)" stroke-dasharray="6 10"/>
+        <circle cx="280" cy="260" r="160" fill="#fff" stroke="rgba(14,140,123,.16)"/>
+        <!-- croix santé -->
+        <rect x="252" y="170" width="56" height="180" rx="20" fill="url(#g1)"/>
+        <rect x="190" y="232" width="180" height="56" rx="20" fill="url(#g1)" opacity=".92"/>
+        <!-- onde ECG -->
+        <path d="M96 260 H150 L166 232 L184 292 L204 244 L220 268 H300" fill="none" stroke="#C9A227" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+        <!-- points -->
+        <circle cx="392" cy="150" r="10" fill="#17B39C"/>
+        <circle cx="430" cy="210" r="6" fill="#07332A" opacity=".5"/>
+        <circle cx="140" cy="372" r="8" fill="#C9A227"/>
+        <circle cx="420" cy="368" r="12" fill="none" stroke="#17B39C" stroke-width="3"/>
+        <!-- écran digital -->
+        <rect x="330" y="300" width="150" height="112" rx="18" fill="#fff" stroke="rgba(14,140,123,.22)"/>
+        <rect x="346" y="318" width="70" height="9" rx="4.5" fill="#D9F2EA"/>
+        <rect x="346" y="336" width="118" height="9" rx="4.5" fill="#EFF9F5"/>
+        <rect x="346" y="354" width="92" height="9" rx="4.5" fill="#EFF9F5"/>
+        <rect x="346" y="378" width="52" height="18" rx="9" fill="#17B39C"/>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow" data-i18n="aboutEyebrow">Notre métier</span>
+      <h2 data-i18n="aboutTitle">Une agence pensée pour le secteur de la santé</h2>
+      <p data-i18n="aboutText">
+        AKTIN accompagne les professionnels de la santé dans leur communication. Notre travail part d'une compréhension du soin et de la relation patient : nous traduisons cette exigence en contenus, identités visuelles et présences digitales cohérentes, sobres et dignes de confiance.
+      </p>
+    </div>
+    <div class="split">
+      <div class="philo reveal">
+        <h3 data-i18n="philoTitle">Clarté, éthique, présence.</h3>
+        <p data-i18n="philoText">La communication dans la santé obéit à des règles particulières : elle doit informer sans promettre, rassurer sans exagérer. C'est cette rigueur qui guide chacune de nos créations.</p>
+        <ul class="checks">
+          <li><i class="fa-solid fa-check"></i><span data-i18n="phCheck1">Un vocabulaire juste et médicalement respectueux</span></li>
+          <li><i class="fa-solid fa-check"></i><span data-i18n="phCheck2">Des supports lisibles par tous les patients</span></li>
+          <li><i class="fa-solid fa-check"></i><span data-i18n="phCheck3">Une présence digitale propre et bien structurée</span></li>
+        </ul>
+      </div>
+      <div class="grid-2">
+        <div class="card reveal">
+          <div class="icon-box"><i class="fa-solid fa-pen-nib"></i></div>
+          <h3 data-i18n="feat1t">Identité visuelle</h3>
+          <p data-i18n="feat1d">Logo, charte, papeterie : une image professionnelle et cohérente pour votre cabinet clinique ou pharmacie.</p>
+        </div>
+        <div class="card reveal">
+          <div class="icon-box"><i class="fa-solid fa-mobile-screen"></i></div>
+          <h3 data-i18n="feat2t">Présence digitale</h3>
+          <p data-i18n="feat2d">Sites web, fiches et contenus pensés pour être facilement trouvés et compris par les patients.</p>
+        </div>
+        <div class="card reveal">
+          <div class="icon-box"><i class="fa-solid fa-bullhorn"></i></div>
+          <h3 data-i18n="feat3t">Communication</h3>
+          <p data-i18n="feat3d">Campagnes, affichages et supports d'information adaptés aux exigences du domaine de la santé.</p>
+        </div>
+        <div class="card reveal">
+          <div class="icon-box"><i class="fa-solid fa-palette"></i></div>
+          <h3 data-i18n="feat4t">Direction artistique</h3>
+          <p data-i18n="feat4d">Une esthétique calme et moderne, qui inspire confiance dès le premier regard.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec showcase">
+  <div class="wrap showcase-in">
+    <div class="reveal">
+      <span class="eyebrow" data-i18n="showEyebrow">Notre approche</span>
+      <h2 style="font-size:clamp(1.8rem,3.2vw,2.5rem)" data-i18n="showTitle">Du diagnostic créatif à la diffusion</h2>
+      <p style="margin-top:16px;color:var(--muted)" data-i18n="showText">
+        Nous construisons chaque projet en trois temps : comprendre votre activité et vos publics, concevoir des supports sobres et efficaces, puis accompagner leur mise en ligne et leur cohérence dans le temps.
+      </p>
+      <div class="grid-2" style="margin-top:30px;gap:18px">
+        <div><strong style="color:var(--deep)" data-i18n="step1t">01 — Écoute</strong><p style="color:var(--muted);font-size:.92rem" data-i18n="step1d">Nous posons les bonnes questions avant de créer.</p></div>
+        <div><strong style="color:var(--deep)" data-i18n="step2t">02 — Création</strong><p style="color:var(--muted);font-size:.92rem" data-i18n="step2d">Des visuels et des mots au service de la confiance.</p></div>
+        <div><strong style="color:var(--deep)" data-i18n="step3t">03 — Diffusion</strong><p style="color:var(--muted);font-size:.92rem" data-i18n="step3d">Une mise en ligne propre, sur tous les écrans.</p></div>
+        <div><strong style="color:var(--deep)" data-i18n="step4t">04 — Suivi</strong><p style="color:var(--muted);font-size:.92rem" data-i18n="step4d">Un accompagnement dans la durée, en français et en arabe.</p></div>
+      </div>
+    </div>
+    <div class="showcase-art reveal" aria-hidden="true">
+      <svg viewBox="0 0 520 420" role="img" aria-label="Composition illustrée">
+        <defs>
+          <linearGradient id="pg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#D9F2EA"/><stop offset="1" stop-color="#EFF9F5"/></linearGradient>
+        </defs>
+        <rect width="520" height="420" rx="24" fill="url(#pg)"/>
+        <g opacity=".5" stroke="#0E8C7B" stroke-width="1.2">
+          <path d="M0 70 H520"/><path d="M0 140 H520"/><path d="M0 210 H520"/><path d="M0 280 H520"/><path d="M0 350 H520"/>
+          <path d="M70 0 V420"/><path d="M140 0 V420"/><path d="M210 0 V420"/><path d="M280 0 V420"/><path d="M350 0 V420"/><path d="M420 0 V420"/>
+        </g>
+        <rect x="70" y="70" width="200" height="280" rx="18" fill="#fff" stroke="rgba(14,140,123,.25)"/>
+        <rect x="90" y="92" width="90" height="14" rx="7" fill="#07332A"/>
+        <rect x="90" y="118" width="160" height="10" rx="5" fill="#D9F2EA"/>
+        <rect x="90" y="136" width="130" height="10" rx="5" fill="#EFF9F5"/>
+        <rect x="90" y="170" width="160" height="96" rx="12" fill="#EFF9F5"/>
+        <path d="M100 218 H130 L142 200 L154 240 L166 208 L176 224 H240" fill="none" stroke="#17B39C" stroke-width="4" stroke-linecap="round"/>
+        <rect x="90" y="286" width="72" height="24" rx="12" fill="#17B39C"/>
+        <rect x="300" y="126" width="150" height="168" rx="18" fill="#07332A"/>
+        <circle cx="375" cy="196" r="38" fill="none" stroke="#17B39C" stroke-width="3"/>
+        <path d="M358 196 H392 M375 179 V213" stroke="#17B39C" stroke-width="4" stroke-linecap="round"/>
+        <rect x="326" y="248" width="98" height="10" rx="5" fill="rgba(255,255,255,.28)"/>
+        <rect x="326" y="268" width="66" height="10" rx="5" fill="rgba(255,255,255,.16)"/>
+        <circle cx="420" cy="86" r="22" fill="#C9A227" opacity=".85"/>
+        <circle cx="90" cy="372" r="14" fill="none" stroke="#17B39C" stroke-width="3"/>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow" data-i18n="whyEyebrow">Pourquoi nous choisir</span>
+      <h2 data-i18n="whyTitle">Une communication sérieuse et bien pensée</h2>
+      <p data-i18n="whyText">Nous ne cherchons pas le spectaculaire. Nous cherchons le juste, le lisible et le rassurant — ce qui compte lorsqu'on s'adresse à des patients.</p>
+    </div>
+    <div class="grid-3">
+      <div class="card reveal">
+        <div class="icon-box"><i class="fa-solid fa-stethoscope"></i></div>
+        <h3 data-i18n="why1t">Spécialisé santé</h3>
+        <p data-i18n="why1d">Un vocabulaire, des normes et des sensibilités comprises avant même le premier rendez-vous.</p>
+      </div>
+      <div class="card reveal">
+        <div class="icon-box"><i class="fa-solid fa-language"></i></div>
+        <h3 data-i18n="why2t">Bilingue FR / AR</h3>
+        <p data-i18n="why2d">Des supports pensés pour être compris dans les deux langues, avec une typographie arabe soignée.</p>
+      </div>
+      <div class="card reveal">
+        <div class="icon-box"><i class="fa-solid fa-shield-heart"></i></div>
+        <h3 data-i18n="why3t">Éthique avant tout</h3>
+        <p data-i18n="why3d">Pas de promesses creuses ni de contenus exagérés : une communication respectueuse du patient.</p>
+      </div>
+      <div class="card reveal">
+        <div class="icon-box"><i class="fa-solid fa-layer-group"></i></div>
+        <h3 data-i18n="why4t">Cohérence globale</h3>
+        <p data-i18n="why4d">Du logo à la page web, tous vos supports se répondent avec la même ligne graphique.</p>
+      </div>
+      <div class="card reveal">
+        <div class="icon-box"><i class="fa-solid fa-location-dot"></i></div>
+        <h3 data-i18n="why5t">Proximité</h3>
+        <p data-i18n="why5d">Basée à Ain Benian, l'agence travaille avec les acteurs de santé de la région d'Alger.</p>
+      </div>
+      <div class="card reveal">
+        <div class="icon-box"><i class="fa-solid fa-comments"></i></div>
+        <h3 data-i18n="why6t">Écoute directe</h3>
+        <p data-i18n="why6d">Un échange simple par téléphone, sans intermédiaire, pour cadrer rapidement votre besoin.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <div class="cta-band reveal">
+      <div>
+        <h2 data-i18n="ctaTitle">Parlons de votre communication santé</h2>
+        <p data-i18n="ctaText">Un échange de quelques minutes suffit pour clarifier vos besoins. Appelez-nous ou écrivez-nous via le formulaire de contact.</p>
+      </div>
+      <div class="cta-actions">
+        <a class="btn btn-light" href="contact.html"><span data-i18n="ctaBtn1">Page contact</span> <i class="fa-solid fa-arrow-right" dir="ltr"></i></a>
+        <a class="btn btn-outline" href="tel:0555107541"><i class="fa-solid fa-phone"></i> <span dir="ltr">0555 10 75 41</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="f-grid">
+      <div>
+        <div class="f-brand">
+          <svg width="38" height="38" viewBox="0 0 48 48" aria-hidden="true">
+            <rect x="2" y="2" width="44" height="44" rx="14" fill="#17B39C"/>
+            <path d="M24 12 L34 36 H28.6 L26.6 30.6 H21.4 L19.4 36 H14 Z M24 19.4 L22.3 26.2 H25.7 Z" fill="#072F27"/>
+          </svg>
+          <span><span class="brand-name">AKTIN</span><span class="brand-sub" data-i18n="brandSub">Agence Digitale Santé</span></span>
+        </div>
+        <p style="max-width:40ch;font-size:.92rem" data-i18n="footerText">Agence de publicité et de communication digitale dédiée au secteur de la santé, basée à Ain Benian.</p>
+      </div>
+      <div class="f-col">
+        <h4 data-i18n="footerNav">Navigation</h4>
+        <ul>
+          <li><a href="index.html" data-i18n="navHome">Accueil</a></li>
+          <li><a href="about.html" data-i18n="navAbout">À propos</a></li>
+          <li><a href="services.html" data-i18n="navServices">Services</a></li>
+          <li><a href="contact.html" data-i18n="navContact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="f-col">
+        <h4 data-i18n="footerContact">Contact</h4>
+        <ul>
+          <li><a href="tel:0555107541"><i class="fa-solid fa-phone" style="margin-inline-end:8px"></i><span dir="ltr">0555 10 75 41</span></a></li>
+          <li><i class="fa-solid fa-location-dot" style="margin-inline-end:8px"></i><span data-i18n="addr">Ain Benian 16008</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="f-bottom">
+      <span>© 2026 AKTIN — <span data-i18n="rights">Tous droits réservés</span></span>
+      <span class="f-note" data-i18n="footNote">Agence de publicité · Santé</span>
+    </div>
+  </div>
+</footer>
+
+<a class="fab" href="tel:0555107541" aria-label="Appeler AKTIN"><i class="fa-solid fa-phone"></i></a>
+
+<script>
+(function(){
+  var T = {
+    fr:{
+      brandSub:"Agence Digitale Santé",
+      navHome:"Accueil",navAbout:"À propos",navServices:"Services",navContact:"Contact",
+      heroPill:"Communication santé — Ain Benian",
+      heroTitle:"Le digital au service de <em>la santé</em>.",
+      heroLead:"AKTIN est une agence digitale dédiée aux professionnels de la santé. Nous concevons une communication claire, éthique et visuelle qui rapproche les praticiens, les cliniques et les pharmacies de leurs patients.",
+      heroBtn1:"Découvrir nos services",heroBtn2:"Nous contacter",
+      stat1t:"5.0",stat1s:"Note affichée",stat2t:"360°",stat2s:"Approche globale",stat3t:"FR / AR",stat3s:"Bilinguisme maîtrisé",
+      aboutEyebrow:"Notre métier",aboutTitle:"Une agence pensée pour le secteur de la santé",
+      aboutText:"AKTIN accompagne les professionnels de la santé dans leur communication. Notre travail part d'une compréhension du soin et de la relation patient : nous traduisons cette exigence en contenus, identités visuelles et présences digitales cohérentes, sobres et dignes de confiance.",
+      philoTitle:"Clarté, éthique, présence.",
+      philoText:"La communication dans la santé obéit à des règles particulières : elle doit informer sans promettre, rassurer sans exagérer. C'est cette rigueur qui guide chacune de nos créations.",
+      phCheck1:"Un vocabulaire juste et médicalement respectueux",
+      phCheck2:"Des supports lisibles par tous les patients",
+      phCheck3:"Une présence digitale propre et bien structurée",
+      feat1t:"Identité visuelle",feat1d:"Logo, charte, papeterie : une image professionnelle et cohérente pour votre cabinet clinique ou pharmacie.",
+      feat2t:"Présence digitale",feat2d:"Sites web, fiches et contenus pensés pour être facilement trouvés et compris par les patients.",
+      feat3t:"Communication",feat3d:"Campagnes, affichages et supports d'information adaptés aux exigences du domaine de la santé.",
+      feat4t:"Direction artistique",feat4d:"Une esthétique calme et moderne, qui inspire confiance dès le premier regard.",
+      showEyebrow:"Notre approche",showTitle:"Du diagnostic créatif à la diffusion",
+      showText:"Nous construisons chaque projet en trois temps : comprendre votre activité et vos publics, concevoir des supports sobres et efficaces, puis accompagner leur mise en ligne et leur cohérence dans le temps.",
+      step1t:"01 — Écoute",step1d:"Nous posons les bonnes questions avant de créer.",
+      step2t:"02 — Création",step2d:"Des visuels et des mots au service de la confiance.",
+      step3t:"03 — Diffusion",step3d:"Une mise en ligne propre, sur tous les écrans.",
+      step4t:"04 — Suivi",step4d:"Un accompagnement dans la durée, en français et en arabe.",
+      whyEyebrow:"Pourquoi nous choisir",whyTitle:"Une communication sérieuse et bien pensée",
+      whyText:"Nous ne cherchons pas le spectaculaire. Nous cherchons le juste, le lisible et le rassurant — ce qui compte lorsqu'on s'adresse à des patients.",
+      why1t:"Spécialisé santé",why1d:"Un vocabulaire, des normes et des sensibilités comprises avant même le premier rendez-vous.",
+      why2t:"Bilingue FR / AR",why2d:"Des supports pensés pour être compris dans les deux langues, avec une typographie arabe soignée.",
+      why3t:"Éthique avant tout",why3d:"Pas de promesses creuses ni de contenus exagérés : une communication respectueuse du patient.",
+      why4t:"Cohérence globale",why4d:"Du logo à la page web, tous vos supports se répondent avec la même ligne graphique.",
+      why5t:"Proximité",why5d:"Basée à Ain Benian, l'agence travaille avec les acteurs de santé de la région d'Alger.",
+      why6t:"Écoute directe",why6d:"Un échange simple par téléphone, sans intermédiaire, pour cadrer rapidement votre besoin.",
+      ctaTitle:"Parlons de votre communication santé",
+      ctaText:"Un échange de quelques minutes suffit pour clarifier vos besoins. Appelez-nous ou écrivez-nous via le formulaire de contact.",
+      ctaBtn1:"Page contact",
+      footerText:"Agence de publicité et de communication digitale dédiée au secteur de la santé, basée à Ain Benian.",
+      footerNav:"Navigation",footerContact:"Contact",
+      addr:"Ain Benian 16008",rights:"Tous droits réservés",footNote:"Agence de publicité · Santé"
+    },
+    ar:{
+      brandSub:"وكالة رقمية للصحة",
+      navHome:"الرئيسية",navAbout:"من نحن",navServices:"الخدمات",navContact:"اتصل بنا",
+      heroPill:"التواصل الصحي — عين البنيان",
+      heroTitle:"الرقمنة في خدمة <em>الصحة</em>.",
+      heroLead:"أكتين وكالة رقمية متخصصة في مرافقة مهنيي الصحة. نصمّم تواصلاً واضحاً وأخلاقياً وأنيقاً يقرّب الأطباء والعيادات والصيدليات من مرضاهم.",
+      heroBtn1:"اكتشف خدماتنا",heroBtn2:"تواصل معنا",
+      stat1t:"5.0",stat1s:"التقييم المعروض",stat2t:"360°",stat2s:"مقاربة شاملة",stat3t:"FR / AR",stat3s:"ثنائية اللغة",
+      aboutEyebrow:"مجال عملنا",aboutTitle:"وكالة مصمّمة لقطاع الصحة",
+      aboutText:"ترافق أكتين مهنيي الصحة في تواصلهم. ينطلق عملنا من فهم عميق للعلاج وعلاقة المريض بالطبيب، لنترجم هذه الدقة إلى محتويات وهويات بصرية وحضور رقمي متناسق وهادئ وموثوق.",
+      philoTitle:"وضوح، أخلاق، حضور.",
+      philoText:"للتواصل في المجال الصحي قواعد خاصة: يجب أن يُعلِم دون أن يَعِد، وأن يطمئن دون مبالغة. هذه الصرامة هي ما يوجّه كل إبداعاتنا.",
+      phCheck1:"مفردات دقيقة تحترم المعطى الطبي",
+      phCheck2:"مواد واضحة ومقروءة لجميع المرضى",
+      phCheck3:"حضور رقمي منظّم ومهيكل بعناية",
+      feat1t:"الهوية البصرية",feat1d:"شعار وهوية ومطبوعات: صورة مهنية ومتناسقة لعيادتك أو صيدليتك.",
+      feat2t:"الحضور الرقمي",feat2d:"مواقع وبطاقات ومحتويات مصمّمة ليتم العثور عليها وفهمها بسهولة من المرضى.",
+      feat3t:"الإعلام والتواصل",feat3d:"حملات وملصقات ومواد إعلامية متوافقة مع متطلبات المجال الصحي.",
+      feat4t:"الإدارة الفنية",feat4d:"جمالية هادئة وعصرية تبعث الثقة من النظرة الأولى.",
+      showEyebrow:"مقاربتنا",showTitle:"من التشخيص الإبداعي إلى النشر",
+      showText:"نبني كل مشروع على ثلاث مراحل: فهم نشاطكم وجمهوركم، تصميم مواد هادئة وفعّالة، ثم مرافقة نشرها والحفاظ على تناسقها مع الوقت.",
+      step1t:"01 — الإنصات",step1d:"نطرح الأسئلة الصحيحة قبل التصميم.",
+      step2t:"02 — الإبداع",step2d:"صور وكلمات في خدمة الثقة.",
+      step3t:"03 — النشر",step3d:"نشر نظيف على جميع الشاشات.",
+      step4t:"04 — المتابعة",step4d:"مرافقة مستمرة بالفرنسية والعربية.",
+      whyEyebrow:"لماذا نحن",whyTitle:"تواصل جاد ومدروس",
+      whyText:"لا نبحث عن الاستعراض، بل عن الدقة والوضوح والطمأنينة، وهو ما يهم فعلاً عند مخاطبة المرضى.",
+      why1t:"تخصص صحي",why1d:"مفردات ومعايير وحساسيات نفهمها قبل أول موعد.",
+      why2t:"ثنائية اللغة",why2d:"مواد مصممة لتُفهم باللغتين مع عناية خاصة بالخط العربي.",
+      why3t:"الأخلاق أولاً",why3d:"لا وعود فارغة ولا محتويات مبالغ فيها: تواصل يحترم المريض.",
+      why4t:"تناسق شامل",why4d:"من الشعار إلى الموقع، جميع موادكم تتحدث اللغة البصرية نفسها.",
+      why5t:"القرب",why5d:"مقرّنا في عين البنيان ونعمل مع فاعلي الصحة في منطقة الجزائر.",
+      why6t:"تواصل مباشر",why6d:"حديث بسيط عبر الهاتف دون وسيط لتحديد حاجتكم بسرعة.",
+      ctaTitle:"لنتحدث عن تواصلكم الصحي",
+      ctaText:"بضع دقائق تكفي لتوضيح احتياجاتكم. اتصلوا بنا أو راسلونا عبر نموذج الاتصال.",
+      ctaBtn1:"صفحة الاتصال",
+      footerText:"وكالة إشهار وتواصل رقمي متخصصة في المجال الصحي، مقرّها عين البنيان.",
+      footerNav:"التنقل",footerContact:"الاتصال",
+      addr:"عين البنيان 16008",rights:"جميع الحقوق محفوظة",footNote:"وكالة إشهار · صحة"
+    }
+  };
+  var store = {lang:'fr'};
+  function apply(lang){
+    store.lang=lang;
+    var d = T[lang], root = document.documentElement;
+    root.lang = lang;
+    root.dir = lang === 'ar' ? 'rtl' : 'ltr';
+    document.querySelectorAll('[data-i18n]').forEach(function(el){
+      var k = el.getAttribute('data-i18n');
+      if(d[k]!==undefined) el.textContent = d[k];
+    });
+    document.querySelectorAll('[data-i18n-html]').forEach(function(el){
+      var k = el.getAttribute('data-i18n-html');
+      if(d[k]!==undefined) el.innerHTML = d[k];
+    });
+    document.querySelectorAll('.lang button').forEach(function(b){
+      b.classList.toggle('on', b.getAttribute('data-lang')===lang);
+    });
+    try{ localStorage.setItem('aktin-lang',lang); }catch(e){}
+  }
+  document.querySelectorAll('.lang button').forEach(function(b){
+    b.addEventListener('click', function(){ apply(this.getAttribute('data-lang')); });
+  });
+  var saved='fr';
+  try{ saved = localStorage.getItem('aktin-lang') || 'fr'; }catch(e){}
+  apply(saved);
+
+  /* mobile menu */
+  var burger = document.getElementById('burger'), mob = document.getElementById('mobile');
+  burger.addEventListener('click', function(){
+    var open = mob.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+
+  /* reveal on scroll */
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} });
+  },{threshold:.14});
+  document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+})();
+</script>
+</body>
+</html>

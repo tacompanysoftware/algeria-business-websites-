@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Services — HKPrint, agence de publicité à Ain Benian</title>
+<meta name="description" content="Services HKPrint : identité visuelle, signalétique, impression grand format, supports imprimés et création graphique à Ain Benian.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600&family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<style>
+:root{
+  --ink:#0b0d12;--ink-2:#12151d;--paper:#f6f4ef;--paper-2:#ffffff;--muted:#6b7280;
+  --line:rgba(11,13,18,.10);--accent:#ff3b30;--accent-2:#ff8a3d;--accent-3:#1b6bff;
+  --radius:20px;--shadow-sm:0 2px 10px rgba(11,13,18,.06);--shadow-md:0 14px 44px rgba(11,13,18,.10);
+  --shadow-lg:0 30px 80px rgba(11,13,18,.16);--max:1200px;
+  --ff-display:'Sora',system-ui,sans-serif;--ff-body:'Inter',system-ui,sans-serif;
+}
+html[dir="rtl"]{--ff-display:'Tajawal','Sora',system-ui,sans-serif;--ff-body:'Tajawal','Inter',system-ui,sans-serif;}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--ff-body);background:var(--paper);color:var(--ink);line-height:1.65;font-size:16.5px;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img,svg{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+:focus-visible{outline:3px solid var(--accent-3);outline-offset:3px;border-radius:6px}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 24px}
+h1,h2,h3,h4{font-family:var(--ff-display);font-weight:700;line-height:1.12;letter-spacing:-.02em}
+h1{font-size:clamp(2.1rem,5vw,3.6rem)}
+h2{font-size:clamp(1.8rem,3.6vw,2.7rem)}
+h3{font-size:clamp(1.1rem,1.8vw,1.3rem)}
+p{color:#384050}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-family:var(--ff-display);font-size:.72rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);background:rgba(255,59,48,.08);padding:8px 16px;border-radius:100px;border:1px solid rgba(255,59,48,.18)}
+html[dir="rtl"] .eyebrow{letter-spacing:0}
+.section{padding:clamp(60px,8vw,110px) 0}
+.section-head{max-width:740px;margin-bottom:clamp(34px,5vw,56px)}
+.section-head p{margin-top:18px;font-size:1.05rem;color:var(--muted)}
+.section-head h2{margin-top:18px}
+
+.site-header{position:sticky;top:0;z-index:100;background:rgba(246,244,239,.82);backdrop-filter:blur(18px) saturate(180%);border-bottom:1px solid var(--line);transition:box-shadow .3s ease,background .3s ease}
+.site-header.scrolled{box-shadow:0 8px 30px rgba(11,13,18,.08);background:rgba(246,244,239,.94)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:76px;gap:20px}
+.brand{display:flex;align-items:center;gap:12px;flex-shrink:0}
+.brand-mark{width:42px;height:42px;flex:0 0 auto}
+.brand-text{display:flex;flex-direction:column;line-height:1}
+.brand-text strong{font-family:var(--ff-display);font-size:1.16rem;font-weight:800;letter-spacing:-.03em}
+.brand-text span{font-size:.63rem;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);margin-top:3px}
+html[dir="rtl"] .brand-text span{letter-spacing:0}
+.nav-links{display:flex;align-items:center;gap:4px;list-style:none}
+.nav-links a{display:block;padding:10px 16px;border-radius:100px;font-size:.92rem;font-weight:500;color:#2a3240;transition:background .25s ease}
+.nav-links a:hover{background:rgba(11,13,18,.06)}
+.nav-links a.active{background:var(--ink);color:#fff}
+.nav-actions{display:flex;align-items:center;gap:10px}
+.lang-switch{display:flex;align-items:center;background:rgba(11,13,18,.06);border-radius:100px;padding:4px;gap:2px}
+.lang-switch button{padding:6px 14px;border-radius:100px;font-size:.78rem;font-weight:700;font-family:var(--ff-display);letter-spacing:.05em;color:#5b6472;transition:all .25s ease}
+.lang-switch button.on{background:var(--ink);color:#fff;box-shadow:var(--shadow-sm)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-family:var(--ff-display);font-weight:600;font-size:.94rem;padding:14px 26px;border-radius:100px;transition:transform .25s ease,box-shadow .25s ease,background .25s ease;white-space:nowrap}
+.btn-primary{background:var(--ink);color:#fff;box-shadow:0 10px 26px rgba(11,13,18,.22)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 36px rgba(11,13,18,.3)}
+.btn-accent{background:linear-gradient(135deg,var(--accent),var(--accent-2));color:#fff;box-shadow:0 10px 26px rgba(255,59,48,.3)}
+.btn-accent:hover{transform:translateY(-2px);box-shadow:0 16px 38px rgba(255,59,48,.42)}
+.btn-ghost{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
+.btn-ghost:hover{background:#fff;border-color:rgba(11,13,18,.25);transform:translateY(-2px)}
+.burger{display:none;width:46px;height:46px;border-radius:14px;background:rgba(11,13,18,.06);align-items:center;justify-content:center;font-size:1.1rem}
+.mobile-panel{display:none;overflow:hidden;max-height:0;transition:max-height .4s cubic-bezier(.4,0,.2,1);background:rgba(246,244,239,.98);border-top:0 solid var(--line)}
+.mobile-panel.open{max-height:520px;border-top-width:1px}
+.mobile-panel ul{list-style:none;padding:16px 24px 24px;display:flex;flex-direction:column;gap:4px}
+.mobile-panel a{display:block;padding:14px 16px;border-radius:14px;font-weight:600;font-family:var(--ff-display)}
+.mobile-panel a.active{background:var(--ink);color:#fff}
+.mobile-panel a:hover{background:rgba(11,13,18,.06)}
+
+.page-hero{position:relative;padding:clamp(48px,7vw,84px) 0 clamp(56px,8vw,90px);overflow:hidden}
+.page-hero-bg{position:absolute;inset:0;z-index:0;pointer-events:none}
+.page-hero .wrap{position:relative;z-index:1}
+.page-hero h1{margin:22px 0 20px;max-width:16ch}
+.page-hero p{font-size:clamp(1rem,1.5vw,1.14rem);color:#4a5261;max-width:64ch}
+
+/* SERVICE CARDS */
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.svc{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:32px 28px;box-shadow:var(--shadow-sm);position:relative;overflow:hidden;
+  transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s ease,border-color .35s ease;
+  display:flex;flex-direction:column;
+}
+.svc:hover{transform:translateY(-6px);box-shadow:var(--shadow-md);border-color:rgba(11,13,18,.17)}
+.svc:before{content:"";position:absolute;inset:0 0 auto 0;height:3px;background:linear-gradient(90deg,var(--accent),var(--accent-2));opacity:0;transition:opacity .3s ease}
+.svc:hover:before{opacity:1}
+.svc-icon{width:58px;height:58px;border-radius:17px;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,rgba(255,59,48,.1),rgba(255,138,61,.14));color:var(--accent);font-size:1.4rem;margin-bottom:22px}
+.svc h3{margin-bottom:12px}
+.svc p{font-size:.95rem;color:#5a6272}
+.svc-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.svc-tags span{font-size:.74rem;font-weight:600;font-family:var(--ff-display);padding:5px 12px;border-radius:100px;background:rgba(11,13,18,.05);color:#4a5261}
+
+/* PROCESS */
+.process{background:var(--ink);color:#fff;border-radius:30px;padding:clamp(38px,5vw,64px);position:relative;overflow:hidden}
+.process:before{content:"";position:absolute;inset:-25% -10% auto auto;width:460px;height:460px;border-radius:50%;background:radial-gradient(circle,rgba(255,59,48,.28),transparent 65%)}
+.process > *{position:relative;z-index:1}
+.process h2{color:#fff}
+.process .section-head p{color:rgba(255,255,255,.65)}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:42px}
+.step{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:26px 22px}
+.step-n{font-family:var(--ff-display);font-weight:800;font-size:.8rem;letter-spacing:.14em;color:var(--accent);margin-bottom:14px;display:block}
+html[dir="rtl"] .step-n{letter-spacing:0}
+.step strong{display:block;font-family:var(--ff-display);font-size:1.02rem;color:#fff;margin-bottom:8px}
+.step span{font-size:.88rem;color:rgba(255,255,255,.6)}
+
+/* BENEFITS */
+.benefits{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.benefit{background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px 24px;display:flex;gap:18px;align-items:flex-start;box-shadow:var(--shadow-sm);transition:transform .3s ease,box-shadow .3s ease}
+.benefit:hover{transform:translateY(-4px);box-shadow:var(--shadow-md)}
+.benefit i{flex:0 0 auto;width:42px;height:42px;border-radius:13px;display:flex;align-items:center;justify-content:center;background:var(--ink);color:#fff;font-size:.95rem}
+.benefit strong{display:block;font-family:var(--ff-display);font-size:1rem;margin-bottom:5px}
+.benefit p{font-size:.92rem;color:var(--muted)}
+
+/* CTA */
+.cta-band{padding:clamp(56px,7vw,88px) 0}
+.cta-inner{position:relative;overflow:hidden;border-radius:30px;padding:clamp(40px,6vw,72px);background:radial-gradient(120% 140% at 0% 0%,#1d2230 0%,#0b0d12 62%);color:#fff;text-align:center}
+.cta-inner:before{content:"";position:absolute;inset:auto -10% -60% auto;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(255,59,48,.35),transparent 65%)}
+.cta-inner > *{position:relative;z-index:1}
+.cta-inner h2{color:#fff;max-width:22ch;margin:0 auto 18px}
+.cta-inner p{color:rgba(255,255,255,.72);max-width:62ch;margin:0 auto 32px}
+.cta-inner .btn-primary{background:#fff;color:var(--ink)}
+
+.site-footer{background:var(--ink);color:rgba(255,255,255,.72);padding:clamp(48px,6vw,72px) 0 28px}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:44px}
+.site-footer h4{font-family:var(--ff-display);color:#fff;font-size:.82rem;letter-spacing:.16em;text-transform:uppercase;margin-bottom:18px}
+html[dir="rtl"] .site-footer h4{letter-spacing:0}
+.footer-brand p{font-size:.92rem;margin-top:16px;max-width:38ch;color:rgba(255,255,255,.6)}
+.footer-links{list-style:none;display:flex;flex-direction:column;gap:11px;font-size:.94rem}
+.footer-links a:hover{color:#fff}
+.footer-contact{list-style:none;display:flex;flex-direction:column;gap:14px;font-size:.94rem}
+.footer-contact li{display:flex;gap:12px;align-items:flex-start}
+.footer-contact i{color:var(--accent);margin-top:4px}
+.footer-bottom{margin-top:44px;padding-top:24px;border-top:1px solid rgba(255,255,255,.1);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:.84rem;color:rgba(255,255,255,.45)}
+
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s cubic-bezier(.2,.8,.2,1),transform .7s cubic-bezier(.2,.8,.2,1)}
+.reveal.in{opacity:1;transform:none}
+
+@media (max-width:1000px){
+  .nav-links,.nav-actions .btn{display:none}
+  .burger{display:flex}
+  .mobile-panel{display:block}
+  .svc-grid{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  .wrap{padding:0 18px}
+  .svc-grid,.steps,.benefits{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr;gap:34px}
+  .svc{padding:26px 22px}
+}
+</style>
+</head>
+<body>
+
+<header class="site-header" id="header">
+  <div class="wrap">
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="index.html" class="brand" aria-label="HKPrint — accueil">
+        <svg class="brand-mark" viewBox="0 0 48 48" role="img" aria-label="Logo HKPrint">
+          <defs>
+            <linearGradient id="bmSvc" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#ff3b30"/><stop offset="1" stop-color="#ff8a3d"/>
+            </linearGradient>
+          </defs>
+          <rect x="1.5" y="1.5" width="45" height="45" rx="13" fill="#0b0d12"/>
+          <path d="M14 13v22M14 24h9M23 13v22" stroke="url(#bmSvc)" stroke-width="3.4" stroke-linecap="round"/>
+          <path d="M31 13v22" stroke="#fff" stroke-width="3.4" stroke-linecap="round"/>
+          <path d="M31 24l7-11M31 24l7 11" stroke="#fff" stroke-width="3.4" stroke-linecap="round"/>
+        </svg>
+        <span class="brand-text">
+          <strong>HKPrint</strong>
+          <span data-i18n="brandSub">Agence de publicité</span>
+        </span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html" data-i18n="navHome">Accueil</a></li>
+        <li><a href="about.html" data-i18n="navAbout">À propos</a></li>
+        <li><a href="services.html" class="active" data-i18n="navServices">Services</a></li>
+        <li><a href="contact.html" data-i18n="navContact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <div class="lang-switch" role="group" aria-label="Langue / اللغة">
+          <button type="button" class="on" data-lang="fr" aria-pressed="true">FR</button>
+          <button type="button" data-lang="ar" aria-pressed="false">AR</button>
+        </div>
+        <a href="contact.html" class="btn btn-primary" data-i18n="navCta">Nous contacter</a>
+        <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="mobilePanel">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </nav>
+  </div>
+  <div class="mobile-panel" id="mobilePanel">
+    <ul>
+      <li><a href="index.html" data-i18n="navHome">Accueil</a></li>
+      <li><a href="about.html" data-i18n="navAbout">À propos</a></li>
+      <li><a href="services.html" class="active" data-i18n="navServices">Services</a></li>
+      <li><a href="contact.html" data-i18n="navContact">Contact</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <svg class="page-hero-bg" viewBox="0 0 1440 560" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <defs>
+        <linearGradient id="sh1" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#ff3b30" stop-opacity=".12"/><stop offset="1" stop-color="#ff8a3d" stop-opacity="0"/>
+        </linearGradient>
+        <linearGradient id="sh2" x1="1" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#1b6bff" stop-opacity=".12"/><stop offset="1" stop-color="#1b6bff" stop-opacity="0"/>
+        </linearGradient>
+      </defs>
+      <circle cx="1180" cy="100" r="320" fill="url(#sh1)"/>
+      <circle cx="140" cy="440" r="300" fill="url(#sh2)"/>
+      <path d="M0 480 C 320 420 560 540 920 470 C1160 430 1320 490 1440 460 L1440 560 L0 560 Z" fill="#fff" fill-opacity=".55"/>
+    </svg>
+    <div class="wrap">
+      <span class="eyebrow reveal"><i class="fa-solid fa-layer-group"></i><span data-i18n="sHeroEyebrow">Nos services</span></span>
+      <h1 class="reveal" data-i18n="sHeroTitle">Des supports visibles et soignés pour votre activité</h1>
+      <p class="reveal" data-i18n="sHeroLead">
+        HKPrint vous accompagne sur la conception, la fabrication et l'impression de vos supports de communication. Voici les grandes familles de services autour desquelles nous travaillons.
+      </p>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="section" style="padding-top:0">
+    <div class="wrap">
+      <div class="svc-grid">
+        <article class="svc reveal">
+          <div class="svc-icon"><i class="fa-solid fa-shapes"></i></div>
+          <h3 data-i18n="s1t">Identité visuelle</h3>
+          <p data-i18n="s1d">Création ou ajustement de votre identité : logo, typographie, palette et déclinaisons sur vos supports. L'objectif est une image claire, reconnaissable et constante.</p>
+          <div class="svc-tags">
+            <span data-i18n="s1a">Logo</span><span data-i18n="s1b">Charte</span><span data-i18n="s1c">Déclinaisons</span>
+          </div>
+        </article>
+
+        <article class="svc reveal">
+          <div class="svc-icon"><i class="fa-solid fa-sign-hanging"></i></div>
+          <h3 data-i18n="s2t">Signalétique &amp; enseignes</h3>
+          <p data-i18n="s2d">Panneaux, enseignes, plaques et supports extérieurs adaptés à votre localisation, pour que votre activité soit visible et identifiable.</p>
+          <div class="svc-tags">
+            <span data-i18n="s2a">Enseignes</span><span data-i18n="s2b">Panneaux</span><span data-i18n="s2c">Signalétique</span>
+          </div>
+        </article>
+
+        <article class="svc reveal">
+          <div class="svc-icon"><i class="fa-solid fa-print"></i></div>
+          <h3 data-i18n="s3t">Impression grand format</h3>
+          <p data-i18n="s3d">Bâches, affiches de grande taille, roll-ups et visuels monumentaux pour vos façades, événements et campagnes de visibilité.</p>
+          <div class="svc-tags">
+            <span data-i18n="s3a">Bâches</span><span data-i18n="s3b">Affiches</span><span data-i18n="s3c">Roll-up</span>
+          </div>
+        </article>
+
+        <article class="svc reveal">
+          <div class="svc-icon"><i class="fa-solid fa-file-lines"></i></div>
+          <h3 data-i18n="s4t">Supports imprimés</h3>
+          <p data-i18n="s4d">Cartes de visite, flyers, dépliants, catalogues et documents internes ou commerciaux pour accompagner votre présence quotidienne.</p>
+          <div class="svc-tags">
+            <span data-i18n="s4a">Cartes</span><span data-i18n="s4b">Flyers</span><span data-i18n="s4c">Dépliants</span>
+          </div>
+        </article>
+
+        <article class="svc reveal">
+          <div class="svc-icon"><i class="fa-solid fa-palette"></i></div>
+          <h3 data-i18n="s5t">Création graphique</h3>
+          <p data-i18n="s5d">Mise en page et composition de visuels pour vos campagnes, annonces, événements ou publications. Une direction graphique cohérente avec votre image.</p>
+          <div class="svc-tags">
+            <span data-i18n="s5a">Mise en page</span><span data-i18n="s5b">Visuels</span><span data-i18n="s5c">Campagnes</span>
+          </div>
+        </article>
+
+        <article class="svc reveal">
+          <div class="svc-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+          <h3 data-i18n="s6t">Publicité extérieure</h3>
+          <p data-i18n="s6d">Conception et préparation de supports publicitaires destinés aux espaces extérieurs : vitrines, façades, points de passage et lieux de visibilité.</p>
+          <div class="svc-tags">
+            <span data-i18n="s6a">Vitrines</span><span data-i18n="s6b">Façades</span><span data-i18n="s6c">Affichage</span>
+          </div>
+        </article>
+      </div>
+
+      <p class="reveal" style="margin-top:34px;font-size:.94rem;color:var(--muted);max-width:78ch" data-i18n="sNote">
+        Les prestations évoluent selon la nature du projet et son niveau de finition. Contactez-nous pour qualifier votre besoin et connaître les options disponibles.
+      </p>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="section" style="padding-top:0">
+    <div class="wrap">
+      <div class="process reveal">
+        <div class="section-head">
+          <span class="eyebrow" style="background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.2);color:#fff"><i class="fa-solid fa-route"></i><span data-i18n="pEyebrow">Notre méthode</span></span>
+          <h2 style="margin-top:18px" data-i18n="pTitle">Quatre étapes pour un projet maîtrisé</h2>
+          <p data-i18n="pLead">Un déroulé simple et lisible, qui vous permet de suivre l'avancement de votre support jusqu'à sa livraison.</p>
+        </div>
+        <div class="steps">
+          <div class="step">
+            <span class="step-n">01</span>
+            <strong data-i18n="p1t">Écoute &amp; brief</strong>
+            <span data-i18n="p1d">Nous comprenons votre activité, votre objectif et vos contraintes.</span>
+          </div>
+          <div class="step">
+            <span class="step-n">02</span>
+            <strong data-i18n="p2t">Conception</strong>
+            <span data-i18n="p2d">Proposition graphique et mise en forme de votre message.</span>
+          </div>
+          <div class="step">
+            <span class="step-n">03</span>
+            <strong data-i18n="p3t">Validation</strong>
+            <span data-i18n="p3d">Retours, ajustements et confirmation du rendu final.</span>
+          </div>
+          <div class="step">
+            <span class="step-n">04</span>
+            <strong data-i18n="p4t">Production &amp; livraison</strong>
+            <span data-i18n="p4d">Impression et remise de vos supports prêts à l'emploi.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BENEFITS -->
+  <section class="section" style="padding-top:0">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow"><i class="fa-solid fa-circle-check"></i><span data-i18n="bEyebrow">Bénéfices</span></span>
+        <h2 data-i18n="bTitle">Ce que des supports bien pensés peuvent apporter</h2>
+        <p data-i18n="bLead">Des bénéfices généraux, constatés dans la communication visuelle de toute activité.</p>
+      </div>
+      <div class="benefits">
+        <div class="benefit reveal">
+          <i class="fa-solid fa-eye"></i>
+          <div>
+            <strong data-i18n="ben1t">Meilleure visibilité</strong>
+            <p data-i18n="ben1d">Une signalétique claire et un message lisible aident à être remarqué dans votre environnement.</p>
+          </div>
+        </div>
+        <div class="benefit reveal">
+          <i class="fa-solid fa-award"></i>
+          <div>
+            <strong data-i18n="ben2t">Image professionnelle</strong>
+            <p data-i18n="ben2d">Des supports cohérents et soignés donnent une impression de sérieux et de maîtrise.</p>
+          </div>
+        </div>
+        <div class="benefit reveal">
+          <i class="fa-solid fa-signal"></i>
+          <div>
+            <strong data-i18n="ben3t">Message plus clair</strong>
+            <p data-i18n="ben3d">Une hiérarchie visuelle bien pensée permet de comprendre l'essentiel en un coup d'œil.</p>
+          </div>
+        </div>
+        <div class="benefit reveal">
+          <i class="fa-solid fa-clock-rotate-left"></i>
+          <div>
+            <strong data-i18n="ben4t">Supports qui durent</strong>
+            <p data-i18n="ben4d">Le choix des matières et des finitions influence la tenue de vos supports dans le temps.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-band">
+    <div class="wrap">
+      <div class="cta-inner reveal">
+        <span class="eyebrow" style="background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.2);color:#fff"><i class="fa-solid fa-comments"></i><span data-i18n="ctaEyebrow">Parlons de votre projet</span></span>
+        <h2 style="margin-top:22px" data-i18n="ctaTitle">Un support à imaginer, à refaire ou à imprimer ?</h2>
+        <p data-i18n="ctaLead">Décrivez-nous votre besoin : nous vous indiquerons les possibilités adaptées à votre projet.</p>
+        <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap">
+          <a href="tel:0555955143" class="btn btn-accent"><i class="fa-solid fa-phone"></i><span dir="ltr">0555 95 51 43</span></a>
+          <a href="contact.html" class="btn btn-primary"><i class="fa-solid fa-envelope"></i><span data-i18n="ctaBtn2">Formulaire de contact</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="brand" style="color:#fff">
+          <svg class="brand-mark" viewBox="0 0 48 48" role="img" aria-label="Logo HKPrint">
+            <rect x="1.5" y="1.5" width="45" height="45" rx="13" fill="#161a23"/>
+            <path d="M14 13v22M14 24h9M23 13v22" stroke="#ff3b30" stroke-width="3.4" stroke-linecap="round"/>
+            <path d="M31 13v22" stroke="#fff" stroke-width="3.4" stroke-linecap="round"/>
+            <path d="M31 24l7-11M31 24l7 11" stroke="#fff" stroke-width="3.4" stroke-linecap="round"/>
+          </svg>
+          <span class="brand-text">
+            <strong style="color:#fff">HKPrint</strong>
+            <span style="color:rgba(255,255,255,.5)" data-i18n="brandSub">Agence de publicité</span>
+          </span>
+        </a>
+        <p data-i18n="footerAbout">Agence de publicité à Ain Benian : identité visuelle, signalétique, impression grand format et supports de communication.</p>
+      </div>
+      <div>
+        <h4 data-i18n="footerNav">Navigation</h4>
+        <ul class="footer-links">
+          <li><a href="index.html" data-i18n="navHome">Accueil</a></li>
+          <li><a href="about.html" data-i18n="navAbout">À propos</a></li>
+          <li><a href="services.html" data-i18n="navServices">Services</a></li>
+          <li><a href="contact.html" data-i18n="navContact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-i18n="footerContactT">Contact</h4>
+        <ul class="footer-contact">
+          <li><i class="fa-solid fa-phone"></i><a href="tel:0555955143" dir="ltr">0555 95 51 43</a></li>
+          <li><i class="fa-solid fa-location-dot"></i><span data-i18n="addressFull">Cité 200 logements Cosider, Bat 05, Ain Benian 16101</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 HKPrint. <span data-i18n="rights">Tous droits réservés.</span></span>
+      <span data-i18n="footerNote">Ain Benian · Alger · Algérie</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var DICT = {
+    fr:{
+      brandSub:"Agence de publicité",
+      navHome:"Accueil", navAbout:"À propos", navServices:"Services", navContact:"Contact", navCta:"Nous contacter",
+      sHeroEyebrow:"Nos services",
+      sHeroTitle:"Des supports visibles et soignés pour votre activité",
+      sHeroLead:"HKPrint vous accompagne sur la conception, la fabrication et l'impression de vos supports de communication. Voici les grandes familles de services autour desquelles nous travaillons.",
+      s1t:"Identité visuelle", s1d:"Création ou ajustement de votre identité : logo, typographie, palette et déclinaisons sur vos supports. L'objectif est une image claire, reconnaissable et constante.", s1a:"Logo", s1b:"Charte", s1c:"Déclinaisons",
+      s2t:"Signalétique & enseignes", s2d:"Panneaux, enseignes, plaques et supports extérieurs adaptés à votre localisation, pour que votre activité soit visible et identifiable.", s2a:"Enseignes", s2b:"Panneaux", s2c:"Signalétique",
+      s3t:"Impression grand format", s3d:"Bâches, affiches de grande taille, roll-ups et visuels monumentaux pour vos façades, événements et campagnes de visibilité.", s3a:"Bâches", s3b:"Affiches", s3c:"Roll-up",
+      s4t:"Supports imprimés", s4d:"Cartes de visite, flyers, dépliants, catalogues et documents internes ou commerciaux pour accompagner votre présence quotidienne.", s4a:"Cartes", s4b:"Flyers", s4c:"Dépliants",
+      s5t:"Création graphique", s5d:"Mise en page et composition de visuels pour vos campagnes, annonces, événements ou publications. Une direction graphique cohérente avec votre image.", s5a:"Mise en page", s5b:"Visuels", s5c:"Campagnes",
+      s6t:"Publicité extérieure", s6d:"Conception et préparation de supports publicitaires destinés aux espaces extérieurs : vitrines, façades, points de passage et lieux de visibilité.", s6a:"Vitrines", s6b:"Façades", s6c:"Affichage",
+      sNote:"Les prestations évoluent selon la nature du projet et son niveau de finition. Contactez-nous pour qualifier votre besoin et connaître les options disponibles.",
+      pEyebrow:"Notre méthode", pTitle:"Quatre étapes pour un projet maîtrisé",
+      pLead:"Un déroulé simple et lisible, qui vous permet de suivre l'avancement de votre support jusqu'à sa livraison.",
+      p1t:"Écoute & brief", p1d:"Nous comprenons votre activité, votre objectif et vos contraintes.",
+      p2t:"Conception", p2d:"Proposition graphique et mise en forme de votre message.",
+      p3t:"Validation", p3d:"Retours, ajustements et confirmation du rendu final.",
+      p4t:"Production & livraison", p4d:"Impression et remise de vos supports prêts à l'emploi.",
+      bEyebrow:"Bénéfices", bTitle:"Ce que des supports bien pensés peuvent apporter",
+      bLead:"Des bénéfices généraux, constatés dans la communication visuelle de toute activité.",
+      ben1t:"Meilleure visibilité", ben1d:"Une signalétique claire et un message lisible aident à être remarqué dans votre environnement.",
+      ben2t:"Image professionnelle", ben2d:"Des supports cohérents et soignés donnent une impression de sérieux et de maîtrise.",
+      ben3t:"Message plus clair", ben3d:"Une hiérarchie visuelle bien pensée permet de comprendre l'essentiel en un coup d'œil.",
+      ben4t:"Supports qui durent", ben4d:"Le choix des matières et des finitions influence la tenue de vos supports dans le temps.",
+      ctaEyebrow:"Parlons de votre projet",
+      ctaTitle:"Un support à imaginer, à refaire ou à imprimer ?",
+      ctaLead:"Décrivez-nous votre besoin : nous vous indiquerons les possibilités adaptées à votre projet.",
+      ctaBtn2:"Formulaire de contact",
+      footerAbout:"Agence de publicité à Ain Benian : identité visuelle, signalétique, impression grand format et supports de communication.",
+      footerNav:"Navigation", footerContactT:"Contact",
+      addressFull:"Cité 200 logements Cosider, Bat 05, Ain Benian 16101",
+      rights:"Tous droits réservés.", footerNote:"Ain Benian · Alger · Algérie"
+    },
+    ar:{
+      brandSub:"وكالة إشهار",
+      navHome:"الرئيسية", navAbout:"من نحن", navServices:"الخدمات", navContact:"اتصل بنا", navCta:"اتصل بنا",
+      sHeroEyebrow:"خدماتنا",
+      sHeroTitle:"وسائل مرئية دقيقة ومتقنة لنشاطك",
+      sHeroLead:"ترافقك HKPrint في تصميم وصناعة وطباعة وسائلك الإعلانية. وهذه أهم عائلات الخدمات التي نعمل عليها.",
+      s1t:"الهوية البصرية", s1d:"إنشاء أو تحسين هويتك: الشعار، الخطوط، الألوان وكل تطبيقاتها على وسائلك. الهدف صورة واضحة، مميزة وثابتة.", s1a:"شعار", s1b:"هوية", s1c:"تطبيقات",
+      s2t:"اللافتات والإشارات", s2d:"لوحات ولافتات ووسائل خارجية ملائمة لموقعك، حتى يكون نشاطك مرئياً وسهل التمييز.", s2a:"لافتات", s2b:"لوحات", s2c:"إشارات",
+      s3t:"الطباعة كبيرة الحجم", s3d:"لوحات إعلانية وملصقات كبيرة ورول أب ووسائل ضخمة لواجهاتك وفعالياتك وحملات ظهورك.", s3a:"لوحات", s3b:"ملصقات", s3c:"رول أب",
+      s4t:"المطبوعات", s4d:"بطاقات زيارة ومنشورات ومطويات وكتالوجات ووثائق داخلية أو تجارية لمرافقة حضورك اليومي.", s4a:"بطاقات", s4b:"منشورات", s4c:"مطويات",
+      s5t:"التصميم الغرافيكي", s5d:"تنسيق الصفحات وتكوين صور لحملاتك وإعلاناتك وفعالياتك ومنشوراتك، باتجاه فني متناسق مع صورتك.", s5a:"تنسيق", s5b:"صور", s5c:"حملات",
+      s6t:"الإشهار الخارجي", s6d:"تصميم وتحضير وسائل إعلانية موجهة للفضاءات الخارجية: الواجهات، الفترينات، نقاط المرور وأماكن الظهور.", s6a:"فترينات", s6b:"واجهات", s6c:"إعلان",
+      sNote:"تتغير الخدمات حسب طبيعة المشروع ومستوى الإنهاء. اتصل بنا لتوضيح حاجتك ومعرفة الخيارات المتاحة.",
+      pEyebrow:"طريقتنا", pTitle:"أربع مراحل لمشروع محكم",
+      pLead:"مسار بسيط وواضح يتيح لك متابعة تقدم وسيلتك حتى التسليم.",
+      p1t:"الإنصات والملخص", p1d:"نفهم نشاطك، هدفك وقيودك.",
+      p2t:"التصميم", p2d:"مقترح غرافيكي وتنسيق رسالتك.",
+      p3t:"المصادقة", p3d:"ملاحظات، تعديلات وتأكيد النتيجة النهائية.",
+      p4t:"الإنتاج والتسليم", p4d:"الطباعة وتسليم الوسائل جاهزة للاستعمال.",
+      bEyebrow:"الفوائد", bTitle:"ما يمكن أن تقدمه وسائل مصممة بعناية",
+      bLead:"فوائد عامة نلاحظها في التواصل البصري لأي نشاط.",
+      ben1t:"ظهور أفضل", ben1d:"اللافتات الواضحة والرسالة المقروءة تساعد على لفت الانتباه في محيطك.",
+      ben2t:"صورة مهنية", ben2d:"الوسائل المتناسقة والمتقنة تعطي انطباعاً بالجدية والتحكم.",
+      ben3t:"رسالة أوضح", ben3d:"التسلسل البصري المدروس يسمح بفهم الأساس بنظرة واحدة.",
+      ben4t:"وسائل تدوم", ben4d:"اختيار المواد واللمسات النهائية يؤثر في متانة وسائلك مع الزمن.",
+      ctaEyebrow:"لنتحدث عن مشروعك",
+      ctaTitle:"هل لديك وسيلة تريد إنشاءها أو تجديدها أو طباعتها؟",
+      ctaLead:"صف لنا حاجتك: سنوضح لك الإمكانيات المناسبة لمشروعك.",
+      ctaBtn2:"نموذج الاتصال",
+      footerAbout:"وكالة إشهار بعين بنيان: هوية بصرية، لافتات، طباعة كبيرة الحجم ووسائل تواصل.",
+      footerNav:"التنقل", footerContactT:"الاتصال",
+      addressFull:"حي 200 مسكن كوسيدار، عمارة 05، عين بنيان 16101",
+      rights:"جميع الحقوق محفوظة.", footerNote:"عين بنيان · الجزائر · الجزائر"
+    }
+  };
+
+  var lang = localStorage.getItem('hkprint-lang') || 'fr';
+  function applyLang(l){
+    lang = l;
+    localStorage.setItem('hkprint-lang', l);
+    document.documentElement.lang = l;
+    document.documentElement.dir = (l === 'ar') ? 'rtl' : 'ltr';
+    var d = DICT[l];
+    document.querySelectorAll('[data-i18n]').forEach(function(el){
+      var k = el.getAttribute('data-i18n');
+      if (d[k] !== undefined) el.textContent = d[k];
+    });
+    document.querySelectorAll('[data-i18n-html]').forEach(function(el){
+      var k = el.getAttribute('data-i18n-html');
+      if (d[k] !== undefined) el.innerHTML = d[k];
+    });
+    document.querySelectorAll('.lang-switch button').forEach(function(b){
+      var on = b.getAttribute('data-lang') === l;
+      b.classList.toggle('on', on);
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+  }
+  document.querySelectorAll('.lang-switch button').forEach(function(b){
+    b.addEventListener('click', function(){ applyLang(b.getAttribute('data-lang')); });
+  });
+  applyLang(lang);
+
+  var burger = document.getElementById('burger');
+  var panel = document.getElementById('mobilePanel');
+  burger.addEventListener('click', function(){
+    var open = panel.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.innerHTML = open ? '<i class="fa-solid fa-xmark"></i>' : '<i class="fa-solid fa-bars"></i>';
+  });
+  panel.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      panel.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.innerHTML = '<i class="fa-solid fa-bars"></i>';
+    });
+  });
+
+  var header = document.getElementById('header');
+  window.addEventListener('scroll', function(){
+    header.classList.toggle('scrolled', window.scrollY > 12);
+  }, {passive:true});
+
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
+    });
+  }, {threshold:.12, rootMargin:'0px 0px -40px 0px'});
+  document.querySelectorAll('.reveal').forEach(function(el, i){
+    el.style.transitionDelay = (i % 6) * 60 + 'ms';
+    io.observe(el);
+  });
+})();
+</script>
+</body>
+</html>
